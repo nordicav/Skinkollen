@@ -7,13 +7,13 @@
  "skins": [
   {
    "key": "fn:item:Character_CrayonGush",
-   "name": "Allan Red",
-   "rarity": null,
+   "name": "Allan",
+   "rarity": "Epic",
    "theme": "Smiling Friends",
    "price": 1500,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/qcGnlfKXbECqR0ZXq2O4tWSZdO2MGa1OwoXyMZfLlyo-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/qcGnlfKXbECqR0ZXq2O4tWSZdO2MGa1OwoXyMZfLlyo-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-crayongush-l-4c9add-256.webp",
    "until": "2027-01-01T23:59:59.999Z",
    "fact": "Från den animerade serien Smiling Friends.",
    "stats": {
@@ -38,13 +38,13 @@
   },
   {
    "key": "fn:item:Character_RepsSlate",
-   "name": "Charlie Dompler",
-   "rarity": null,
+   "name": "Charlie",
+   "rarity": "Epic",
    "theme": "Smiling Friends",
    "price": 1500,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/EUKpJWBCLd94NQJ1G7X8vK5ooEwHGt6JOzUSMQnHBmA-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/EUKpJWBCLd94NQJ1G7X8vK5ooEwHGt6JOzUSMQnHBmA-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-repsslate-l-004a22-256.webp",
    "until": "2027-01-01T23:59:59.999Z",
    "fact": "Från den animerade serien Smiling Friends.",
    "stats": {
