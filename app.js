@@ -107,7 +107,7 @@ const years = d => (d / 365.25).toLocaleString('sv-SE', { maximumFractionDigits:
 function makeFacts() {
   facts = data.skins.filter(s => s.stats && prev(s)).flatMap(s => { const x = s.stats, n = esc(s.name); return [
     x.away >= 365 && `${n} var borta i ${years(x.away)} år innan det kom tillbaka.`, x.days <= 20 && `${n} har bara varit i shopen ${dg(x.days)} sedan ${x.first.slice(0, 4)}.`,
-    x.visits >= 25 && `${n} har varit i shopen ${times(x.visits)}. Inte så rare!`, x.longest >= 1000 && `${n} har en gång varit borta i ${dg(x.longest)} i rad.`].filter(Boolean); });
+    x.visits >= 25 && cls(s) === 'VANLIG' && `${n} har varit i shopen ${times(x.visits)}. Inte så rare!`, x.longest >= 1000 && `${n} har en gång varit borta i ${dg(x.longest)} i rad.`].filter(Boolean); });
   factNo = data.shopDate ? Math.floor(Date.parse(data.shopDate) / 864e5) : 0; drawFact();
 }
 function drawFact() { $('tip').hidden = !facts.length; if (facts.length) $('tx').innerHTML = facts[factNo * 7 % facts.length]; }

@@ -50,7 +50,7 @@ export function calcStats(stays, now = Date.now()) {
     arrived: cur ? new Date(cur.a).toISOString().slice(0, 10) : null };
 }
 // Klasserna bygger på dagar i shopen per år, avrundat. Texten på sidan ska säga samma sak.
-export const level = s => { if (!s) return 'OKÄND'; if (s.isNew) return 'NY'; const n = Math.round(s.perYear); return n <= 2 ? 'ULTRARARE' : n <= 6 ? 'SUPERRARE' : n <= 13 ? 'RARE' : 'VANLIG'; };
+export const level = s => { if (!s) return 'OKÄND'; if (s.isNew) return 'NY'; const n = Math.round(s.perYear); return n <= 2 ? 'ULTRARARE' : n <= 6 ? 'SUPERRARE' : n <= 9 ? 'RARE' : 'VANLIG'; };
 
 // Lägger ihop dagens shop med det vi redan vet sedan förra hämtningen.
 export function merge(shop, old) {
