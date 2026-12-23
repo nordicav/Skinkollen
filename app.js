@@ -1,4 +1,4 @@
-import { API, readShop, merge, level } from './shop.js';
+import { API, readShop, merge, level, calcStats } from './shop.js';
 const $ = i => document.getElementById(i);
 // Egna motiv. Visas bara om den riktiga bilden inte kan laddas.
 const O={
@@ -29,17 +29,17 @@ morot:'<path d="M50 34q-16-26-22-22t14 22zM50 34q0-32 8-30t2 30zM52 36q20-20 24-
 const M={Snowbell:'klocka',Krampus:'lykta','Nog Ops':'mugg',Kane:'polka','Ginger Gunner':'hus','Merry Marauder':'hus',Cutiepie:'paj',Elfina:'paket',Reina:'flinga',Fawna:'gran','Yuletide Ranger':'gran','Yule Trooper':'paket','Red-nosed Ranger':'kula','Red-Nosed Raider':'kula',Dolph:'slade',Rudy:'slade',Tuff:'slade','Snow Miku':'flinga','Miss Bunny Penny':'morot',Pitstop:'flagga',Siren:'glas',Synapse:'skiva',Bachii:'glas',Grimey:'skiva','Party Diva':'boll',Rustler:'hatt',Wrangler:'hatt',Drizzy:'skiva','Young Stoney':'skiva','Dark Bomber':'blixt',Psion:'glas'};
 const TM={Marvel:'skold','Dune: Part Three':'kompass','Kung Fu Panda':'nudlar','Family Guy':'tv','Smiling Friends':'tv','No Sweat':'blixt'};
 
-const LC = { ULTRARARE: ['#ffe100', '#0a1550'], SUPERRARE: ['#c4126b', '#fff'], RARE: ['#0b7f8c', '#fff'], VANLIG: ['#56637f', '#fff'], NY: ['#d2430c', '#fff'], EVENT: ['#117a43', '#fff'], 'OKÄND': ['#56637f', '#fff'] };
-const cls = s => s.event ? 'EVENT' : level(s.stats);
+const LC = { 'EJ I SHOPEN': ['#fff', '#0a1550'],  ULTRARARE: ['#ffe100', '#0a1550'], SUPERRARE: ['#c4126b', '#fff'], RARE: ['#0b7f8c', '#fff'], VANLIG: ['#56637f', '#fff'], NY: ['#d2430c', '#fff'], EVENT: ['#117a43', '#fff'], 'OKÄND': ['#56637f', '#fff'] };
+const cls = s => s.event ? 'EVENT' : s.ark && !s.stats ? 'EJ I SHOPEN' : level(s.stats);
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const own = (o, k) => Object.hasOwn(o, k) ? o[k] : undefined;
 const load = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v && Array.isArray(v) === Array.isArray(d) && typeof v === 'object' ? v : d; } catch { return d; } };
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } };
 const dg = n => n.toLocaleString('sv-SE') + (n === 1 ? ' dag' : ' dagar'), SE = 'Europe/Stockholm';
 const day = (d, o = { day: 'numeric', month: 'long', year: 'numeric' }) => new Date(d).toLocaleDateString('sv-SE', { timeZone: SE, ...o });
-let data = { skins: [] }, events = [], f = 'alla', q = '', facts = [], factNo = 0, quiz = null, right = 0;
+let data = { skins: [] }, events = [], f = 'alla', ark = null, arkWait = null, hits = 30, facts = [], factNo = 0, quiz = null, right = 0;
 const extra = s => events.find(e => e.shop && e.name === s.name);
-const find = k => data.skins.find(x => x.key === k) || only().find(x => x.key === k);
+const find = k => data.skins.find(x => x.key === k) || only().find(x => x.key === k) || (ark?.map.has(k) ? full(ark.map.get(k)) : undefined);
 const only = () => events.filter(e => !e.shop && Date.parse(e.until) > Date.now()).map(e => ({ key: 'event:' + e.name, name: e.name, theme: 'Event', event: true, where: e.where, fact: e.how, until: e.until, img: null, big: null, arrived: 'event' }));
 const left = s => { if (!s.until) return 'Tid okänd'; const m = Math.floor((Date.parse(s.until) - Date.now()) / 6e4); if (m <= 0) return 'Har lämnat'; const d = Math.floor(m / 1440), t = Math.floor(m % 1440 / 60); return (d > 9 ? d + ' dagar' : d ? `${d} d ${t} h` : t ? `${t} h ${m % 60} min` : m + ' min') + ' kvar'; };
 const where = s => s.where || extra(s)?.where || (s.pack ? 'Säljs i paket' : 'Säljs i shopen');
@@ -63,15 +63,16 @@ const col = s => LC[cls(s)];
 const tag = s => cls(s) === 'OKÄND' ? '' : `<span class="lv" style="background:${col(s)[0]};color:${col(s)[1]}">${cls(s)}</span>`;
 const prev = s => s.stats ? s.stats.visits - (s.stats.arrived ? 1 : 0) : 0;
 const times = n => n.toLocaleString('sv-SE') + (n === 1 ? ' gång' : ' gånger');
-const before = s => s.event ? 'Fås i event, inte i shopen' : !s.stats ? 'Historiken är inte hämtad än' : prev(s) ? `JA, ${times(prev(s))} förut` : 'NEJ, första gången!';
+const before = s => s.event ? 'Fås i event, inte i shopen' : s.ark ? (s.stats ? `JA, ${times(s.stats.visits)}` : 'NEJ, aldrig!') : !s.stats ? 'Historiken är inte hämtad än' : prev(s) ? `JA, ${times(prev(s))} förut` : 'NEJ, första gången!';
 const ten = s => s.stats?.score ? Math.max(1, Math.round(s.stats.score / 10)) : null;
 const short = d => day(d, { day: 'numeric', month: 'short', year: 'numeric' });
-const time = s => `<span class="t${tonight(s) ? ' last' : ''}" data-t="${esc(s.key)}">${left(s)}</span>`;
+const time = s => s.ark ? '<span class="t">Inte i shopen nu</span>' : `<span class="t${tonight(s) ? ' last' : ''}" data-t="${esc(s.key)}">${left(s)}</span>`;
 const meter = s => ten(s) ? `<div class="m">Hur ovanligt? <b>${ten(s)} av 10</b><i><i style="width:${ten(s) * 10}%"></i></i></div>` : '';
 const place = s => { const n = best().indexOf(s); return n >= 0 && n < 3 ? `<span class="pl">Nr ${n + 1} idag</span>` : ''; };
 const ev = s => extra(s)?.when ? `<span>Fanns i event: <b>${esc(extra(s).when)}</b></span>` : '';
-const proof = s => { const x = s.stats; if (!x) return ''; return prev(s) ? `<span class="pf"><span>Förra gången i shopen: <b>${short(x.last)}</b></span><span>Kom tillbaka efter <b>${dg(x.away)}</b></span><span>Totalt i shopen: <b>${dg(x.days)}</b></span>${ev(s)}</span>` : `<span class="pf"><span>Totalt i shopen: <b>${dg(x.days)}</b></span>${ev(s)}</span>`; };
-const card = s => `<div class="c"><button data-o="${esc(s.key)}"><span class="pic" style="background:${col(s)[0]}">${art(s)}${place(s)}${time(s)}</span><span class="tx"><strong>${esc(s.name)}</strong>${tag(s)}${s.event ? `<b>${where(s)}</b>` : ''}<small>${s.event ? '' : 'Varit i shopen förut?'}</small><b class="${prev(s) ? 'yes' : 'no'}">${before(s)}</b>${proof(s)}${back(s) ? '<b class="here">❤️ Ditt skin är här!</b>' : ''}</span></button>${heart(s)}</div>`;
+const ago = s => Math.max(0, Math.floor((Date.now() - Date.parse(s.stats.last)) / 864e5));
+const proof = s => { const x = s.stats; if (!x) return s.ark ? `<span class="pf"><span>Kom troligen via Battle Pass, event eller paket</span>${ev(s)}</span>` : ''; if (s.ark) return `<span class="pf"><span>Senast i shopen: <b>${short(x.last)}</b></span><span>Det är <b>${dg(ago(s))}</b> sedan</span><span>Totalt i shopen: <b>${dg(x.days)}</b></span>${ev(s)}</span>`; return prev(s) ? `<span class="pf"><span>Förra gången i shopen: <b>${short(x.last)}</b></span><span>Kom tillbaka efter <b>${dg(x.away)}</b></span><span>Totalt i shopen: <b>${dg(x.days)}</b></span>${ev(s)}</span>` : `<span class="pf"><span>Totalt i shopen: <b>${dg(x.days)}</b></span>${ev(s)}</span>`; };
+const card = s => `<div class="c"><button data-o="${esc(s.key)}"><span class="pic" style="background:${col(s)[0]}">${art(s)}${place(s)}${time(s)}</span><span class="tx"><strong>${esc(s.name)}</strong>${tag(s)}${s.event ? `<b>${where(s)}</b>` : ''}<small>${s.event ? '' : s.ark ? 'Varit i shopen?' : 'Varit i shopen förut?'}</small><b class="${prev(s) ? 'yes' : 'no'}">${before(s)}</b>${proof(s)}${back(s) ? '<b class="here">❤️ Ditt skin är här!</b>' : ''}</span></button>${heart(s)}</div>`;
 const heart = s => `<button class="fav" data-n="${esc(s.key)}" aria-pressed="${isFav(s)}" aria-label="Mina skins: ${esc(s.name)}"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 35C6 25 3 19 4 13c1-7 11-9 16-1 5-8 15-6 16 1 1 6-2 12-16 22z"/></svg></button>`;
 const FL = { alla: ['Alla', () => true], rar: ['Raraste', s => ['ULTRARARE', 'SUPERRARE'].includes(cls(s))], ny: ['Nya', s => !!s.stats?.isNew], back: ['Tillbaka idag', s => fresh(s) && s.stats?.away != null], natt: ['Sista dagen', tonight], event: ['Event', s => s.event || !!extra(s)], mina: ['Mina skins', isFav] };
 // Ovanligast = färst shopdagar per år. Lika? Då vinner det som var borta längst.
@@ -81,9 +82,9 @@ const sorted = () => { const b = best(); return [...b, ...data.skins.filter(s =>
 
 function list() {
   $('chips').innerHTML = Object.entries(FL).map(([k, [l]]) => `<button data-f="${k}" aria-pressed="${f === k}">${l}</button>`).join('');
-  const L = [...sorted(), ...only()].filter(FL[f][1]).filter(s => (s.name + ' ' + s.theme).toLowerCase().includes(q));
-  $('count').textContent = L.length ? L.length + (L.length === 1 ? ' skin' : ' skins') : q ? 'Det skinnet är inte i shopen idag.' : f === 'mina' ? 'Inget av dina skins är här idag. Tryck på hjärtat på ett skin du gillar.' : 'Inga skins här just nu.';
-  const gone = f === 'mina' && !q ? fav.filter(x => !find(x.key)) : [];
+  const L = [...sorted(), ...only()].filter(FL[f][1]);
+  $('count').textContent = L.length ? L.length + (L.length === 1 ? ' skin' : ' skins') : f === 'mina' ? 'Inget av dina skins är här idag. Tryck på hjärtat på ett skin du gillar.' : 'Inga skins här just nu.';
+  const gone = f === 'mina' ? fav.filter(x => !data.skins.some(s => s.key === x.key) && !x.key.startsWith('event:')) : [];
   $('list').innerHTML = L.map(card).join('') + gone.map(x => `<div class="c"><button data-forget="${esc(x.key)}" style="padding:16px;gap:6px"><h3>${esc(x.name)}</h3><span class="m">Inte i shopen just nu. Vi säger till på sidan när det är tillbaka. Tryck här för att ta bort.</span></button></div>`).join('');
 }
 function draw() {
@@ -132,15 +133,15 @@ function mine() {
 }
 const fact = s => [s.fact, extra(s)?.how].filter(Boolean).join(' ');
 const kinds = s => { const x = s.stats; if (!x) return []; if (!prev(s)) return ['Ny']; return [Date.now() - Date.parse(x.first) > 5 * 365.25 * 864e5 && 'Gammalt', x.score >= 65 && 'Kommer sällan', x.away >= 365 && 'Var länge borta'].filter(Boolean); };
-function show(key) {
+function show(key) { if (!ark) loadArk().then(() => { if (ark && $('dlg').open && $('dlg').dataset.k === key) show(key); }); $('dlg').dataset.k = key;
   const s = find(key), x = s?.stats; if (!s) return;
   const dl = R => `<dl>${R.filter(r => r[1]).map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`;
-  const bevis = x ? `<h3>Beviset</h3><div class="ans ${prev(s) ? 'yes' : 'no'}"><small>Har det varit i shopen förut?</small><strong>${prev(s) ? 'JA' : 'NEJ'}</strong>${prev(s) ? times(prev(s)) + ' före det här besöket' : 'Det här är första gången!'}</div>${dl([['Första gången', short(x.first)], ['Förra gången i shopen', x.last && short(x.last)], ['Kom tillbaka efter', x.away != null && dg(x.away)], ['Totalt i shopen', dg(x.days)], ['Längsta väntan någonsin', x.longest != null && dg(x.longest)], ['Fanns i event', extra(s)?.when]])}`
+  const bevis = x ? `<h3>Beviset</h3><div class="ans ${prev(s) ? 'yes' : 'no'}"><small>${s.ark ? 'Har det varit i shopen?' : 'Har det varit i shopen förut?'}</small><strong>${prev(s) ? 'JA' : 'NEJ'}</strong>${prev(s) ? times(prev(s)) + (s.ark ? ' sedan 2017' : ' före det här besöket') : 'Det här är första gången!'}</div>${dl([['Första gången', short(x.first)], [s.ark ? 'Senast i shopen' : 'Förra gången i shopen', x.last && short(x.last)], ['Sedan dess', s.ark && dg(ago(s))], ['Kom tillbaka efter', x.away != null && dg(x.away)], ['Totalt i shopen', dg(x.days)], ['Längsta väntan någonsin', x.longest != null && dg(x.longest)], ['Fanns i event', extra(s)?.when]])}`
     + (ten(s) ? `<details><summary>Varför ${ten(s)} av 10?</summary><p>Skinnet brukar vara i shopen ungefär ${x.perYear.toLocaleString('sv-SE')} dagar per år. Ju färre dagar, desto högre poäng. Hur länge det var borta sist räknas inte in.</p></details>` : '')
     + (x.log?.length ? `<details><summary>Visa hela historiken</summary><ol class="log" reversed>${[...x.log].reverse().map(([a, b]) => `<li>${short(a)} ${b ? 'till ' + short(b) : 'och är kvar nu'}</li>`).join('')}</ol><p>Listan går så långt tillbaka som itemshop.gg har sparat.</p></details>` : '')
     + `<details><summary>Kommer det tillbaka?</summary><p>Det vet ingen. Epic berättar inte det i förväg.${x.longest ? ` Den längsta väntan hittills var ${dg(x.longest)}.` : ''}</p></details>`
-    : s.event ? '' : '<p>Historiken är inte hämtad än, så vi kan inte visa några bevis.</p>';
-  $('dlg').innerHTML = `<div class="dp" style="background:${col(s)[0]}">${art(s, true)}</div><div><h2 id="dn">${esc(s.name)}</h2>${tag(s)} ${kinds(s).map(k => `<span class="kd">${k}</span>`).join(' ')}${fact(s) ? `<p>${esc(fact(s))}</p>` : ''}${meter(s)}${bevis}<div class="left">Hur länge är det kvar?<strong data-t="${esc(s.key)}">${left(s)}</strong>${s.until ? 'Försvinner ' + day(Date.parse(s.until) + 999, { day: 'numeric', month: 'long' }) + ' kl. ' + new Date(Date.parse(s.until) + 999).toLocaleTimeString('sv-SE', { timeZone: SE, hour: '2-digit', minute: '2-digit' }) : ''}</div>${dl([['Hur får man det?', where(s)], ['Pris', s.price != null ? s.price.toLocaleString('sv-SE') + ' V-Bucks' : s.pack && 'Finns i ' + s.pack], ['Spelets färgklass', s.rarity]])}<div class="act"><button data-x>Stäng</button></div><div class="own"><label>${mypic(s) ? 'Byt min bild' : 'Använd en egen bild'}<input type="file" id="pic" accept="image/*"></label>${mypic(s) ? '<button data-del>Ta bort min bild</button>' : ''}<p id="pm" role="status">Din bild sparas bara i den här mobilen.</p></div></div>`;
+    : s.event ? '' : s.ark ? '<h3>Beviset</h3><div class="ans no"><small>Har det varit i shopen?</small><strong>NEJ</strong>Inte enligt itemshop.gg, som har shopen sparad sedan 2017.</div>' : '<p>Historiken är inte hämtad än, så vi kan inte visa några bevis.</p>';
+  $('dlg').innerHTML = `<div class="dp" style="background:${col(s)[0]}">${art(s, true)}</div><div><h2 id="dn">${esc(s.name)}</h2>${tag(s)} ${kinds(s).map(k => `<span class="kd">${k}</span>`).join(' ')}${fact(s) ? `<p>${esc(fact(s))}</p>` : ''}${meter(s)}${bevis}${s.ark ? '' : `<div class="left">Hur länge är det kvar?<strong data-t="${esc(s.key)}">${left(s)}</strong>${s.until ? 'Försvinner ' + day(Date.parse(s.until) + 999, { day: 'numeric', month: 'long' }) + ' kl. ' + new Date(Date.parse(s.until) + 999).toLocaleTimeString('sv-SE', { timeZone: SE, hour: '2-digit', minute: '2-digit' }) : ''}</div>`}${dl([['Hur får man det?', s.ark ? (extra(s)?.where || (s.stats ? 'Har sålts i shopen' : 'Troligen Battle Pass, event eller paket')) : where(s)], ['Tema', s.ark && s.theme], ['Pris', s.price != null ? s.price.toLocaleString('sv-SE') + ' V-Bucks' : s.pack && 'Finns i ' + s.pack], ['Spelets färgklass', s.rarity]])}${styles(s).length > 1 ? `<h3>Stilar</h3><p>${styles(s).map(esc).join(', ')}</p>` : ''}${kin(s).length ? `<h3>Fler varianter</h3><div class="kin">${kin(s).map(o => `<button data-o="${esc(o.key)}">${o.img ? `<img src="${esc(o.img)}" alt="" width="80" height="80" loading="lazy">` : ''}${esc(o.name)}</button>`).join('')}</div>` : ''}<div class="act"><button data-x>Stäng</button></div><div class="own"><label>${mypic(s) ? 'Byt min bild' : 'Använd en egen bild'}<input type="file" id="pic" accept="image/*"></label>${mypic(s) ? '<button data-del>Ta bort min bild</button>' : ''}<p id="pm" role="status">Din bild sparas bara i den här mobilen.</p></div></div>`;
   const save = v => { const o = pics[key]; if (v) pics[key] = v; else delete pics[key];
     if (!store('skinkollen-bilder', pics)) { if (o) pics[key] = o; else delete pics[key]; $('pm').textContent = 'Det gick inte att spara. Ta bort en annan egen bild först.'; return; } draw(); show(key); };
   $('pic').onchange = e => { const u = e.target.files[0]; if (!u) return; const i = new Image(), h = URL.createObjectURL(u);
@@ -150,10 +151,12 @@ function show(key) {
   const del = $('dlg').querySelector('[data-del]'); if (del) del.onclick = () => save();
   if (!$('dlg').open) $('dlg').showModal(); $('dlg').scrollTop = 0;
 }
-$('dlg').onclick = e => { if (e.target === $('dlg') || e.target.closest('[data-x]')) $('dlg').close(); };
+$('dlg').onclick = e => { const o = e.target.closest('[data-o]'); if (o) { show(o.dataset.o); return; } if (e.target === $('dlg') || e.target.closest('[data-x]')) $('dlg').close(); };
 document.body.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b || b.closest('dialog')) return; const d = b.dataset;
   if (d.o) show(d.o);
+  else if (d.s) { $('q').value = d.s; hits = 30; search(); }
+  else if ('more' in d) { hits += 30; search(); }
   else if (d.q) answer(+d.q);
   else if ('nq' in d) newQuiz();
   else if ('nf' in d) { factNo++; drawFact(); }
@@ -166,7 +169,41 @@ document.body.addEventListener('click', e => {
 
 // data.json görs av GitHub Actions. Är den gammal hämtar sidan dagens shop direkt, utan nyckel.
 const old = () => !data.shopDate || data.shopDate < new Date().toISOString().slice(0, 10);
-$('q').oninput = e => { q = e.target.value.trim().toLowerCase(); list(); };
+// Sökning bland alla skins. arkiv.json hämtas först när någon söker.
+const T0 = Date.UTC(2017, 9, 1), iso = n => new Date(T0 + n * 864e5).toISOString();
+const norm = v => String(v || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');
+const loadArk = () => arkWait ??= Promise.all([fetch('arkiv.json').then(r => { if (!r.ok) throw 0; return r.json(); }), fetch('familj.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([a, fam]) => {
+  const L = a.skins.filter(x => x.name && Array.isArray(x.log)); for (const x of L) { x.key = 'fn:item:' + x.id; x.n = norm(x.name); x.s = norm(x.set); x.fam = Object.keys(fam).filter(k => fam[k].includes(x.name)); x.f = x.fam.map(norm).join(' '); }
+  ark = { L, map: new Map(L.map(x => [x.key, x])) }; }).catch(() => { arkWait = null; });
+function full(x) {
+  const live = data.skins.find(s => s.key === x.key) || only().find(s => s.name === x.name); if (live) return live;
+  if (!x.rec) { const st = []; for (let i = 0; i < x.log.length; i += 2) st.push({ start: iso(x.log[i]), end: x.log[i + 1] < 0 ? iso(Math.floor((Date.now() - T0) / 864e5)) : iso(x.log[i] + x.log[i + 1]) });
+    const c = calcStats(st); if (c) { c.arrived = null; c.last ??= c.first; }
+    x.rec = { key: x.key, name: x.name, theme: x.set, rarity: x.rarity, img: x.img, big: x.big, stats: c, ark: true, arrived: c?.last || 'aldrig' }; }
+  return x.rec;
+}
+function lookup(v) {
+  const w = norm(v); if (w.length < 2) return [];
+  const p = x => x.n === w ? 0 : x.f.split(' ').includes(w) ? 1 : x.n.startsWith(w) ? 2 : x.n.includes(w) ? 3 : w.length > 2 && x.s.includes(w) ? 4 : 9;
+  return ark.L.map(x => [p(x), x]).filter(r => r[0] < 9).sort((a, b) => a[0] - b[0] || a[1].name.localeCompare(b[1].name, 'sv')).map(r => r[1]);
+}
+const dist = (a, b) => { let r = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const n = [i]; for (let j = 1; j <= b.length; j++) n[j] = Math.min(r[j] + 1, n[j - 1] + 1, r[j - 1] + (a[i - 1] !== b[j - 1])); r = n; } return r[b.length]; };
+function guess(v) { const w = norm(v); if (w.length < 4) return null; let best = [3, null]; for (const x of ark.L) for (const t of [x.n, ...x.name.split(/\s+/).map(norm)]) if (t.length > 3 && Math.abs(t.length - w.length) < 3) { const d = dist(w, t); if (d < best[0]) best = [d, t === x.n ? x.name : x.name.split(/\s+/).find(y => norm(y) === t)]; } return best[1]; }
+async function search() {
+  const v = $('q').value.trim(); $('res').innerHTML = ''; if (!v) { $('qs').textContent = ''; return; }
+  if (!ark) { $('qs').textContent = 'Letar …'; await loadArk(); if (v !== $('q').value.trim()) return; }
+  if (!ark) { $('qs').textContent = 'Det gick inte att hämta alla skins. Försök igen.'; return; }
+  const L = lookup(v);
+  if (norm(v).length < 2) { $('qs').textContent = 'Skriv minst två bokstäver.'; return; }
+  if (!L.length) { const g = guess(v); $('qs').innerHTML = `Hittade inget som heter så.${g ? ` Menade du <button class="lnk" data-s="${esc(g)}">${esc(g)}</button>?` : ''}`; return; }
+  const R = L.slice(0, 300).map(full), top = R.filter(s => s.stats?.score).sort((a, b) => a.stats.perYear - b.stats.perYear)[0];
+  $('qs').textContent = `${L.length} ${L.length === 1 ? 'skin' : 'skins'}.${R.length > 2 && top ? ` Mest ovanligt i shopen: ${top.name}, ${dg(top.stats.days)} totalt.` : ''}`;
+  $('res').innerHTML = R.slice(0, hits).map(card).join('') + (R.length > hits ? '<button class="big2 more" data-more>Visa fler</button>' : '');
+}
+const kin = s => { if (!ark) return []; const x = ark.map.get(s.key) || ark.L.find(o => o.name === s.name); if (!x) return [];
+  return ark.L.filter(o => o !== x && o.name !== x.name && (x.fam.some(k => o.fam.includes(k)) || (x.n.length > 4 && o.n.includes(x.n)) || (o.n.length > 4 && x.n.includes(o.n)))).slice(0, 24); };
+const styles = s => (ark?.map.get(s.key)?.styles || []).filter(n => !/^(default(default)?|on|off|none|\d+)$/i.test(n));
+let qt; $('q').onfocus = loadArk; $('q').oninput = () => { hits = 30; clearTimeout(qt); qt = setTimeout(search, 180); };
 let busy = false;
 setInterval(() => document.querySelectorAll('[data-t]').forEach(x => { const s = find(x.dataset.t); if (s) x.textContent = left(s); }), 30000);
 async function start() {

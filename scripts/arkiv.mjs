@@ -10,7 +10,7 @@ const old = new Map(((await json(file))?.skins || []).map(s => [s.id, s]));
 const shop = new Set(((await json(new URL('../data.json', import.meta.url)))?.skins || []).map(s => s.key));
 const r = await fetch(cat, { headers: UA, signal: AbortSignal.timeout(90000) });
 if (!r.ok) throw new Error('Katalogen svarade ' + r.status);
-const all = (await r.json()).data.filter(x => x.type?.value === 'outfit' && x.name && !/^(TBD|NPC|null|\?+)$/i.test(x.name));
+const all = (await r.json()).data.filter(x => x.type?.value === 'outfit' && x.name && !/_TBD_/.test(x.id) && !/^(TBD|NPC|null|\?+)$/i.test(x.name));
 if (all.length < 500 && !process.env.CAT_URL) throw new Error('Katalogen ser ofullständig ut: ' + all.length);
 const seen = {};
 const skins = all.map(x => {

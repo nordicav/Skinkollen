@@ -44,9 +44,9 @@ export function calcStats(stays, now = Date.now()) {
   const perYear = isNew ? null : pastDays / Math.max(1, age / 365.25);
   const score = isNew ? null : Math.max(1, Math.min(99, Math.round(100 * Math.exp(-perYear / 15))));
   return { first: new Date(v[0].a).toISOString().slice(0, 10), visits: v.length, days: pastDays + curDays,
-    last: past.length ? new Date(past.at(-1).b).toISOString().slice(0, 10) : null,
+    last: past.length ? new Date(Math.max(past.at(-1).a, past.at(-1).b - 1)).toISOString().slice(0, 10) : null,
     away: cur && past.length ? gaps.at(-1) : null, longest: gaps.length ? Math.max(...gaps) : null,
-    perYear: perYear === null ? null : Math.round(perYear * 10) / 10, score, isNew, log: v.map(s => [new Date(s.a).toISOString().slice(0, 10), s.b > now ? null : new Date(s.b).toISOString().slice(0, 10)]),
+    perYear: perYear === null ? null : Math.round(perYear * 10) / 10, score, isNew, log: v.map(s => [new Date(s.a).toISOString().slice(0, 10), s.b > now ? null : new Date(Math.max(s.a, s.b - 1)).toISOString().slice(0, 10)]),
     arrived: cur ? new Date(cur.a).toISOString().slice(0, 10) : null };
 }
 // Klasserna bygger på dagar i shopen per år, avrundat. Texten på sidan ska säga samma sak.
