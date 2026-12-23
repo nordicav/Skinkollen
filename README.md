@@ -1,0 +1,21 @@
+# Skinkollen
+Inofficiell svensk fansida som visar dagens Fortnite-shop. Gratis och utan reklam.
+
+## Kom igång
+1. Lägg filerna i ett offentligt projekt med grenen `main`.
+2. Settings > Pages > Source: välj **GitHub Actions**.
+3. Skapa en gratis nyckel på https://itemshop.gg/account#api (inloggning med Discord).
+4. Settings > Secrets and variables > Actions > New repository secret. Namn: `ITEMSHOP_API_KEY`.
+5. Actions > Uppdatera Skinkollen > Run workflow.
+
+Lägg aldrig nyckeln i en fil. Utan nyckel fungerar shop, bilder och priser, men inte statistiken.
+
+## Så fungerar det
+- `scripts/update.mjs` körs av GitHub Actions efter shopbytet och skriver `data.json`.
+- Är `data.json` gammal hämtar webbsidan dagens shop direkt, utan nyckel.
+- Misslyckas hämtningen behålls den senaste fungerande datan.
+- `shop.js`: ovanlighet = `100 * e^(-dagar per år / 15)`, räknat före det pågående besöket. Frånvaro räknas för sig.
+- Klasserna (ULTRARARE till VANLIG) bygger på dagar i shopen per år. Gränserna finns i `level` i `shop.js`.
+- `event.json`: skins från event. Fylls i för hand.
+- `fakta.json`: egna korta fakta, valfria.
+- Test: `npm test`

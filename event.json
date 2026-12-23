@@ -1,0 +1,20 @@
+[
+ {
+  "name": "Snaffle",
+  "until": "2027-01-08T14:00:00Z",
+  "where": "Gratis i Winterfest",
+  "how": "Öppna fyra julklappar i stugan i spelet. Sedan kan du ta Snaffle."
+ },
+ {
+  "name": "Tanker",
+  "until": "2027-01-08T14:00:00Z",
+  "where": "Gratis i Winterfest",
+  "how": "Öppna åtta julklappar i stugan i spelet. Sedan kan du ta Tanker."
+ },
+ {
+  "name": "Post Malone",
+  "shop": true,
+  "where": "Shop och event",
+  "how": "De bästa i Post Malone Icon Cup vann skinnet gratis i december 2026."
+ }
+]
