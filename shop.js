@@ -46,7 +46,7 @@ export function calcStats(stays, now = Date.now()) {
   return { first: new Date(v[0].a).toISOString().slice(0, 10), visits: v.length, days: pastDays + curDays,
     last: past.length ? new Date(past.at(-1).b).toISOString().slice(0, 10) : null,
     away: cur && past.length ? gaps.at(-1) : null, longest: gaps.length ? Math.max(...gaps) : null,
-    perYear: perYear === null ? null : Math.round(perYear * 10) / 10, score, isNew,
+    perYear: perYear === null ? null : Math.round(perYear * 10) / 10, score, isNew, log: v.map(s => [new Date(s.a).toISOString().slice(0, 10), s.b > now ? null : new Date(s.b).toISOString().slice(0, 10)]),
     arrived: cur ? new Date(cur.a).toISOString().slice(0, 10) : null };
 }
 // Klasserna bygger på dagar i shopen per år, avrundat. Texten på sidan ska säga samma sak.

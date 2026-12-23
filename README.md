@@ -16,6 +16,7 @@ Lägg aldrig nyckeln i en fil. Utan nyckel fungerar shop, bilder och priser, men
 - Misslyckas hämtningen behålls den senaste fungerande datan.
 - `shop.js`: ovanlighet = `100 * e^(-dagar per år / 15)`, räknat före det pågående besöket. Frånvaro räknas för sig.
 - Klasserna (ULTRARARE till VANLIG) bygger på dagar i shopen per år. Gränserna finns i `level` i `shop.js`.
+- Ovanligast idag = färst shopdagar per år. Vid lika vinner det som var borta längst.
 - `event.json`: skins från event. Fylls i för hand.
 - `fakta.json`: egna korta fakta, valfria.
 - Test: `npm test`

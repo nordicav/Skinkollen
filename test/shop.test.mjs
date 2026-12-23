@@ -3,7 +3,7 @@ import { calcStats, level, readShop, merge } from '../shop.js';
 const now = Date.parse('2026-12-23T12:00:00Z'), z = (a, b) => ({ start: a + 'T00:00:00Z', end: b ? b + 'T00:00:00Z' : null, state: b ? 'past' : 'now' });
 test('ovanlighet och frånvaro är skilda', () => {
   const a = calcStats([z('2019-12-01', '2019-12-05'), z('2025-12-01', '2025-12-05'), z('2026-12-23')], now);
-  assert.equal(a.away, 383); assert.equal(a.visits, 3); assert.equal(a.days, 9); assert.equal(level(a), 'ULTRARARE');
+  assert.equal(a.away, 383); assert.equal(a.visits, 3); assert.equal(a.days, 9); assert.deepEqual(a.log.at(-1), ['2026-12-23', null]); assert.equal(a.last, '2025-12-05'); assert.equal(level(a), 'ULTRARARE');
   const often = []; for (let y = 2019; y < 2026; y++) often.push(z(y + '-03-01', y + '-04-01')); often.push(z('2026-12-23'));
   const b = calcStats(often, now); assert.ok(b.away > 600); assert.equal(level(b), 'VANLIG');
 });
