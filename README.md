@@ -24,3 +24,4 @@ Lägg aldrig nyckeln i en fil. Utan nyckel fungerar shop, bilder och priser, men
 ## Sök bland alla skins
 - `scripts/arkiv.mjs` skriver `arkiv.json`: katalogen från fortnite-api.com och shophistorik från itemshop.gg. Efter första körningen hämtas bara nytt och ändrat.
 - `familj.json`: varianter som inte går att hitta på namnet, till exempel Cobb och P-1000 för Peely.
+- `ursprung.json`: hur skins som aldrig sålts delades ut. Ifylld för hand. Saknas ett skin står det "troligen".
