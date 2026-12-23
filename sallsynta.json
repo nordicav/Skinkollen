@@ -1,0 +1,92 @@
+[
+ {
+  "key": "fn:item:CID_090_Athena_Commando_M_Tactical",
+  "name": "Rogue Agent",
+  "img": "https://fortnite-api.com/images/cosmetics/br/cid_090_athena_commando_m_tactical/smallicon.png",
+  "days": 1,
+  "visits": 1,
+  "last": "2018-09-15",
+  "from": "Startpaket för riktiga pengar"
+ },
+ {
+  "key": "fn:item:CID_259_Athena_Commando_M_StreetOps",
+  "name": "Reflex",
+  "img": "https://fortnite-api.com/images/cosmetics/br/cid_259_athena_commando_m_streetops/smallicon.png",
+  "days": 2,
+  "visits": 1,
+  "last": "2019-03-04",
+  "from": null
+ },
+ {
+  "key": "fn:item:CID_753_Athena_Commando_F_Hostile",
+  "name": "Rue",
+  "img": "https://fortnite-api.com/images/cosmetics/br/cid_753_athena_commando_f_hostile/smallicon.png",
+  "days": 2,
+  "visits": 2,
+  "last": "2020-05-27",
+  "from": null
+ },
+ {
+  "key": "fn:item:CID_478_Athena_Commando_F_WorldCup",
+  "name": "World Warrior",
+  "img": "https://fortnite-api.com/images/cosmetics/br/cid_478_athena_commando_f_worldcup/smallicon.png",
+  "days": 3,
+  "visits": 1,
+  "last": "2019-07-28",
+  "from": null
+ },
+ {
+  "key": "fn:item:CID_376_Athena_Commando_M_DarkShaman",
+  "name": "Shaman",
+  "img": "https://fortnite-api.com/images/cosmetics/br/cid_376_athena_commando_m_darkshaman/smallicon.png",
+  "days": 5,
+  "visits": 4,
+  "last": "2019-12-02",
+  "from": null
+ },
+ {
+  "key": "fn:item:CID_A_106_Athena_Commando_F_FuturePinkGoal",
+  "name": "The Champion",
+  "img": "https://fortnite-api.com/images/cosmetics/br/cid_a_106_athena_commando_f_futurepinkgoal/smallicon.png",
+  "days": 5,
+  "visits": 1,
+  "last": "2021-05-31",
+  "from": null
+ },
+ {
+  "key": "fn:item:CID_A_196_Athena_Commando_F_FNCSGreen",
+  "name": "Major Glory",
+  "img": "https://fortnite-api.com/images/cosmetics/br/cid_a_196_athena_commando_f_fncsgreen/smallicon.png",
+  "days": 5,
+  "visits": 1,
+  "last": "2021-09-06",
+  "from": null
+ },
+ {
+  "key": "fn:item:CID_A_271_Athena_Commando_M_FNCS_Purple",
+  "name": "Victor Elite",
+  "img": "https://fortnite-api.com/images/cosmetics/br/cid_a_271_athena_commando_m_fncs_purple/smallicon.png",
+  "days": 5,
+  "visits": 1,
+  "last": "2021-11-22",
+  "from": null
+ },
+ {
+  "key": "fn:item:CID_761_Athena_Commando_M_CycloneSpace",
+  "name": "Astro Jack",
+  "img": "https://fortnite-api.com/images/cosmetics/br/cid_761_athena_commando_m_cyclonespace/smallicon.png",
+  "days": 6,
+  "visits": 1,
+  "last": "2020-04-27",
+  "from": null
+ },
+ {
+  "key": "fn:item:CID_703_Athena_Commando_M_Cyclone",
+  "name": "Travis Scott",
+  "img": "https://fortnite-api.com/images/cosmetics/br/cid_703_athena_commando_m_cyclone/smallicon.png",
+  "days": 6,
+  "visits": 1,
+  "last": "2020-04-27",
+  "from": null
+ }
+]

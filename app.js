@@ -91,12 +91,17 @@ function draw() {
   $('date').textContent = data.shopDate ? day(data.shopDate, { weekday: 'long', day: 'numeric', month: 'long' }).replace(/^./, c => c.toUpperCase()) : '';
   $('attr').href = data.attribution || 'https://itemshop.gg/fortnite';
   const top = best(), b = top[0] || sorted()[0], x = b?.stats;
-  $('hero').hidden = !b; if (b) $('hero').innerHTML = `<div><span class="lbl">${top.length ? 'Mest ovanligt idag' : 'I shopen idag'}</span><h1>${esc(b.name)}</h1></div><div class="hx">${tag(b)}${top.length ? `<span class="num">${x.days}<small>${x.days === 1 ? 'dag' : 'dagar'} i shopen sedan ${x.first.slice(0, 4)}</small></span><b>Förra gången: ${short(x.last)}</b>` : ''}${time(b)}<button data-o="${esc(b.key)}">${top.length ? 'Visa mer' : 'Visa mer'}</button></div><div class="hp">${art(b, true)}</div>`;
+  $('hero').hidden = !b; if (b) $('hero').innerHTML = `<div><span class="lbl">${top.length ? 'Mest ovanligt i shopen idag' : 'I shopen idag'}</span><h1>${esc(b.name)}</h1></div><div class="hx">${tag(b)}${top.length ? `<span class="num">${x.days}<small>${x.days === 1 ? 'dag' : 'dagar'} i shopen sedan ${x.first.slice(0, 4)}</small></span><b>Förra gången: ${short(x.last)}</b>` : ''}${time(b)}<button data-o="${esc(b.key)}">${top.length ? 'Visa mer' : 'Visa mer'}</button></div><div class="hp">${art(b, true)}</div>`;
   $('topp').hidden = top.length < 3; $('t3').innerHTML = top.slice(0, 3).map((s, i) => `<li><button data-o="${esc(s.key)}"><i>${i + 1}</i>${art(s)}<span><strong>${esc(s.name)}</strong><b>${dg(s.stats.days)} i shopen sedan ${s.stats.first.slice(0, 4)}</b><small>Förra gången: ${short(s.stats.last)}</small></span></button></li>`).join('');
   records(); makeFacts(); newQuiz();
   const n = k => data.skins.filter(FL[k][1]).length;
   $('st').innerHTML = [['alla', n('alla'), 'skins i shopen'], ['natt', n('natt'), 'har sista dagen'], ['event', only().length, 'gratis i event']].map(([k, v, t]) => `<button data-f="${k}"><span class="big">${v}</span>${t}</button>`).join('');
   mine(); list();
+}
+let ever = [], evAll = false;
+function drawEver() {
+  $('ever').hidden = !ever.length; $('em').hidden = evAll || ever.length <= 3;
+  $('el').innerHTML = ever.slice(0, evAll ? 10 : 3).map((s, i) => `<li><button data-o="${esc(s.key)}"><i>${i + 1}</i>${s.img ? `<img class="art" src="${esc(s.img)}" alt="" width="128" height="128" loading="lazy">` : tale(s)}<span><strong>${esc(s.name)}</strong><b>Bara ${dg(s.days)} i shopen</b><small>Senast ${short(s.last)}, ${dg(Math.floor((Date.now() - Date.parse(s.last)) / 864e5))} sedan</small></span></button></li>`).join('');
 }
 function records() {
   const S = data.skins.filter(s => s.stats), G = S.filter(s => s.stats.away != null), by = (L, g) => [...L].sort((a, b) => g(b) - g(a))[0];
@@ -134,7 +139,7 @@ function mine() {
 const fact = s => [s.fact, extra(s)?.how].filter(Boolean).join(' ');
 const kinds = s => { const x = s.stats; if (!x) return []; if (!prev(s)) return ['Ny']; return [Date.now() - Date.parse(x.first) > 5 * 365.25 * 864e5 && 'Gammalt', x.score >= 65 && 'Kommer sällan', x.away >= 365 && 'Var länge borta'].filter(Boolean); };
 function show(key) { if (!ark) loadArk().then(() => { if (ark && $('dlg').open && $('dlg').dataset.k === key) show(key); }); $('dlg').dataset.k = key;
-  const s = find(key), x = s?.stats; if (!s) return;
+  const s = find(key), x = s?.stats; if (!s) { if (!ark) loadArk().then(() => { if (ark && find(key)) show(key); }); return; }
   const dl = R => `<dl>${R.filter(r => r[1]).map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`;
   const bevis = x ? `<h3>Historik i shopen</h3><div class="ans ${prev(s) ? 'yes' : 'no'}"><small>${s.ark ? 'Har det varit i shopen?' : 'Har det varit i shopen förut?'}</small><strong>${prev(s) ? 'JA' : 'NEJ'}</strong>${prev(s) ? times(prev(s)) + (s.ark ? ' sedan 2017' : ' före det här besöket') : 'Det här är första gången!'}</div>${dl([['Första gången', short(x.first)], [s.ark ? 'Senast i shopen' : 'Förra gången i shopen', x.last && short(x.last)], ['Sedan dess', s.ark && dg(ago(s))], ['Tid mellan gångerna', x.away != null && dg(x.away)], ['Totalt i shopen', dg(x.days)], ['Längsta väntan någonsin', x.longest != null && dg(x.longest)], ['Fanns i event', extra(s)?.when]])}`
     + (ten(s) ? `<details><summary>Varför ${ten(s)} av 10?</summary><p>Skinnet brukar vara i shopen ungefär ${x.perYear.toLocaleString('sv-SE')} dagar per år. Ju färre dagar, desto högre poäng. Hur länge det var borta sist räknas inte in.</p></details>` : '')
@@ -155,7 +160,8 @@ $('dlg').onclick = e => { const o = e.target.closest('[data-o]'); if (o) { show(
 document.body.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b || b.closest('dialog')) return; const d = b.dataset;
   if (d.o) show(d.o);
-  else if (d.s) { $('q').value = d.s; hits = 30; search(); }
+  else if (d.s) { $('q').value = d.s; hits = 30; search(); if (b.closest('#ever')) $('sok').scrollIntoView(); }
+  else if ('em' in d) { evAll = true; drawEver(); }
   else if ('more' in d) { hits += 30; search(); }
   else if (d.q) answer(+d.q);
   else if ('nq' in d) newQuiz();
@@ -210,6 +216,8 @@ async function start() {
   if (busy) return; busy = true;
   try { const r = await fetch('event.json', { cache: 'no-cache' }); if (r.ok) { const e = await r.json(); if (Array.isArray(e)) events = e; } } catch { }
   try { const r = await fetch('data.json', { cache: 'no-cache' }); if (r.ok) { const d = await r.json(); if (Array.isArray(d.skins) && (d.shopDate || '') >= (data.shopDate || '')) data = d; } } catch { }
+  try { const r = await fetch('sallsynta.json', { cache: 'no-cache' }); if (r.ok) { const e = await r.json(); if (Array.isArray(e)) ever = e; } } catch { }
+  drawEver();
   if (old()) try { const r = await fetch(API + '/shop/fortnite'); if (r.ok) { const s = readShop(await r.json()); if (s.skins.length && s.shopDate >= (data.shopDate || '')) data = merge(s, data); } } catch { }
   $('note').hidden = !old(); $('note').textContent = data.shopDate ? 'Dagens shop har inte kommit in än. Du ser den senaste vi har.' : 'Det gick inte att hämta shopen. Prova igen om en stund.';
   draw(); busy = false;
