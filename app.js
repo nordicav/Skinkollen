@@ -29,8 +29,8 @@ morot:'<path d="M50 34q-16-26-22-22t14 22zM50 34q0-32 8-30t2 30zM52 36q20-20 24-
 const M={Snowbell:'klocka',Krampus:'lykta','Nog Ops':'mugg',Kane:'polka','Ginger Gunner':'hus','Merry Marauder':'hus',Cutiepie:'paj',Elfina:'paket',Reina:'flinga',Fawna:'gran','Yuletide Ranger':'gran','Yule Trooper':'paket','Red-nosed Ranger':'kula','Red-Nosed Raider':'kula',Dolph:'slade',Rudy:'slade',Tuff:'slade','Snow Miku':'flinga','Miss Bunny Penny':'morot',Pitstop:'flagga',Siren:'glas',Synapse:'skiva',Bachii:'glas',Grimey:'skiva','Party Diva':'boll',Rustler:'hatt',Wrangler:'hatt',Drizzy:'skiva','Young Stoney':'skiva','Dark Bomber':'blixt',Psion:'glas'};
 const TM={Marvel:'skold','Dune: Part Three':'kompass','Kung Fu Panda':'nudlar','Family Guy':'tv','Smiling Friends':'tv','No Sweat':'blixt'};
 
-const LC = { 'EJ I SHOPEN': ['#fff', '#0a1550'],  ULTRARARE: ['#ffe100', '#0a1550'], SUPERRARE: ['#c4126b', '#fff'], RARE: ['#0b7f8c', '#fff'], VANLIG: ['#56637f', '#fff'], NY: ['#d2430c', '#fff'], EVENT: ['#117a43', '#fff'], 'OKÄND': ['#56637f', '#fff'] };
-const cls = s => s.event ? 'EVENT' : s.ark && !s.stats ? 'EJ I SHOPEN' : level(s.stats);
+const LC = { 'ALDRIG I SHOPEN': ['#fff', '#0a1550'],  ULTRARARE: ['#ffe100', '#0a1550'], SUPERRARE: ['#c4126b', '#fff'], RARE: ['#0b7f8c', '#fff'], VANLIG: ['#56637f', '#fff'], NY: ['#d2430c', '#fff'], EVENT: ['#117a43', '#fff'], 'OKÄND': ['#56637f', '#fff'] };
+const cls = s => s.event ? 'EVENT' : s.ark && !s.stats ? 'ALDRIG I SHOPEN' : level(s.stats);
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const own = (o, k) => Object.hasOwn(o, k) ? o[k] : undefined;
 const load = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v && Array.isArray(v) === Array.isArray(d) && typeof v === 'object' ? v : d; } catch { return d; } };
