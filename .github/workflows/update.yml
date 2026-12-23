@@ -37,7 +37,14 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add data.json arkiv.json sallsynta.json 2>/dev/null || git add data.json
           git diff --cached --quiet || { git commit -m "Dagens shop"; git pull --rebase origin main; git push; }
-      - run: mkdir _site && cp index.html app.js shop.js data.json event.json familj.json ursprung.json sallsynta.json _site/ && { cp arkiv.json _site/ 2>/dev/null || true; }
+      - name: Bygg sidan
+        run: |
+          mkdir _site && cp index.html app.js shop.js data.json event.json familj.json ursprung.json sallsynta.json _site/ && { cp arkiv.json _site/ 2>/dev/null || true; }
+          # Ny adress för koden vid varje version, så att mobilen aldrig blandar gammalt och nytt.
+          V=$(cat index.html app.js shop.js | sha1sum | cut -c1-8)
+          sed -i "s/app\.js\"/app.js?v=$V\"/" _site/index.html
+          sed -i "s#'\./shop\.js'#'./shop.js?v=$V'#" _site/app.js
+          grep -q "app.js?v=$V" _site/index.html && grep -q "shop.js?v=$V" _site/app.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
       - uses: actions/deploy-pages@v4
