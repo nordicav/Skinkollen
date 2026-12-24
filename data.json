@@ -1,23 +1,23 @@
 {
- "shopDate": "2026-12-23",
- "updatedAt": "2026-12-23T00:00:05.190Z",
- "expiresAt": "2026-12-24T00:00:00.000Z",
+ "shopDate": "2026-12-24",
+ "updatedAt": "2026-12-24T00:00:05.230Z",
+ "expiresAt": "2026-12-25T00:00:00.000Z",
  "stale": false,
  "attribution": "https://itemshop.gg/fortnite",
  "skins": [
   {
-   "key": "fn:item:Character_CrayonGush",
-   "name": "Allan",
-   "rarity": "Epic",
-   "theme": "Smiling Friends",
-   "price": 1500,
+   "key": "fn:item:Character_SandedFerry",
+   "name": "Serial Designation N",
+   "rarity": null,
+   "theme": "Murder Drones",
+   "price": 1600,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/qcGnlfKXbECqR0ZXq2O4tWSZdO2MGa1OwoXyMZfLlyo-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-crayongush-l-4c9add-256.webp",
-   "until": "2027-01-01T23:59:59.999Z",
-   "fact": "Från den animerade serien Smiling Friends.",
+   "img": "https://cdn.source.gs/fortnite/img/shop/M6cADi0tRgUJkBwabV-QZMswZMLKrv93I5b-jQ0v2R4-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/shop/M6cADi0tRgUJkBwabV-QZMswZMLKrv93I5b-jQ0v2R4-1024.webp",
+   "until": "2027-01-02T23:59:59.999Z",
+   "fact": null,
    "stats": {
-    "first": "2026-12-23",
+    "first": "2026-12-24",
     "visits": 1,
     "days": 1,
     "last": null,
@@ -28,27 +28,27 @@
     "isNew": true,
     "log": [
      [
-      "2026-12-23",
+      "2026-12-24",
       null
      ]
     ],
-    "arrived": "2026-12-23"
+    "arrived": "2026-12-24"
    },
-   "arrived": "2026-12-23"
+   "arrived": "2026-12-24"
   },
   {
-   "key": "fn:item:Character_RepsSlate",
-   "name": "Charlie",
-   "rarity": "Epic",
-   "theme": "Smiling Friends",
+   "key": "fn:item:Character_ShorterShrubs",
+   "name": "Uzi",
+   "rarity": null,
+   "theme": "Murder Drones",
    "price": 1500,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/EUKpJWBCLd94NQJ1G7X8vK5ooEwHGt6JOzUSMQnHBmA-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-repsslate-l-004a22-256.webp",
-   "until": "2027-01-01T23:59:59.999Z",
-   "fact": "Från den animerade serien Smiling Friends.",
+   "img": "https://cdn.source.gs/fortnite/img/shop/N7l8_tq46vZ-Go3MrzCA7ycSG928FH4lh6WoLPXuYX0-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/shop/N7l8_tq46vZ-Go3MrzCA7ycSG928FH4lh6WoLPXuYX0-1024.webp",
+   "until": "2027-01-02T23:59:59.999Z",
+   "fact": null,
    "stats": {
-    "first": "2026-12-23",
+    "first": "2026-12-24",
     "visits": 1,
     "days": 1,
     "last": null,
@@ -59,13 +59,907 @@
     "isNew": true,
     "log": [
      [
-      "2026-12-23",
+      "2026-12-24",
       null
      ]
     ],
-    "arrived": "2026-12-23"
+    "arrived": "2026-12-24"
    },
-   "arrived": "2026-12-23"
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_939_Athena_Commando_M_Football20_C_9OP0F",
+   "name": "Blitz Brigade",
+   "rarity": "Epic",
+   "theme": "Game Time Glory",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/f3o0UctTHhmMQvnej3paU5XAflO1yERVE-EbyZg6vb4-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-939-athena-commando-m-football20-c-l-cc39aa-512.webp",
+   "until": "2026-12-28T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-11-26",
+    "visits": 16,
+    "days": 62,
+    "last": "2026-11-30",
+    "away": 24,
+    "longest": 360,
+    "perYear": 10,
+    "score": 51,
+    "isNew": false,
+    "log": [
+     [
+      "2020-11-26",
+      "2020-11-29"
+     ],
+     [
+      "2021-02-05",
+      "2021-02-08"
+     ],
+     [
+      "2021-09-10",
+      "2021-09-13"
+     ],
+     [
+      "2022-02-10",
+      "2022-02-14"
+     ],
+     [
+      "2022-08-25",
+      "2022-08-28"
+     ],
+     [
+      "2022-09-11",
+      "2022-09-13"
+     ],
+     [
+      "2023-02-10",
+      "2023-02-13"
+     ],
+     [
+      "2024-02-08",
+      "2024-02-13"
+     ],
+     [
+      "2024-03-11",
+      "2024-03-13"
+     ],
+     [
+      "2024-03-28",
+      "2024-03-30"
+     ],
+     [
+      "2025-01-09",
+      "2025-01-13"
+     ],
+     [
+      "2025-01-24",
+      "2025-01-27"
+     ],
+     [
+      "2025-02-07",
+      "2025-02-10"
+     ],
+     [
+      "2026-02-06",
+      "2026-02-09"
+     ],
+     [
+      "2026-11-26",
+      "2026-11-30"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_941_Athena_Commando_M_Football20_E_KNWUY",
+   "name": "TD Titan",
+   "rarity": "Epic",
+   "theme": "Game Time Glory",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/1EJN6_yTQttQ_MLIPmQyVRbeXX9_rWMl8bMUoAFr7a4-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-941-athena-commando-m-football20-e-l-a22302-512.webp",
+   "until": "2026-12-28T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-11-26",
+    "visits": 16,
+    "days": 62,
+    "last": "2026-11-30",
+    "away": 24,
+    "longest": 360,
+    "perYear": 10,
+    "score": 51,
+    "isNew": false,
+    "log": [
+     [
+      "2020-11-26",
+      "2020-11-29"
+     ],
+     [
+      "2021-02-05",
+      "2021-02-08"
+     ],
+     [
+      "2021-09-10",
+      "2021-09-13"
+     ],
+     [
+      "2022-02-10",
+      "2022-02-14"
+     ],
+     [
+      "2022-08-25",
+      "2022-08-28"
+     ],
+     [
+      "2022-09-11",
+      "2022-09-13"
+     ],
+     [
+      "2023-02-10",
+      "2023-02-13"
+     ],
+     [
+      "2024-02-08",
+      "2024-02-13"
+     ],
+     [
+      "2024-03-11",
+      "2024-03-13"
+     ],
+     [
+      "2024-03-28",
+      "2024-03-30"
+     ],
+     [
+      "2025-01-09",
+      "2025-01-13"
+     ],
+     [
+      "2025-01-24",
+      "2025-01-27"
+     ],
+     [
+      "2025-02-07",
+      "2025-02-10"
+     ],
+     [
+      "2026-02-06",
+      "2026-02-09"
+     ],
+     [
+      "2026-11-26",
+      "2026-11-30"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_937_Athena_Commando_M_Football20_UIC2Q",
+   "name": "Pass Rush Ranger",
+   "rarity": "Epic",
+   "theme": "Game Time Glory",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/YYGPme1UyrAxUsTmAD7h_40uu5FJiC0sBQGGA3vL1bM-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-937-athena-commando-m-football20-l-9eb157-512.webp",
+   "until": "2026-12-28T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2022-08-25",
+    "visits": 12,
+    "days": 45,
+    "last": "2026-11-30",
+    "away": 24,
+    "longest": 360,
+    "perYear": 10.2,
+    "score": 51,
+    "isNew": false,
+    "log": [
+     [
+      "2022-08-25",
+      "2022-08-28"
+     ],
+     [
+      "2022-09-11",
+      "2022-09-13"
+     ],
+     [
+      "2023-02-10",
+      "2023-02-13"
+     ],
+     [
+      "2024-02-08",
+      "2024-02-13"
+     ],
+     [
+      "2024-03-11",
+      "2024-03-13"
+     ],
+     [
+      "2024-03-28",
+      "2024-03-30"
+     ],
+     [
+      "2025-01-09",
+      "2025-01-13"
+     ],
+     [
+      "2025-01-24",
+      "2025-01-27"
+     ],
+     [
+      "2025-02-07",
+      "2025-02-10"
+     ],
+     [
+      "2026-02-06",
+      "2026-02-09"
+     ],
+     [
+      "2026-11-26",
+      "2026-11-30"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_938_Athena_Commando_M_Football20_B_I18W6",
+   "name": "Scrimmage Scrapper",
+   "rarity": "Epic",
+   "theme": "Game Time Glory",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/xuNzHYPzfnaxOsF0aJwnv6rHf1Jww9QM3LEulO-Mnl4-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-938-athena-commando-m-football20-b-l-06a980-512.webp",
+   "until": "2026-12-28T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-11-26",
+    "visits": 16,
+    "days": 62,
+    "last": "2026-11-30",
+    "away": 24,
+    "longest": 360,
+    "perYear": 10,
+    "score": 51,
+    "isNew": false,
+    "log": [
+     [
+      "2020-11-26",
+      "2020-11-29"
+     ],
+     [
+      "2021-02-05",
+      "2021-02-08"
+     ],
+     [
+      "2021-09-10",
+      "2021-09-13"
+     ],
+     [
+      "2022-02-10",
+      "2022-02-14"
+     ],
+     [
+      "2022-08-25",
+      "2022-08-28"
+     ],
+     [
+      "2022-09-11",
+      "2022-09-13"
+     ],
+     [
+      "2023-02-10",
+      "2023-02-13"
+     ],
+     [
+      "2024-02-08",
+      "2024-02-13"
+     ],
+     [
+      "2024-03-11",
+      "2024-03-13"
+     ],
+     [
+      "2024-03-28",
+      "2024-03-30"
+     ],
+     [
+      "2025-01-09",
+      "2025-01-13"
+     ],
+     [
+      "2025-01-24",
+      "2025-01-27"
+     ],
+     [
+      "2025-02-07",
+      "2025-02-10"
+     ],
+     [
+      "2026-02-06",
+      "2026-02-09"
+     ],
+     [
+      "2026-11-26",
+      "2026-11-30"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_940_Athena_Commando_M_Football20_D_ZID7Q",
+   "name": "Red Zone Renegade",
+   "rarity": "Epic",
+   "theme": "Game Time Glory",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/OoVXN6jpHQLPwv4nTag6jQhctFreL53T3_12odNfhu0-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-940-athena-commando-m-football20-d-l-6b9fca-512.webp",
+   "until": "2026-12-28T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-11-26",
+    "visits": 16,
+    "days": 62,
+    "last": "2026-11-30",
+    "away": 24,
+    "longest": 360,
+    "perYear": 10,
+    "score": 51,
+    "isNew": false,
+    "log": [
+     [
+      "2020-11-26",
+      "2020-11-29"
+     ],
+     [
+      "2021-02-05",
+      "2021-02-08"
+     ],
+     [
+      "2021-09-10",
+      "2021-09-13"
+     ],
+     [
+      "2022-02-10",
+      "2022-02-14"
+     ],
+     [
+      "2022-08-25",
+      "2022-08-28"
+     ],
+     [
+      "2022-09-11",
+      "2022-09-13"
+     ],
+     [
+      "2023-02-10",
+      "2023-02-13"
+     ],
+     [
+      "2024-02-08",
+      "2024-02-13"
+     ],
+     [
+      "2024-03-11",
+      "2024-03-13"
+     ],
+     [
+      "2024-03-28",
+      "2024-03-30"
+     ],
+     [
+      "2025-01-09",
+      "2025-01-13"
+     ],
+     [
+      "2025-01-24",
+      "2025-01-27"
+     ],
+     [
+      "2025-02-07",
+      "2025-02-10"
+     ],
+     [
+      "2026-02-06",
+      "2026-02-09"
+     ],
+     [
+      "2026-11-26",
+      "2026-11-30"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_944_Athena_Commando_F_Football20_C_FO6IY",
+   "name": "Crossbar Crusher",
+   "rarity": "Epic",
+   "theme": "Game Time Glory",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/La-z1Vcl-l4HSz5rOOgkmSY1FXuJ22m-nidsafObP94-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-944-athena-commando-f-football20-c-l-90448d-512.webp",
+   "until": "2026-12-28T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-11-26",
+    "visits": 16,
+    "days": 62,
+    "last": "2026-11-30",
+    "away": 24,
+    "longest": 360,
+    "perYear": 10,
+    "score": 51,
+    "isNew": false,
+    "log": [
+     [
+      "2020-11-26",
+      "2020-11-29"
+     ],
+     [
+      "2021-02-05",
+      "2021-02-08"
+     ],
+     [
+      "2021-09-10",
+      "2021-09-13"
+     ],
+     [
+      "2022-02-10",
+      "2022-02-14"
+     ],
+     [
+      "2022-08-25",
+      "2022-08-28"
+     ],
+     [
+      "2022-09-11",
+      "2022-09-13"
+     ],
+     [
+      "2023-02-10",
+      "2023-02-13"
+     ],
+     [
+      "2024-02-08",
+      "2024-02-13"
+     ],
+     [
+      "2024-03-11",
+      "2024-03-13"
+     ],
+     [
+      "2024-03-28",
+      "2024-03-30"
+     ],
+     [
+      "2025-01-09",
+      "2025-01-13"
+     ],
+     [
+      "2025-01-24",
+      "2025-01-27"
+     ],
+     [
+      "2025-02-07",
+      "2025-02-10"
+     ],
+     [
+      "2026-02-06",
+      "2026-02-09"
+     ],
+     [
+      "2026-11-26",
+      "2026-11-30"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_943_Athena_Commando_F_Football20_B_GR3WN",
+   "name": "Punt Paragon",
+   "rarity": "Epic",
+   "theme": "Game Time Glory",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/0jQj85AO1PVaUEg3K5he68FvZ5ynOTVxc5AH8qLxnkQ-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-943-athena-commando-f-football20-b-l-bb8b81-512.webp",
+   "until": "2026-12-28T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-11-26",
+    "visits": 16,
+    "days": 62,
+    "last": "2026-11-30",
+    "away": 24,
+    "longest": 360,
+    "perYear": 10,
+    "score": 51,
+    "isNew": false,
+    "log": [
+     [
+      "2020-11-26",
+      "2020-11-29"
+     ],
+     [
+      "2021-02-05",
+      "2021-02-08"
+     ],
+     [
+      "2021-09-10",
+      "2021-09-13"
+     ],
+     [
+      "2022-02-10",
+      "2022-02-14"
+     ],
+     [
+      "2022-08-25",
+      "2022-08-28"
+     ],
+     [
+      "2022-09-11",
+      "2022-09-13"
+     ],
+     [
+      "2023-02-10",
+      "2023-02-13"
+     ],
+     [
+      "2024-02-08",
+      "2024-02-13"
+     ],
+     [
+      "2024-03-11",
+      "2024-03-13"
+     ],
+     [
+      "2024-03-28",
+      "2024-03-30"
+     ],
+     [
+      "2025-01-09",
+      "2025-01-13"
+     ],
+     [
+      "2025-01-24",
+      "2025-01-27"
+     ],
+     [
+      "2025-02-07",
+      "2025-02-10"
+     ],
+     [
+      "2026-02-06",
+      "2026-02-09"
+     ],
+     [
+      "2026-11-26",
+      "2026-11-30"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_942_Athena_Commando_F_Football20_YQUPK",
+   "name": "Formation Fighter",
+   "rarity": "Epic",
+   "theme": "Game Time Glory",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/J9gENutGsr3Vpo7I0VzVpHgQAm6bwpSsSS43yQhfL5M-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-942-athena-commando-f-football20-l-cca88c-512.webp",
+   "until": "2026-12-28T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-11-26",
+    "visits": 16,
+    "days": 62,
+    "last": "2026-11-30",
+    "away": 24,
+    "longest": 360,
+    "perYear": 10,
+    "score": 51,
+    "isNew": false,
+    "log": [
+     [
+      "2020-11-26",
+      "2020-11-29"
+     ],
+     [
+      "2021-02-05",
+      "2021-02-08"
+     ],
+     [
+      "2021-09-10",
+      "2021-09-13"
+     ],
+     [
+      "2022-02-10",
+      "2022-02-14"
+     ],
+     [
+      "2022-08-25",
+      "2022-08-28"
+     ],
+     [
+      "2022-09-11",
+      "2022-09-13"
+     ],
+     [
+      "2023-02-10",
+      "2023-02-13"
+     ],
+     [
+      "2024-02-08",
+      "2024-02-13"
+     ],
+     [
+      "2024-03-11",
+      "2024-03-13"
+     ],
+     [
+      "2024-03-28",
+      "2024-03-30"
+     ],
+     [
+      "2025-01-09",
+      "2025-01-13"
+     ],
+     [
+      "2025-01-24",
+      "2025-01-27"
+     ],
+     [
+      "2025-02-07",
+      "2025-02-10"
+     ],
+     [
+      "2026-02-06",
+      "2026-02-09"
+     ],
+     [
+      "2026-11-26",
+      "2026-11-30"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_946_Athena_Commando_F_Football20_E_EFKP3",
+   "name": "Trench Runner",
+   "rarity": "Epic",
+   "theme": "Game Time Glory",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/YSYbp07RGnvLamctNLInLtXswHDwuL0KKF5DGK0K8Ck-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-946-athena-commando-f-football20-e-l-486fdf-512.webp",
+   "until": "2026-12-28T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-11-26",
+    "visits": 16,
+    "days": 62,
+    "last": "2026-11-30",
+    "away": 24,
+    "longest": 360,
+    "perYear": 10,
+    "score": 51,
+    "isNew": false,
+    "log": [
+     [
+      "2020-11-26",
+      "2020-11-29"
+     ],
+     [
+      "2021-02-05",
+      "2021-02-08"
+     ],
+     [
+      "2021-09-10",
+      "2021-09-13"
+     ],
+     [
+      "2022-02-10",
+      "2022-02-14"
+     ],
+     [
+      "2022-08-25",
+      "2022-08-28"
+     ],
+     [
+      "2022-09-11",
+      "2022-09-13"
+     ],
+     [
+      "2023-02-10",
+      "2023-02-13"
+     ],
+     [
+      "2024-02-08",
+      "2024-02-13"
+     ],
+     [
+      "2024-03-11",
+      "2024-03-13"
+     ],
+     [
+      "2024-03-28",
+      "2024-03-30"
+     ],
+     [
+      "2025-01-09",
+      "2025-01-13"
+     ],
+     [
+      "2025-01-24",
+      "2025-01-27"
+     ],
+     [
+      "2025-02-07",
+      "2025-02-10"
+     ],
+     [
+      "2026-02-06",
+      "2026-02-09"
+     ],
+     [
+      "2026-11-26",
+      "2026-11-30"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_945_Athena_Commando_F_Football20_D_G1UYT",
+   "name": "Snap Squad",
+   "rarity": "Epic",
+   "theme": "Game Time Glory",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/g1dH6giNrzetVLuEYy3kvsTOD85XgSfOexwzgSR0NiY-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-945-athena-commando-f-football20-d-l-883e68-512.webp",
+   "until": "2026-12-28T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-11-26",
+    "visits": 16,
+    "days": 62,
+    "last": "2026-11-30",
+    "away": 24,
+    "longest": 360,
+    "perYear": 10,
+    "score": 51,
+    "isNew": false,
+    "log": [
+     [
+      "2020-11-26",
+      "2020-11-29"
+     ],
+     [
+      "2021-02-05",
+      "2021-02-08"
+     ],
+     [
+      "2021-09-10",
+      "2021-09-13"
+     ],
+     [
+      "2022-02-10",
+      "2022-02-14"
+     ],
+     [
+      "2022-08-25",
+      "2022-08-28"
+     ],
+     [
+      "2022-09-11",
+      "2022-09-13"
+     ],
+     [
+      "2023-02-10",
+      "2023-02-13"
+     ],
+     [
+      "2024-02-08",
+      "2024-02-13"
+     ],
+     [
+      "2024-03-11",
+      "2024-03-13"
+     ],
+     [
+      "2024-03-28",
+      "2024-03-30"
+     ],
+     [
+      "2025-01-09",
+      "2025-01-13"
+     ],
+     [
+      "2025-01-24",
+      "2025-01-27"
+     ],
+     [
+      "2025-02-07",
+      "2025-02-10"
+     ],
+     [
+      "2026-02-06",
+      "2026-02-09"
+     ],
+     [
+      "2026-11-26",
+      "2026-11-30"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
   },
   {
    "key": "fn:item:Character_HaikuHeron",
@@ -81,7 +975,7 @@
    "stats": {
     "first": "2026-12-22",
     "visits": 1,
-    "days": 2,
+    "days": 3,
     "last": null,
     "away": null,
     "longest": null,
@@ -112,7 +1006,7 @@
    "stats": {
     "first": "2025-12-14",
     "visits": 9,
-    "days": 64,
+    "days": 65,
     "last": "2026-11-25",
     "away": 28,
     "longest": 55,
@@ -175,7 +1069,7 @@
    "stats": {
     "first": "2025-12-14",
     "visits": 9,
-    "days": 64,
+    "days": 65,
     "last": "2026-11-25",
     "away": 28,
     "longest": 55,
@@ -225,6 +1119,183 @@
    "arrived": "2026-12-23"
   },
   {
+   "key": "fn:item:Character_LoanFloat",
+   "name": "Rumi (HUNTR/X)",
+   "rarity": "Icon Series",
+   "theme": "KPop Demon Hunters",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/2InwiPF3TXQ2sF69JM-NMLg8hz-ppuaRZkPXs-QK8SQ-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-loanfloat-l-c9f4be-256.webp",
+   "until": "2026-12-27T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2025-10-02",
+    "visits": 8,
+    "days": 46,
+    "last": "2026-11-09",
+    "away": 45,
+    "longest": 168,
+    "perYear": 36.7,
+    "score": 9,
+    "isNew": false,
+    "log": [
+     [
+      "2025-10-02",
+      "2025-10-16"
+     ],
+     [
+      "2025-10-30",
+      "2025-11-03"
+     ],
+     [
+      "2025-11-27",
+      "2025-12-01"
+     ],
+     [
+      "2025-12-26",
+      "2025-12-30"
+     ],
+     [
+      "2026-03-13",
+      "2026-03-17"
+     ],
+     [
+      "2026-09-02",
+      "2026-09-06"
+     ],
+     [
+      "2026-11-04",
+      "2026-11-09"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:Character_EvokeFind",
+   "name": "Zoey (HUNTR/X)",
+   "rarity": "Icon Series",
+   "theme": "KPop Demon Hunters",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/8PVz4AkjtDqkrUCTQdBEm0bdVwE-rqPL0IZtUSTHIL0-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-evokefind-l-e40f33-256.webp",
+   "until": "2026-12-27T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2025-10-02",
+    "visits": 8,
+    "days": 46,
+    "last": "2026-11-09",
+    "away": 45,
+    "longest": 168,
+    "perYear": 36.7,
+    "score": 9,
+    "isNew": false,
+    "log": [
+     [
+      "2025-10-02",
+      "2025-10-16"
+     ],
+     [
+      "2025-10-30",
+      "2025-11-03"
+     ],
+     [
+      "2025-11-27",
+      "2025-12-01"
+     ],
+     [
+      "2025-12-26",
+      "2025-12-30"
+     ],
+     [
+      "2026-03-13",
+      "2026-03-17"
+     ],
+     [
+      "2026-09-02",
+      "2026-09-06"
+     ],
+     [
+      "2026-11-04",
+      "2026-11-09"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:Character_QuailWink",
+   "name": "Mira (HUNTR/X)",
+   "rarity": "Icon Series",
+   "theme": "KPop Demon Hunters",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/KXAuhh-ploBPFahBlv7tl4w087ufxKTtvxCcFuKMovI-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-quailwink-l-855880-256.webp",
+   "until": "2026-12-27T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2025-10-02",
+    "visits": 8,
+    "days": 46,
+    "last": "2026-11-09",
+    "away": 45,
+    "longest": 168,
+    "perYear": 36.7,
+    "score": 9,
+    "isNew": false,
+    "log": [
+     [
+      "2025-10-02",
+      "2025-10-16"
+     ],
+     [
+      "2025-10-30",
+      "2025-11-03"
+     ],
+     [
+      "2025-11-27",
+      "2025-12-01"
+     ],
+     [
+      "2025-12-26",
+      "2025-12-30"
+     ],
+     [
+      "2026-03-13",
+      "2026-03-17"
+     ],
+     [
+      "2026-09-02",
+      "2026-09-06"
+     ],
+     [
+      "2026-11-04",
+      "2026-11-09"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
    "key": "fn:item:Character_IslandDepth",
    "name": "Classic Peter Griffin",
    "rarity": "Epic",
@@ -238,7 +1309,7 @@
    "stats": {
     "first": "2026-12-21",
     "visits": 1,
-    "days": 3,
+    "days": 4,
     "last": null,
     "away": null,
     "longest": null,
@@ -269,7 +1340,7 @@
    "stats": {
     "first": "2026-12-21",
     "visits": 1,
-    "days": 3,
+    "days": 4,
     "last": null,
     "away": null,
     "longest": null,
@@ -300,7 +1371,7 @@
    "stats": {
     "first": "2026-05-09",
     "visits": 3,
-    "days": 18,
+    "days": 19,
     "last": "2026-07-25",
     "away": 148,
     "longest": 148,
@@ -326,6 +1397,234 @@
    "arrived": "2026-12-21"
   },
   {
+   "key": "fn:item:Character_FloraBrisk",
+   "name": "Santa 'Brina",
+   "rarity": "Icon Series",
+   "theme": "Sabrina Carpenter",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/b6PUlQxMVBsRltCyFgcigTCqjAd99CTr7g0ExjueMh4-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-florabrisk-hat-l-e279ed-256.webp",
+   "until": "2026-12-26T23:59:59.999Z",
+   "fact": "Artisten Sabrina Carpenter i juldräkt.",
+   "stats": {
+    "first": "2025-12-23",
+    "visits": 3,
+    "days": 17,
+    "last": "2026-07-15",
+    "away": 159,
+    "longest": 191,
+    "perYear": 14,
+    "score": 39,
+    "isNew": false,
+    "log": [
+     [
+      "2025-12-23",
+      "2026-01-01"
+     ],
+     [
+      "2026-07-12",
+      "2026-07-15"
+     ],
+     [
+      "2026-12-22",
+      null
+     ]
+    ],
+    "arrived": "2026-12-22"
+   },
+   "arrived": "2026-12-22"
+  },
+  {
+   "key": "fn:item:CID_978_Athena_Commando_M_FancyCandy",
+   "name": "Mr. Dappermint",
+   "rarity": "Rare",
+   "theme": "Winterfest",
+   "price": 800,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/aC8OfTLTTDEWAqB3sqo1_Ly71j5ZTRgfBld0ir8UbQk-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-978-athena-commando-m-fancycandy-l-3c65d3-512.webp",
+   "until": "2026-12-26T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-12-19",
+    "visits": 10,
+    "days": 37,
+    "last": "2024-01-10",
+    "away": 1078,
+    "longest": 1078,
+    "perYear": 6,
+    "score": 67,
+    "isNew": false,
+    "log": [
+     [
+      "2020-12-19",
+      "2020-12-27"
+     ],
+     [
+      "2021-01-02",
+      "2021-01-03"
+     ],
+     [
+      "2021-12-18",
+      "2021-12-27"
+     ],
+     [
+      "2022-01-03",
+      "2022-01-04"
+     ],
+     [
+      "2022-12-20",
+      "2022-12-25"
+     ],
+     [
+      "2023-12-16",
+      "2023-12-19"
+     ],
+     [
+      "2023-12-28",
+      "2023-12-28"
+     ],
+     [
+      "2024-01-01",
+      "2024-01-01"
+     ],
+     [
+      "2024-01-10",
+      "2024-01-10"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:Character_AcrylicStitch",
+   "name": "The Winterfest Bandit",
+   "rarity": "Epic",
+   "theme": "Winterfest",
+   "price": 800,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/FprJgZZpdI18cmYSXwVVDahARVjX4FCrFs4xMeqoYfk-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-acrylicstitch-l-f69ec3-256.webp",
+   "until": "2026-12-26T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2025-12-19",
+    "visits": 2,
+    "days": 4,
+    "last": "2025-12-21",
+    "away": 367,
+    "longest": 367,
+    "perYear": 3,
+    "score": 82,
+    "isNew": false,
+    "log": [
+     [
+      "2025-12-19",
+      "2025-12-21"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_316_Athena_Commando_F_WinterHoliday",
+   "name": "Tinseltoes",
+   "rarity": "Uncommon",
+   "theme": "Winterfest",
+   "price": 800,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/JM9MZXgklaciGfFy5StsUNCmu9uSTApl9IaOdrczV0c-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-316-athena-commando-f-winterholiday-l-b7c137-256.webp",
+   "until": "2026-12-26T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2018-12-21",
+    "visits": 15,
+    "days": 47,
+    "last": "2024-12-21",
+    "away": 732,
+    "longest": 732,
+    "perYear": 5.7,
+    "score": 68,
+    "isNew": false,
+    "log": [
+     [
+      "2018-12-21",
+      "2018-12-21"
+     ],
+     [
+      "2018-12-28",
+      "2018-12-28"
+     ],
+     [
+      "2019-11-29",
+      "2019-11-29"
+     ],
+     [
+      "2019-12-23",
+      "2019-12-23"
+     ],
+     [
+      "2020-12-03",
+      "2020-12-06"
+     ],
+     [
+      "2020-12-23",
+      "2020-12-27"
+     ],
+     [
+      "2021-01-02",
+      "2021-01-03"
+     ],
+     [
+      "2021-12-09",
+      "2021-12-15"
+     ],
+     [
+      "2021-12-24",
+      "2021-12-27"
+     ],
+     [
+      "2022-01-03",
+      "2022-01-04"
+     ],
+     [
+      "2022-12-07",
+      "2022-12-14"
+     ],
+     [
+      "2022-12-24",
+      "2022-12-25"
+     ],
+     [
+      "2023-12-03",
+      "2023-12-06"
+     ],
+     [
+      "2024-12-18",
+      "2024-12-21"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
    "key": "fn:item:CID_048_Athena_Commando_F_HolidayGingerbread",
    "name": "Ginger Gunner",
    "rarity": "Epic",
@@ -339,7 +1638,7 @@
    "stats": {
     "first": "2017-12-14",
     "visits": 28,
-    "days": 86,
+    "days": 87,
     "last": "2026-07-19",
     "away": 156,
     "longest": 355,
@@ -478,7 +1777,7 @@
    "stats": {
     "first": "2017-12-14",
     "visits": 34,
-    "days": 92,
+    "days": 93,
     "last": "2026-07-19",
     "away": 156,
     "longest": 355,
@@ -641,7 +1940,7 @@
    "stats": {
     "first": "2020-12-24",
     "visits": 10,
-    "days": 38,
+    "days": 39,
     "last": "2025-12-27",
     "away": 360,
     "longest": 722,
@@ -695,111 +1994,66 @@
    "arrived": "2026-12-23"
   },
   {
-   "key": "fn:item:CID_628_Athena_Commando_M_HolidayTime",
-   "name": "Yule Trooper",
+   "key": "fn:item:Character_FawnBell",
+   "name": "Fawna",
    "rarity": "Epic",
    "theme": "Winterfest",
-   "price": 1500,
+   "price": 1000,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/lganYd-TBGMQPkrAMvl0pJjkJF-0_5Cyo_47qfNN6oE-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-628-athena-commando-m-holidaytime-l-ce9c79-256.webp",
-   "until": "2026-12-24T23:59:59.999Z",
-   "fact": "Yule är ett gammalt engelskt ord för jul.",
+   "img": "https://cdn.source.gs/fortnite/img/shop/kvQ6REyb5OzLP2ni2mkBH9brYeG9ja748hjou2m6KXg-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-fawnbell-l-408f95-256.webp",
+   "until": "2026-12-26T23:59:59.999Z",
+   "fact": "Fawn är engelska för hjortkalv.",
    "stats": {
-    "first": "2019-12-15",
-    "visits": 20,
-    "days": 63,
-    "last": "2026-10-22",
-    "away": 61,
-    "longest": 357,
-    "perYear": 8.7,
-    "score": 56,
-    "isNew": false,
+    "first": "2026-12-20",
+    "visits": 1,
+    "days": 5,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "score": null,
+    "isNew": true,
     "log": [
      [
-      "2019-12-15",
-      "2019-12-16"
-     ],
-     [
-      "2019-12-25",
-      "2019-12-25"
-     ],
-     [
-      "2020-01-02",
-      "2020-01-02"
-     ],
-     [
-      "2020-12-14",
-      "2020-12-17"
-     ],
-     [
-      "2020-12-23",
-      "2020-12-27"
-     ],
-     [
-      "2021-01-02",
-      "2021-01-03"
-     ],
-     [
-      "2021-12-03",
-      "2021-12-09"
-     ],
-     [
-      "2021-12-24",
-      "2021-12-27"
-     ],
-     [
-      "2022-01-03",
-      "2022-01-04"
-     ],
-     [
-      "2022-12-03",
-      "2022-12-10"
-     ],
-     [
-      "2022-12-23",
-      "2022-12-26"
-     ],
-     [
-      "2023-01-06",
-      "2023-01-08"
-     ],
-     [
-      "2023-12-23",
-      "2023-12-25"
-     ],
-     [
-      "2023-12-28",
-      "2023-12-28"
-     ],
-     [
-      "2024-01-01",
-      "2024-01-01"
-     ],
-     [
-      "2024-12-24",
-      "2024-12-27"
-     ],
-     [
-      "2025-03-30",
-      "2025-04-01"
-     ],
-     [
-      "2025-12-20",
-      "2025-12-22"
-     ],
-     [
-      "2026-10-19",
-      "2026-10-22"
-     ],
-     [
-      "2026-12-22",
+      "2026-12-20",
       null
      ]
     ],
-    "arrived": "2026-12-22"
+    "arrived": "2026-12-20"
    },
-   "arrived": "2026-12-22"
+   "arrived": "2026-12-20"
+  },
+  {
+   "key": "fn:item:Character_GlideSprig",
+   "name": "Elfina",
+   "rarity": "Epic",
+   "theme": "Winterfest",
+   "price": 1000,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/CRjvJfL358jYwLG4SMw1WkV43mMRvtdAUtTqMPqY8wk-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-glidesprig-l-04a2d3-256.webp",
+   "until": "2026-12-26T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-12-20",
+    "visits": 1,
+    "days": 5,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-20",
+      null
+     ]
+    ],
+    "arrived": "2026-12-20"
+   },
+   "arrived": "2026-12-20"
   },
   {
    "key": "fn:item:CID_641_Athena_Commando_M_SweaterWeather",
@@ -815,7 +2069,7 @@
    "stats": {
     "first": "2019-12-24",
     "visits": 17,
-    "days": 55,
+    "days": 56,
     "last": "2024-12-20",
     "away": 731,
     "longest": 731,
@@ -910,7 +2164,7 @@
    "stats": {
     "first": "2017-12-17",
     "visits": 26,
-    "days": 69,
+    "days": 70,
     "last": "2024-12-20",
     "away": 731,
     "longest": 731,
@@ -1041,7 +2295,7 @@
    "stats": {
     "first": "2018-12-19",
     "visits": 19,
-    "days": 57,
+    "days": 58,
     "last": "2024-12-20",
     "away": 731,
     "longest": 731,
@@ -1131,68 +2385,6 @@
    "arrived": "2026-12-22"
   },
   {
-   "key": "fn:item:Character_FawnBell",
-   "name": "Fawna",
-   "rarity": "Epic",
-   "theme": "Winterfest",
-   "price": 1000,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/kvQ6REyb5OzLP2ni2mkBH9brYeG9ja748hjou2m6KXg-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-fawnbell-l-408f95-256.webp",
-   "until": "2026-12-26T23:59:59.999Z",
-   "fact": "Fawn är engelska för hjortkalv.",
-   "stats": {
-    "first": "2026-12-20",
-    "visits": 1,
-    "days": 4,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-20",
-      null
-     ]
-    ],
-    "arrived": "2026-12-20"
-   },
-   "arrived": "2026-12-20"
-  },
-  {
-   "key": "fn:item:Character_GlideSprig",
-   "name": "Elfina",
-   "rarity": "Epic",
-   "theme": "Winterfest",
-   "price": 1000,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/CRjvJfL358jYwLG4SMw1WkV43mMRvtdAUtTqMPqY8wk-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-glidesprig-l-04a2d3-256.webp",
-   "until": "2026-12-26T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-12-20",
-    "visits": 1,
-    "days": 4,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-20",
-      null
-     ]
-    ],
-    "arrived": "2026-12-20"
-   },
-   "arrived": "2026-12-20"
-  },
-  {
    "key": "fn:item:Character_SpicyCaviar",
    "name": "Rudy",
    "rarity": "Epic",
@@ -1255,553 +2447,42 @@
    "arrived": "2026-12-18"
   },
   {
-   "key": "fn:item:CID_A_319_Athena_Commando_F_Peppermint",
-   "name": "Reina",
-   "rarity": "Rare",
-   "theme": "Winterfest",
-   "price": 1200,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/Gb3elhYjk75iCacKJLMzh1W6GFEZBZgRLBA7X-U5GpU-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-a-319-athena-commando-f-peppermint-l-c01d66-512.webp",
-   "until": "2026-12-23T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2021-12-19",
-    "visits": 8,
-    "days": 37,
-    "last": "2025-12-30",
-    "away": 355,
-    "longest": 391,
-    "perYear": 6.8,
-    "score": 64,
-    "isNew": false,
-    "log": [
-     [
-      "2021-12-19",
-      "2021-12-27"
-     ],
-     [
-      "2022-01-03",
-      "2022-01-04"
-     ],
-     [
-      "2022-12-18",
-      "2022-12-26"
-     ],
-     [
-      "2023-01-06",
-      "2023-01-08"
-     ],
-     [
-      "2023-12-03",
-      "2023-12-06"
-     ],
-     [
-      "2025-01-01",
-      "2025-01-04"
-     ],
-     [
-      "2025-12-28",
-      "2025-12-30"
-     ],
-     [
-      "2026-12-21",
-      null
-     ]
-    ],
-    "arrived": "2026-12-21"
-   },
-   "arrived": "2026-12-21"
-  },
-  {
-   "key": "fn:item:CID_046_Athena_Commando_F_HolidaySweater",
-   "name": "Nog Ops",
-   "rarity": "Uncommon",
-   "theme": "Winterfest",
-   "price": 800,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/fXB92CdJs0js2KJ2gi9ilM9TQrGmIWRqmOJGYIhTbEs-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-046-athena-commando-f-holidaysweater-l-9298c3-256.webp",
-   "until": "2026-12-23T23:59:59.999Z",
-   "fact": "Från 2017. Namnet kommer från eggnog, en juldryck med ägg och mjölk.",
-   "stats": {
-    "first": "2017-12-16",
-    "visits": 28,
-    "days": 77,
-    "last": "2026-07-15",
-    "away": 158,
-    "longest": 349,
-    "perYear": 8.2,
-    "score": 58,
-    "isNew": false,
-    "log": [
-     [
-      "2017-12-16",
-      "2017-12-16"
-     ],
-     [
-      "2017-12-19",
-      "2017-12-22"
-     ],
-     [
-      "2018-01-05",
-      "2018-01-05"
-     ],
-     [
-      "2018-01-29",
-      "2018-01-29"
-     ],
-     [
-      "2018-01-31",
-      "2018-01-31"
-     ],
-     [
-      "2018-12-09",
-      "2018-12-10"
-     ],
-     [
-      "2018-12-24",
-      "2018-12-24"
-     ],
-     [
-      "2019-01-14",
-      "2019-01-14"
-     ],
-     [
-      "2019-12-03",
-      "2019-12-04"
-     ],
-     [
-      "2019-12-24",
-      "2019-12-24"
-     ],
-     [
-      "2020-12-06",
-      "2020-12-09"
-     ],
-     [
-      "2020-12-23",
-      "2020-12-27"
-     ],
-     [
-      "2021-01-02",
-      "2021-01-03"
-     ],
-     [
-      "2021-12-04",
-      "2021-12-10"
-     ],
-     [
-      "2021-12-24",
-      "2021-12-27"
-     ],
-     [
-      "2022-01-03",
-      "2022-01-04"
-     ],
-     [
-      "2022-12-11",
-      "2022-12-18"
-     ],
-     [
-      "2022-12-23",
-      "2022-12-26"
-     ],
-     [
-      "2023-01-06",
-      "2023-01-08"
-     ],
-     [
-      "2023-11-27",
-      "2023-11-27"
-     ],
-     [
-      "2023-12-24",
-      "2023-12-25"
-     ],
-     [
-      "2023-12-29",
-      "2023-12-29"
-     ],
-     [
-      "2024-01-08",
-      "2024-01-08"
-     ],
-     [
-      "2024-12-23",
-      "2024-12-26"
-     ],
-     [
-      "2025-07-17",
-      "2025-07-20"
-     ],
-     [
-      "2025-12-24",
-      "2025-12-26"
-     ],
-     [
-      "2026-07-12",
-      "2026-07-15"
-     ],
-     [
-      "2026-12-21",
-      null
-     ]
-    ],
-    "arrived": "2026-12-21"
-   },
-   "arrived": "2026-12-21"
-  },
-  {
-   "key": "fn:item:CID_045_Athena_Commando_M_HolidaySweater",
-   "name": "Yuletide Ranger",
-   "rarity": "Uncommon",
-   "theme": "Winterfest",
-   "price": 800,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/z1HYk2YwD9dpMA4MI9rNZTgUxszICIoM5ExbIyGs0oA-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-045-athena-commando-m-holidaysweater-l-6dc079-256.webp",
-   "until": "2026-12-23T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2017-12-23",
-    "visits": 27,
-    "days": 74,
-    "last": "2026-07-15",
-    "away": 158,
-    "longest": 349,
-    "perYear": 7.9,
-    "score": 59,
-    "isNew": false,
-    "log": [
-     [
-      "2017-12-23",
-      "2017-12-24"
-     ],
-     [
-      "2017-12-27",
-      "2017-12-27"
-     ],
-     [
-      "2017-12-30",
-      "2017-12-30"
-     ],
-     [
-      "2018-01-28",
-      "2018-01-28"
-     ],
-     [
-      "2018-01-30",
-      "2018-01-30"
-     ],
-     [
-      "2018-12-09",
-      "2018-12-10"
-     ],
-     [
-      "2018-12-28",
-      "2018-12-28"
-     ],
-     [
-      "2019-01-14",
-      "2019-01-14"
-     ],
-     [
-      "2019-12-03",
-      "2019-12-04"
-     ],
-     [
-      "2019-12-24",
-      "2019-12-24"
-     ],
-     [
-      "2020-12-06",
-      "2020-12-09"
-     ],
-     [
-      "2020-12-23",
-      "2020-12-27"
-     ],
-     [
-      "2021-01-02",
-      "2021-01-03"
-     ],
-     [
-      "2021-12-04",
-      "2021-12-10"
-     ],
-     [
-      "2021-12-24",
-      "2021-12-27"
-     ],
-     [
-      "2022-01-03",
-      "2022-01-04"
-     ],
-     [
-      "2022-12-11",
-      "2022-12-18"
-     ],
-     [
-      "2022-12-23",
-      "2022-12-26"
-     ],
-     [
-      "2023-01-06",
-      "2023-01-08"
-     ],
-     [
-      "2023-12-24",
-      "2023-12-25"
-     ],
-     [
-      "2023-12-29",
-      "2023-12-29"
-     ],
-     [
-      "2024-01-08",
-      "2024-01-08"
-     ],
-     [
-      "2024-12-23",
-      "2024-12-26"
-     ],
-     [
-      "2025-07-17",
-      "2025-07-20"
-     ],
-     [
-      "2025-12-24",
-      "2025-12-26"
-     ],
-     [
-      "2026-07-12",
-      "2026-07-15"
-     ],
-     [
-      "2026-12-21",
-      null
-     ]
-    ],
-    "arrived": "2026-12-21"
-   },
-   "arrived": "2026-12-21"
-  },
-  {
-   "key": "fn:item:CID_314_Athena_Commando_M_Krampus",
-   "name": "Krampus",
-   "rarity": "Legendary",
-   "theme": "Winterfest",
-   "price": 2000,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/rVy--Z9s_jpbYaqAAfAyeRhbtPjEdmfgu2_gnNS7ilE-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-314-athena-commando-m-krampus-l-ffeacd-256.webp",
-   "until": "2026-12-23T23:59:59.999Z",
-   "fact": "Krampus är en läskig julfigur från gamla sagor i Alperna.",
-   "stats": {
-    "first": "2018-12-24",
-    "visits": 17,
-    "days": 52,
-    "last": "2026-10-20",
-    "away": 62,
-    "longest": 367,
-    "perYear": 6.1,
-    "score": 66,
-    "isNew": false,
-    "log": [
-     [
-      "2018-12-24",
-      "2018-12-25"
-     ],
-     [
-      "2019-12-24",
-      "2019-12-24"
-     ],
-     [
-      "2020-01-03",
-      "2020-01-03"
-     ],
-     [
-      "2020-12-10",
-      "2020-12-13"
-     ],
-     [
-      "2020-12-23",
-      "2020-12-27"
-     ],
-     [
-      "2021-01-02",
-      "2021-01-03"
-     ],
-     [
-      "2021-12-22",
-      "2021-12-27"
-     ],
-     [
-      "2022-01-03",
-      "2022-01-04"
-     ],
-     [
-      "2022-12-19",
-      "2022-12-25"
-     ],
-     [
-      "2023-01-06",
-      "2023-01-08"
-     ],
-     [
-      "2023-12-09",
-      "2023-12-12"
-     ],
-     [
-      "2023-12-26",
-      "2023-12-26"
-     ],
-     [
-      "2023-12-30",
-      "2023-12-30"
-     ],
-     [
-      "2024-12-26",
-      "2024-12-29"
-     ],
-     [
-      "2026-01-01",
-      "2026-01-03"
-     ],
-     [
-      "2026-10-17",
-      "2026-10-20"
-     ],
-     [
-      "2026-12-21",
-      null
-     ]
-    ],
-    "arrived": "2026-12-21"
-   },
-   "arrived": "2026-12-21"
-  },
-  {
-   "key": "fn:item:CID_630_Athena_Commando_M_Kane",
-   "name": "Kane",
+   "key": "fn:item:CID_628_Athena_Commando_M_HolidayTime",
+   "name": "Yule Trooper",
    "rarity": "Epic",
    "theme": "Winterfest",
    "price": 1500,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/PMnj7XRI1IElcgmexb6TGRddFGC2miRt7B2BE1570HQ-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-630-athena-commando-m-kane-l-45c343-256.webp",
-   "until": "2026-12-23T23:59:59.999Z",
-   "fact": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/lganYd-TBGMQPkrAMvl0pJjkJF-0_5Cyo_47qfNN6oE-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-628-athena-commando-m-holidaytime-l-ce9c79-256.webp",
+   "until": "2026-12-24T23:59:59.999Z",
+   "fact": "Yule är ett gammalt engelskt ord för jul.",
    "stats": {
-    "first": "2019-12-23",
-    "visits": 15,
-    "days": 53,
+    "first": "2019-12-15",
+    "visits": 20,
+    "days": 64,
     "last": "2026-10-22",
-    "away": 60,
-    "longest": 364,
-    "perYear": 7.1,
-    "score": 62,
+    "away": 61,
+    "longest": 357,
+    "perYear": 8.7,
+    "score": 56,
     "isNew": false,
     "log": [
      [
-      "2019-12-23",
-      "2019-12-24"
+      "2019-12-15",
+      "2019-12-16"
      ],
-     [
-      "2020-01-04",
-      "2020-01-04"
-     ],
-     [
-      "2020-12-15",
-      "2020-12-18"
-     ],
-     [
-      "2020-12-23",
-      "2020-12-27"
-     ],
-     [
-      "2021-01-02",
-      "2021-01-03"
-     ],
-     [
-      "2021-12-18",
-      "2021-12-27"
-     ],
-     [
-      "2022-12-20",
-      "2022-12-24"
-     ],
-     [
-      "2023-01-06",
-      "2023-01-08"
-     ],
-     [
-      "2023-12-12",
-      "2023-12-15"
-     ],
-     [
-      "2023-12-27",
-      "2023-12-27"
-     ],
-     [
-      "2023-12-31",
-      "2023-12-31"
-     ],
-     [
-      "2024-12-30",
-      "2025-01-02"
-     ],
-     [
-      "2026-01-02",
-      "2026-01-06"
-     ],
-     [
-      "2026-10-19",
-      "2026-10-22"
-     ],
-     [
-      "2026-12-21",
-      null
-     ]
-    ],
-    "arrived": "2026-12-21"
-   },
-   "arrived": "2026-12-21"
-  },
-  {
-   "key": "fn:item:CID_646_Athena_Commando_F_ElfAttack",
-   "name": "Cutiepie",
-   "rarity": "Rare",
-   "theme": "Winterfest",
-   "price": 1200,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/U9JYnYDyKmC41HsgUISzmHD0GiT973-lGC4Iq9-crUo-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-646-athena-commando-f-elfattack-l-a04a61-256.webp",
-   "until": "2026-12-23T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2019-12-25",
-    "visits": 16,
-    "days": 53,
-    "last": "2026-10-22",
-    "away": 60,
-    "longest": 364,
-    "perYear": 7.2,
-    "score": 62,
-    "isNew": false,
-    "log": [
      [
       "2019-12-25",
       "2019-12-25"
      ],
      [
-      "2020-01-04",
-      "2020-01-04"
+      "2020-01-02",
+      "2020-01-02"
      ],
      [
-      "2020-12-13",
-      "2020-12-16"
+      "2020-12-14",
+      "2020-12-17"
      ],
      [
       "2020-12-23",
@@ -1812,53 +2493,127 @@
       "2021-01-03"
      ],
      [
-      "2021-12-21",
+      "2021-12-03",
+      "2021-12-09"
+     ],
+     [
+      "2021-12-24",
       "2021-12-27"
      ],
      [
-      "2022-12-10",
-      "2022-12-17"
+      "2022-01-03",
+      "2022-01-04"
      ],
      [
-      "2022-12-24",
-      "2022-12-24"
+      "2022-12-03",
+      "2022-12-10"
+     ],
+     [
+      "2022-12-23",
+      "2022-12-26"
      ],
      [
       "2023-01-06",
       "2023-01-08"
      ],
      [
-      "2023-12-12",
-      "2023-12-15"
+      "2023-12-23",
+      "2023-12-25"
      ],
      [
-      "2023-12-27",
-      "2023-12-27"
+      "2023-12-28",
+      "2023-12-28"
      ],
      [
-      "2023-12-31",
-      "2023-12-31"
+      "2024-01-01",
+      "2024-01-01"
      ],
      [
-      "2024-12-30",
-      "2025-01-02"
+      "2024-12-24",
+      "2024-12-27"
      ],
      [
-      "2026-01-02",
-      "2026-01-06"
+      "2025-03-30",
+      "2025-04-01"
+     ],
+     [
+      "2025-12-20",
+      "2025-12-22"
      ],
      [
       "2026-10-19",
       "2026-10-22"
      ],
      [
-      "2026-12-21",
+      "2026-12-22",
       null
      ]
     ],
-    "arrived": "2026-12-21"
+    "arrived": "2026-12-22"
    },
-   "arrived": "2026-12-21"
+   "arrived": "2026-12-22"
+  },
+  {
+   "key": "fn:item:Character_CrayonGush",
+   "name": "Allan",
+   "rarity": "Epic",
+   "theme": "Smiling Friends",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/qcGnlfKXbECqR0ZXq2O4tWSZdO2MGa1OwoXyMZfLlyo-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-crayongush-l-4c9add-256.webp",
+   "until": "2027-01-01T23:59:59.999Z",
+   "fact": "Från den animerade serien Smiling Friends.",
+   "stats": {
+    "first": "2026-12-23",
+    "visits": 1,
+    "days": 2,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-23",
+      null
+     ]
+    ],
+    "arrived": "2026-12-23"
+   },
+   "arrived": "2026-12-23"
+  },
+  {
+   "key": "fn:item:Character_RepsSlate",
+   "name": "Charlie",
+   "rarity": "Epic",
+   "theme": "Smiling Friends",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/EUKpJWBCLd94NQJ1G7X8vK5ooEwHGt6JOzUSMQnHBmA-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-repsslate-l-004a22-256.webp",
+   "until": "2027-01-01T23:59:59.999Z",
+   "fact": "Från den animerade serien Smiling Friends.",
+   "stats": {
+    "first": "2026-12-23",
+    "visits": 1,
+    "days": 2,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-23",
+      null
+     ]
+    ],
+    "arrived": "2026-12-23"
+   },
+   "arrived": "2026-12-23"
   },
   {
    "key": "fn:item:Character_StokeCrepe",
@@ -1874,7 +2629,7 @@
    "stats": {
     "first": "2026-12-19",
     "visits": 1,
-    "days": 5,
+    "days": 6,
     "last": null,
     "away": null,
     "longest": null,
@@ -1905,7 +2660,7 @@
    "stats": {
     "first": "2026-12-19",
     "visits": 1,
-    "days": 5,
+    "days": 6,
     "last": null,
     "away": null,
     "longest": null,
@@ -1985,59 +2740,20 @@
    "arrived": "2026-12-18"
   },
   {
-   "key": "fn:item:Character_FloraBrisk",
-   "name": "Santa 'Brina",
-   "rarity": "Icon Series",
-   "theme": "Sabrina Carpenter",
-   "price": 1500,
+   "key": "fn:item:Character_GeoidTusk",
+   "name": "Po",
+   "rarity": "Epic",
+   "theme": "Kung Fu Panda",
+   "price": 1600,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/b6PUlQxMVBsRltCyFgcigTCqjAd99CTr7g0ExjueMh4-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-florabrisk-hat-l-e279ed-256.webp",
+   "img": "https://cdn.source.gs/fortnite/img/shop/TH4AxWANYrvgLagzzNa5hRdt3-Ugw_RD-eBDCbmIlmg-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-geoidtusk-l-aeac96-256.webp",
    "until": "2026-12-26T23:59:59.999Z",
-   "fact": "Artisten Sabrina Carpenter i juldräkt.",
+   "fact": "Pandan från filmerna Kung Fu Panda.",
    "stats": {
-    "first": "2025-12-23",
-    "visits": 3,
-    "days": 16,
-    "last": "2026-07-15",
-    "away": 159,
-    "longest": 191,
-    "perYear": 14,
-    "score": 39,
-    "isNew": false,
-    "log": [
-     [
-      "2025-12-23",
-      "2026-01-01"
-     ],
-     [
-      "2026-07-12",
-      "2026-07-15"
-     ],
-     [
-      "2026-12-22",
-      null
-     ]
-    ],
-    "arrived": "2026-12-22"
-   },
-   "arrived": "2026-12-22"
-  },
-  {
-   "key": "fn:item:Character_BreachCastleAct",
-   "name": "Seafue",
-   "rarity": "Icon Series",
-   "theme": "TFUE",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/3v3pJlfPeXZN1WFoc76HRLnO3GiRw6BAjefmz8nVqRM-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-breachcastleact-shine-l-b15f0b-256.webp",
-   "until": "2026-12-29T23:59:59.999Z",
-   "fact": "En havsversion av streamern Tfue.",
-   "stats": {
-    "first": "2026-12-20",
+    "first": "2026-12-13",
     "visits": 1,
-    "days": 4,
+    "days": 12,
     "last": null,
     "away": null,
     "longest": null,
@@ -2046,29 +2762,29 @@
     "isNew": true,
     "log": [
      [
-      "2026-12-20",
+      "2026-12-13",
       null
      ]
     ],
-    "arrived": "2026-12-20"
+    "arrived": "2026-12-13"
    },
-   "arrived": "2026-12-20"
+   "arrived": "2026-12-13"
   },
   {
-   "key": "fn:item:Character_BreachCastleAward",
-   "name": "Tfue",
-   "rarity": "Icon Series",
-   "theme": "TFUE",
-   "price": 1500,
+   "key": "fn:item:Character_FilterSamba",
+   "name": "Master Tigress",
+   "rarity": "Epic",
+   "theme": "Kung Fu Panda",
+   "price": 1600,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/zj9RS37H1IcYNY_VtjGhEi7GZW_53ChxvgeprogeE48-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-breachcastleaward-l-7286e9-256.webp",
-   "until": "2026-12-29T23:59:59.999Z",
-   "fact": "Streamern Tfue blev känd för att vara grymt bra på Fortnite.",
+   "img": "https://cdn.source.gs/fortnite/img/shop/1wcqiRL9AosZgV6neodeTDWC4gepxBeOBpLrYFqYLTc-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-filtersamba-l-6886d8-256.webp",
+   "until": "2026-12-26T23:59:59.999Z",
+   "fact": "Tigern som slåss tillsammans med Po.",
    "stats": {
-    "first": "2026-12-20",
+    "first": "2026-12-13",
     "visits": 1,
-    "days": 4,
+    "days": 12,
     "last": null,
     "away": null,
     "longest": null,
@@ -2077,13 +2793,44 @@
     "isNew": true,
     "log": [
      [
-      "2026-12-20",
+      "2026-12-13",
       null
      ]
     ],
-    "arrived": "2026-12-20"
+    "arrived": "2026-12-13"
    },
-   "arrived": "2026-12-20"
+   "arrived": "2026-12-13"
+  },
+  {
+   "key": "fn:item:Character_MatchHockey",
+   "name": "Tai Lung",
+   "rarity": "Epic",
+   "theme": "Kung Fu Panda",
+   "price": 1600,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/Ok9HY6N3xoyJKnnKsF7pDCOEHBDNxsBqzqqycXxmFcM-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-matchhockey-l-870d35-256.webp",
+   "until": "2026-12-26T23:59:59.999Z",
+   "fact": "Snöleoparden som är skurk i första Kung Fu Panda-filmen.",
+   "stats": {
+    "first": "2026-12-13",
+    "visits": 1,
+    "days": 12,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-13",
+      null
+     ]
+    ],
+    "arrived": "2026-12-13"
+   },
+   "arrived": "2026-12-13"
   },
   {
    "key": "fn:item:Character_MowerSeemRide",
@@ -2179,63 +2926,20 @@
    "arrived": "2026-12-06"
   },
   {
-   "key": "fn:item:Character_FlossYawn",
-   "name": "Snow Miku",
+   "key": "fn:item:Character_BreachCastleAct",
+   "name": "Seafue",
    "rarity": "Icon Series",
-   "theme": "Hatsune Miku",
+   "theme": "TFUE",
    "price": 1500,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/phMXB05CX_PgfNzrBVtVoQFFEYtveycEwZKCShz1r0g-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-flossyawn-reactiveon-l-58b0ac-256.webp",
-   "until": "2026-12-23T23:59:59.999Z",
-   "fact": "Vinterversionen av Hatsune Miku, en påhittad sångerska från Japan vars röst görs i dator.",
+   "img": "https://cdn.source.gs/fortnite/img/shop/3v3pJlfPeXZN1WFoc76HRLnO3GiRw6BAjefmz8nVqRM-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-breachcastleact-shine-l-b15f0b-256.webp",
+   "until": "2026-12-29T23:59:59.999Z",
+   "fact": "En havsversion av streamern Tfue.",
    "stats": {
-    "first": "2025-12-20",
-    "visits": 4,
-    "days": 28,
-    "last": "2026-07-15",
-    "away": 156,
-    "longest": 156,
-    "perYear": 23,
-    "score": 22,
-    "isNew": false,
-    "log": [
-     [
-      "2025-12-20",
-      "2026-01-02"
-     ],
-     [
-      "2026-02-26",
-      "2026-03-02"
-     ],
-     [
-      "2026-07-12",
-      "2026-07-15"
-     ],
-     [
-      "2026-12-19",
-      null
-     ]
-    ],
-    "arrived": "2026-12-19"
-   },
-   "arrived": "2026-12-19"
-  },
-  {
-   "key": "fn:item:Character_GeoidTusk",
-   "name": "Po",
-   "rarity": "Epic",
-   "theme": "Kung Fu Panda",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/TH4AxWANYrvgLagzzNa5hRdt3-Ugw_RD-eBDCbmIlmg-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-geoidtusk-l-aeac96-256.webp",
-   "until": "2026-12-26T23:59:59.999Z",
-   "fact": "Pandan från filmerna Kung Fu Panda.",
-   "stats": {
-    "first": "2026-12-13",
+    "first": "2026-12-20",
     "visits": 1,
-    "days": 11,
+    "days": 5,
     "last": null,
     "away": null,
     "longest": null,
@@ -2244,29 +2948,29 @@
     "isNew": true,
     "log": [
      [
-      "2026-12-13",
+      "2026-12-20",
       null
      ]
     ],
-    "arrived": "2026-12-13"
+    "arrived": "2026-12-20"
    },
-   "arrived": "2026-12-13"
+   "arrived": "2026-12-20"
   },
   {
-   "key": "fn:item:Character_FilterSamba",
-   "name": "Master Tigress",
-   "rarity": "Epic",
-   "theme": "Kung Fu Panda",
-   "price": 1600,
+   "key": "fn:item:Character_BreachCastleAward",
+   "name": "Tfue",
+   "rarity": "Icon Series",
+   "theme": "TFUE",
+   "price": 1500,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/1wcqiRL9AosZgV6neodeTDWC4gepxBeOBpLrYFqYLTc-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-filtersamba-l-6886d8-256.webp",
-   "until": "2026-12-26T23:59:59.999Z",
-   "fact": "Tigern som slåss tillsammans med Po.",
+   "img": "https://cdn.source.gs/fortnite/img/shop/zj9RS37H1IcYNY_VtjGhEi7GZW_53ChxvgeprogeE48-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-breachcastleaward-l-7286e9-256.webp",
+   "until": "2026-12-29T23:59:59.999Z",
+   "fact": "Streamern Tfue blev känd för att vara grymt bra på Fortnite.",
    "stats": {
-    "first": "2026-12-13",
+    "first": "2026-12-20",
     "visits": 1,
-    "days": 11,
+    "days": 5,
     "last": null,
     "away": null,
     "longest": null,
@@ -2275,44 +2979,13 @@
     "isNew": true,
     "log": [
      [
-      "2026-12-13",
+      "2026-12-20",
       null
      ]
     ],
-    "arrived": "2026-12-13"
+    "arrived": "2026-12-20"
    },
-   "arrived": "2026-12-13"
-  },
-  {
-   "key": "fn:item:Character_MatchHockey",
-   "name": "Tai Lung",
-   "rarity": "Epic",
-   "theme": "Kung Fu Panda",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/Ok9HY6N3xoyJKnnKsF7pDCOEHBDNxsBqzqqycXxmFcM-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-matchhockey-l-870d35-256.webp",
-   "until": "2026-12-26T23:59:59.999Z",
-   "fact": "Snöleoparden som är skurk i första Kung Fu Panda-filmen.",
-   "stats": {
-    "first": "2026-12-13",
-    "visits": 1,
-    "days": 11,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-13",
-      null
-     ]
-    ],
-    "arrived": "2026-12-13"
-   },
-   "arrived": "2026-12-13"
+   "arrived": "2026-12-20"
   },
   {
    "key": "fn:item:CID_748_Athena_Commando_F_Hitman",
@@ -2328,7 +3001,7 @@
    "stats": {
     "first": "2020-04-18",
     "visits": 66,
-    "days": 148,
+    "days": 149,
     "last": "2026-11-01",
     "away": 51,
     "longest": 133,
@@ -2619,7 +3292,7 @@
    "stats": {
     "first": "2019-07-30",
     "visits": 54,
-    "days": 80,
+    "days": 81,
     "last": "2026-09-29",
     "away": 84,
     "longest": 306,
@@ -2862,7 +3535,7 @@
    "stats": {
     "first": "2019-06-07",
     "visits": 38,
-    "days": 46,
+    "days": 47,
     "last": "2026-09-21",
     "away": 91,
     "longest": 302,
@@ -3041,7 +3714,7 @@
    "stats": {
     "first": "2019-06-16",
     "visits": 24,
-    "days": 77,
+    "days": 78,
     "last": "2026-09-29",
     "away": 84,
     "longest": 553,
@@ -3164,7 +3837,7 @@
    "stats": {
     "first": "2021-04-25",
     "visits": 51,
-    "days": 101,
+    "days": 102,
     "last": "2026-10-06",
     "away": 77,
     "longest": 219,
@@ -3395,7 +4068,7 @@
    "stats": {
     "first": "2020-10-15",
     "visits": 53,
-    "days": 119,
+    "days": 120,
     "last": "2026-11-12",
     "away": 40,
     "longest": 159,
@@ -3634,7 +4307,7 @@
    "stats": {
     "first": "2019-10-02",
     "visits": 5,
-    "days": 8,
+    "days": 9,
     "last": "2025-11-28",
     "away": 388,
     "longest": 1315,
@@ -3668,6 +4341,295 @@
    "arrived": "2026-12-22"
   },
   {
+   "key": "fn:item:Character_GoldenGuardAntler",
+   "name": "Boss Obsidian",
+   "rarity": "Epic",
+   "theme": "Fit Check",
+   "price": 800,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/oHUkQIti37jfrGR4QpjtiYEYlC4QoiyjWuE2yoTYcbU-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-goldenguardantler-l-f9e5f9-256.webp",
+   "until": "2026-12-25T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2024-07-30",
+    "visits": 10,
+    "days": 16,
+    "last": "2026-06-28",
+    "away": 178,
+    "longest": 196,
+    "perYear": 6.2,
+    "score": 66,
+    "isNew": false,
+    "log": [
+     [
+      "2024-07-30",
+      "2024-08-03"
+     ],
+     [
+      "2025-02-16",
+      "2025-02-16"
+     ],
+     [
+      "2025-07-11",
+      "2025-07-11"
+     ],
+     [
+      "2025-08-10",
+      "2025-08-10"
+     ],
+     [
+      "2025-11-07",
+      "2025-11-07"
+     ],
+     [
+      "2026-02-16",
+      "2026-02-16"
+     ],
+     [
+      "2026-03-18",
+      "2026-03-18"
+     ],
+     [
+      "2026-04-22",
+      "2026-04-24"
+     ],
+     [
+      "2026-06-28",
+      "2026-06-28"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_867_Athena_Commando_M_Myth",
+   "name": "Morro",
+   "rarity": "Epic",
+   "theme": "Fit Check",
+   "price": 1800,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/L4hWNBtBi40jxRZnL5-MPWF7FvQEcQeI34hqlUfpcLY-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-867-athena-commando-m-myth-l-b9b68f-512.webp",
+   "until": "2026-12-24T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2020-09-27",
+    "visits": 17,
+    "days": 17,
+    "last": "2026-01-01",
+    "away": 356,
+    "longest": 602,
+    "perYear": 2.6,
+    "score": 84,
+    "isNew": false,
+    "log": [
+     [
+      "2020-09-27",
+      "2020-09-27"
+     ],
+     [
+      "2020-10-27",
+      "2020-10-27"
+     ],
+     [
+      "2021-01-14",
+      "2021-01-14"
+     ],
+     [
+      "2021-02-19",
+      "2021-02-19"
+     ],
+     [
+      "2021-04-06",
+      "2021-04-06"
+     ],
+     [
+      "2021-06-10",
+      "2021-06-10"
+     ],
+     [
+      "2023-02-03",
+      "2023-02-03"
+     ],
+     [
+      "2023-04-14",
+      "2023-04-14"
+     ],
+     [
+      "2023-05-25",
+      "2023-05-25"
+     ],
+     [
+      "2023-09-25",
+      "2023-09-25"
+     ],
+     [
+      "2023-10-27",
+      "2023-10-27"
+     ],
+     [
+      "2024-06-28",
+      "2024-06-28"
+     ],
+     [
+      "2024-09-28",
+      "2024-09-28"
+     ],
+     [
+      "2025-06-20",
+      "2025-06-20"
+     ],
+     [
+      "2025-11-20",
+      "2025-11-20"
+     ],
+     [
+      "2026-01-01",
+      "2026-01-01"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
+   "key": "fn:item:CID_191_Athena_Commando_M_SushiChef",
+   "name": "Sushi Master",
+   "rarity": "Rare",
+   "theme": "Fit Check",
+   "price": 1200,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/c0qkgUo1tb_kspGcOzrhV5gBE0TA1UGwD_EEDkRF3j4-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-191-athena-commando-m-sushichef-l-cdb30b-256.webp",
+   "until": "2026-12-24T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2018-08-19",
+    "visits": 25,
+    "days": 47,
+    "last": "2026-07-03",
+    "away": 173,
+    "longest": 703,
+    "perYear": 5.5,
+    "score": 69,
+    "isNew": false,
+    "log": [
+     [
+      "2018-08-19",
+      "2018-08-20"
+     ],
+     [
+      "2018-10-02",
+      "2018-10-02"
+     ],
+     [
+      "2018-10-20",
+      "2018-10-20"
+     ],
+     [
+      "2018-11-21",
+      "2018-11-21"
+     ],
+     [
+      "2019-01-07",
+      "2019-01-07"
+     ],
+     [
+      "2019-03-13",
+      "2019-03-13"
+     ],
+     [
+      "2019-03-28",
+      "2019-03-28"
+     ],
+     [
+      "2019-12-09",
+      "2019-12-09"
+     ],
+     [
+      "2020-01-30",
+      "2020-01-30"
+     ],
+     [
+      "2021-04-18",
+      "2021-04-20"
+     ],
+     [
+      "2021-04-29",
+      "2021-05-05"
+     ],
+     [
+      "2023-04-09",
+      "2023-04-09"
+     ],
+     [
+      "2023-05-26",
+      "2023-05-26"
+     ],
+     [
+      "2023-06-29",
+      "2023-06-29"
+     ],
+     [
+      "2023-08-10",
+      "2023-08-10"
+     ],
+     [
+      "2023-09-14",
+      "2023-09-14"
+     ],
+     [
+      "2024-05-14",
+      "2024-05-14"
+     ],
+     [
+      "2024-09-26",
+      "2024-09-26"
+     ],
+     [
+      "2025-08-01",
+      "2025-08-01"
+     ],
+     [
+      "2025-11-13",
+      "2025-11-15"
+     ],
+     [
+      "2026-02-12",
+      "2026-02-12"
+     ],
+     [
+      "2026-03-24",
+      "2026-03-29"
+     ],
+     [
+      "2026-05-15",
+      "2026-05-15"
+     ],
+     [
+      "2026-06-27",
+      "2026-07-03"
+     ],
+     [
+      "2026-12-24",
+      null
+     ]
+    ],
+    "arrived": "2026-12-24"
+   },
+   "arrived": "2026-12-24"
+  },
+  {
    "key": "fn:item:CID_577_Athena_Commando_F_CODSquadPlaid",
    "name": "Rustler",
    "rarity": "Rare",
@@ -3681,7 +4643,7 @@
    "stats": {
     "first": "2020-01-10",
     "visits": 30,
-    "days": 53,
+    "days": 54,
     "last": "2026-09-28",
     "away": 86,
     "longest": 484,
@@ -3828,7 +4790,7 @@
    "stats": {
     "first": "2020-01-10",
     "visits": 20,
-    "days": 25,
+    "days": 26,
     "last": "2026-09-25",
     "away": 89,
     "longest": 668,
@@ -3922,611 +4884,6 @@
    "arrived": "2026-12-23"
   },
   {
-   "key": "fn:item:CID_364_Athena_Commando_F_SciOps",
-   "name": "Psion",
-   "rarity": "Rare",
-   "theme": "Fit Check",
-   "price": 1200,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/XNGueJyOAWs5sBR6YViOcigLHgyiwzE5LJwx-_SrOmE-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-364-athena-commando-f-sciops-l-edbd2e-256.webp",
-   "until": "2026-12-23T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2019-03-20",
-    "visits": 12,
-    "days": 15,
-    "last": "2026-08-30",
-    "away": 114,
-    "longest": 830,
-    "perYear": 1.8,
-    "score": 89,
-    "isNew": false,
-    "log": [
-     [
-      "2019-03-20",
-      "2019-03-21"
-     ],
-     [
-      "2019-06-08",
-      "2019-06-08"
-     ],
-     [
-      "2021-09-16",
-      "2021-09-18"
-     ],
-     [
-      "2023-02-02",
-      "2023-02-02"
-     ],
-     [
-      "2024-05-04",
-      "2024-05-04"
-     ],
-     [
-      "2025-02-03",
-      "2025-02-03"
-     ],
-     [
-      "2025-03-18",
-      "2025-03-18"
-     ],
-     [
-      "2025-09-24",
-      "2025-09-24"
-     ],
-     [
-      "2025-11-27",
-      "2025-11-27"
-     ],
-     [
-      "2026-06-05",
-      "2026-06-05"
-     ],
-     [
-      "2026-08-30",
-      "2026-08-30"
-     ],
-     [
-      "2026-12-23",
-      null
-     ]
-    ],
-    "arrived": "2026-12-23"
-   },
-   "arrived": "2026-12-23"
-  },
-  {
-   "key": "fn:item:CID_229_Athena_Commando_F_DarkBomber",
-   "name": "Dark Bomber",
-   "rarity": "DARK SERIES",
-   "theme": "Fit Check",
-   "price": 1200,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/rQGYImDB_g-kSHGO1LDhEQ41oPRlImjTM7-d3XPOKng-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-tbd-athena-commando-f-darkbomber-l-8adf8f-256.webp",
-   "until": "2026-12-23T23:59:59.999Z",
-   "fact": "En mörk version av skinnet Brite Bomber.",
-   "stats": {
-    "first": "2018-10-05",
-    "visits": 69,
-    "days": 99,
-    "last": "2026-10-09",
-    "away": 74,
-    "longest": 145,
-    "perYear": 11.8,
-    "score": 46,
-    "isNew": false,
-    "log": [
-     [
-      "2018-10-05",
-      "2018-10-06"
-     ],
-     [
-      "2018-11-21",
-      "2018-11-21"
-     ],
-     [
-      "2019-01-08",
-      "2019-01-08"
-     ],
-     [
-      "2019-03-13",
-      "2019-03-13"
-     ],
-     [
-      "2019-04-11",
-      "2019-04-11"
-     ],
-     [
-      "2019-05-15",
-      "2019-05-15"
-     ],
-     [
-      "2019-06-17",
-      "2019-06-17"
-     ],
-     [
-      "2019-07-22",
-      "2019-07-22"
-     ],
-     [
-      "2019-08-22",
-      "2019-08-22"
-     ],
-     [
-      "2019-09-21",
-      "2019-09-21"
-     ],
-     [
-      "2019-10-21",
-      "2019-10-21"
-     ],
-     [
-      "2019-11-21",
-      "2019-11-21"
-     ],
-     [
-      "2019-12-22",
-      "2019-12-22"
-     ],
-     [
-      "2020-01-23",
-      "2020-01-23"
-     ],
-     [
-      "2020-02-25",
-      "2020-02-25"
-     ],
-     [
-      "2020-03-26",
-      "2020-03-26"
-     ],
-     [
-      "2020-04-26",
-      "2020-04-26"
-     ],
-     [
-      "2020-05-27",
-      "2020-05-28"
-     ],
-     [
-      "2020-06-27",
-      "2020-06-27"
-     ],
-     [
-      "2020-07-27",
-      "2020-07-27"
-     ],
-     [
-      "2020-08-29",
-      "2020-08-29"
-     ],
-     [
-      "2020-10-01",
-      "2020-10-01"
-     ],
-     [
-      "2020-11-01",
-      "2020-11-01"
-     ],
-     [
-      "2020-12-16",
-      "2020-12-16"
-     ],
-     [
-      "2021-01-16",
-      "2021-01-16"
-     ],
-     [
-      "2021-03-11",
-      "2021-03-11"
-     ],
-     [
-      "2021-04-16",
-      "2021-04-16"
-     ],
-     [
-      "2021-05-16",
-      "2021-05-16"
-     ],
-     [
-      "2021-06-18",
-      "2021-06-18"
-     ],
-     [
-      "2021-07-22",
-      "2021-07-22"
-     ],
-     [
-      "2021-08-24",
-      "2021-08-24"
-     ],
-     [
-      "2021-09-28",
-      "2021-09-28"
-     ],
-     [
-      "2021-10-30",
-      "2021-10-30"
-     ],
-     [
-      "2021-12-01",
-      "2021-12-01"
-     ],
-     [
-      "2022-01-03",
-      "2022-01-03"
-     ],
-     [
-      "2022-02-03",
-      "2022-02-03"
-     ],
-     [
-      "2022-03-03",
-      "2022-03-03"
-     ],
-     [
-      "2022-04-04",
-      "2022-04-04"
-     ],
-     [
-      "2022-05-06",
-      "2022-05-06"
-     ],
-     [
-      "2022-06-23",
-      "2022-06-23"
-     ],
-     [
-      "2022-07-30",
-      "2022-07-30"
-     ],
-     [
-      "2022-12-10",
-      "2022-12-10"
-     ],
-     [
-      "2023-01-16",
-      "2023-01-16"
-     ],
-     [
-      "2023-02-22",
-      "2023-02-22"
-     ],
-     [
-      "2023-03-29",
-      "2023-03-29"
-     ],
-     [
-      "2023-04-30",
-      "2023-04-30"
-     ],
-     [
-      "2023-06-06",
-      "2023-06-06"
-     ],
-     [
-      "2023-07-14",
-      "2023-07-14"
-     ],
-     [
-      "2023-08-15",
-      "2023-08-15"
-     ],
-     [
-      "2023-11-10",
-      "2023-11-10"
-     ],
-     [
-      "2023-12-02",
-      "2023-12-02"
-     ],
-     [
-      "2023-12-10",
-      "2023-12-11"
-     ],
-     [
-      "2023-12-24",
-      "2023-12-25"
-     ],
-     [
-      "2024-02-02",
-      "2024-02-02"
-     ],
-     [
-      "2024-03-07",
-      "2024-03-07"
-     ],
-     [
-      "2024-04-01",
-      "2024-04-01"
-     ],
-     [
-      "2024-04-15",
-      "2024-04-15"
-     ],
-     [
-      "2024-08-09",
-      "2024-08-11"
-     ],
-     [
-      "2024-09-17",
-      "2024-09-20"
-     ],
-     [
-      "2025-01-03",
-      "2025-01-07"
-     ],
-     [
-      "2025-03-14",
-      "2025-03-17"
-     ],
-     [
-      "2025-04-11",
-      "2025-04-11"
-     ],
-     [
-      "2025-06-07",
-      "2025-06-07"
-     ],
-     [
-      "2025-07-15",
-      "2025-07-21"
-     ],
-     [
-      "2025-10-28",
-      "2025-10-28"
-     ],
-     [
-      "2026-03-21",
-      "2026-03-25"
-     ],
-     [
-      "2026-08-18",
-      "2026-08-19"
-     ],
-     [
-      "2026-10-06",
-      "2026-10-09"
-     ],
-     [
-      "2026-12-22",
-      null
-     ]
-    ],
-    "arrived": "2026-12-22"
-   },
-   "arrived": "2026-12-22"
-  },
-  {
-   "key": "fn:item:CID_819_Athena_Commando_F_NeonTightSuit_B",
-   "name": "Party Diva",
-   "rarity": "Epic",
-   "theme": "Fit Check",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/LgceARPNW_cORGyO3yxBUtgdanDn5ze0onQreh5vegg-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-819-athena-commando-f-neontightsuit-b-l-cb86ed-512.webp",
-   "until": "2026-12-23T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2020-07-31",
-    "visits": 50,
-    "days": 135,
-    "last": "2026-10-10",
-    "away": 73,
-    "longest": 264,
-    "perYear": 20.8,
-    "score": 25,
-    "isNew": false,
-    "log": [
-     [
-      "2020-07-31",
-      "2020-08-01"
-     ],
-     [
-      "2020-09-25",
-      "2020-09-26"
-     ],
-     [
-      "2020-12-31",
-      "2021-01-01"
-     ],
-     [
-      "2021-03-26",
-      "2021-03-27"
-     ],
-     [
-      "2021-06-23",
-      "2021-06-25"
-     ],
-     [
-      "2021-08-06",
-      "2021-08-09"
-     ],
-     [
-      "2021-12-31",
-      "2022-01-01"
-     ],
-     [
-      "2022-01-20",
-      "2022-01-22"
-     ],
-     [
-      "2022-04-02",
-      "2022-04-04"
-     ],
-     [
-      "2022-06-04",
-      "2022-06-12"
-     ],
-     [
-      "2022-07-05",
-      "2022-07-06"
-     ],
-     [
-      "2022-09-09",
-      "2022-09-10"
-     ],
-     [
-      "2022-10-06",
-      "2022-10-12"
-     ],
-     [
-      "2022-11-21",
-      "2022-11-23"
-     ],
-     [
-      "2022-12-26",
-      "2022-12-27"
-     ],
-     [
-      "2023-01-11",
-      "2023-01-14"
-     ],
-     [
-      "2023-01-27",
-      "2023-01-31"
-     ],
-     [
-      "2023-04-10",
-      "2023-04-17"
-     ],
-     [
-      "2023-06-04",
-      "2023-06-08"
-     ],
-     [
-      "2023-07-31",
-      "2023-08-02"
-     ],
-     [
-      "2023-08-05",
-      "2023-08-09"
-     ],
-     [
-      "2023-09-15",
-      "2023-09-15"
-     ],
-     [
-      "2024-01-13",
-      "2024-01-13"
-     ],
-     [
-      "2024-01-25",
-      "2024-01-25"
-     ],
-     [
-      "2024-02-09",
-      "2024-02-09"
-     ],
-     [
-      "2024-02-24",
-      "2024-02-24"
-     ],
-     [
-      "2024-03-18",
-      "2024-03-18"
-     ],
-     [
-      "2024-04-01",
-      "2024-04-01"
-     ],
-     [
-      "2024-04-09",
-      "2024-04-09"
-     ],
-     [
-      "2024-04-13",
-      "2024-04-15"
-     ],
-     [
-      "2025-01-05",
-      "2025-01-05"
-     ],
-     [
-      "2025-04-04",
-      "2025-04-04"
-     ],
-     [
-      "2025-04-17",
-      "2025-04-19"
-     ],
-     [
-      "2025-04-28",
-      "2025-04-29"
-     ],
-     [
-      "2025-05-30",
-      "2025-05-30"
-     ],
-     [
-      "2025-07-02",
-      "2025-07-04"
-     ],
-     [
-      "2025-09-08",
-      "2025-09-10"
-     ],
-     [
-      "2025-09-26",
-      "2025-09-29"
-     ],
-     [
-      "2025-10-23",
-      "2025-10-23"
-     ],
-     [
-      "2025-12-13",
-      "2025-12-13"
-     ],
-     [
-      "2025-12-30",
-      "2026-01-03"
-     ],
-     [
-      "2026-01-19",
-      "2026-01-20"
-     ],
-     [
-      "2026-03-09",
-      "2026-03-11"
-     ],
-     [
-      "2026-04-04",
-      "2026-04-04"
-     ],
-     [
-      "2026-05-17",
-      "2026-05-18"
-     ],
-     [
-      "2026-06-14",
-      "2026-06-15"
-     ],
-     [
-      "2026-07-19",
-      "2026-07-21"
-     ],
-     [
-      "2026-09-25",
-      "2026-09-28"
-     ],
-     [
-      "2026-10-07",
-      "2026-10-10"
-     ],
-     [
-      "2026-12-22",
-      null
-     ]
-    ],
-    "arrived": "2026-12-22"
-   },
-   "arrived": "2026-12-22"
-  },
-  {
    "key": "fn:item:Character_BunnyBR",
    "name": "Miss Bunny Penny",
    "rarity": "Uncommon",
@@ -4540,7 +4897,7 @@
    "stats": {
     "first": "2023-04-03",
     "visits": 9,
-    "days": 35,
+    "days": 36,
     "last": "2026-09-30",
     "away": 83,
     "longest": 355,
@@ -4603,7 +4960,7 @@
    "stats": {
     "first": "2026-12-11",
     "visits": 1,
-    "days": 13,
+    "days": 14,
     "last": null,
     "away": null,
     "longest": null,
@@ -4634,7 +4991,7 @@
    "stats": {
     "first": "2026-12-11",
     "visits": 1,
-    "days": 13,
+    "days": 14,
     "last": null,
     "away": null,
     "longest": null,
