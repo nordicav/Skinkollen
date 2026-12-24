@@ -175,8 +175,23 @@ document.body.addEventListener('click', e => {
   else if (d.n) { const s = find(d.n); fav = isFav(s) ? fav.filter(x => x.key !== d.n) : [...fav, { key: s.key, name: s.name, arrived: s.arrived }]; store('skinkollen-onskelista', fav);
     document.querySelectorAll('.fav').forEach(x => x.setAttribute('aria-pressed', fav.some(y => y.key === x.dataset.n))); if (f === 'mina') list(); mine(); }
   else if (d.forget) { fav = fav.filter(x => x.key !== d.forget); store('skinkollen-onskelista', fav); list(); }
+  else if ('inst' in d) install();
   else if ('ok' in d) { for (const x of fav) { const s = data.skins.find(y => y.key === x.key); if (s) x.arrived = s.arrived; } store('skinkollen-onskelista', fav); draw(); }
 });
+
+// Knappen på hemskärmen. iPhone låter inte en sida lägga dit sig själv, så där visas stegen.
+const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const app = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+let ask = null;
+if (ios && !app) $('inst').hidden = false;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; $('inst').hidden = app; });
+addEventListener('appinstalled', () => { $('inst').hidden = true; });
+async function install() {
+  if (ask) { const a = ask; ask = null; a.prompt(); await a.userChoice; $('inst').hidden = true; return; }
+  delete $('dlg').dataset.k;
+  $('dlg').innerHTML = `<div><h2 id="dn">Så gör du</h2><ol class="steg"><li>Tryck på <b>Dela</b>, fyrkanten med en pil uppåt. Syns den inte? Tryck först på de tre prickarna.</li><li>Välj <b>Lägg till på hemskärmen</b>. Du kan behöva scrolla ner.</li><li>Tryck på <b>Lägg till</b>.</li></ol><p>Öppna sedan Skinkollen från hemskärmen. Spara dina skins där, för listan följer inte med från webbläsaren.</p><div class="act"><button data-x>Okej</button></div></div>`;
+  $('dlg').showModal();
+}
 
 // data.json görs av GitHub Actions. Är den gammal hämtar sidan dagens shop direkt, utan nyckel.
 const old = () => !data.shopDate || data.shopDate < new Date().toISOString().slice(0, 10);

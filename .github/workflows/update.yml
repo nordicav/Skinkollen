@@ -39,7 +39,7 @@ jobs:
           git diff --cached --quiet || { git commit -m "Dagens shop"; git pull --rebase origin main; git push; }
       - name: Bygg sidan
         run: |
-          mkdir _site && cp index.html app.js shop.js data.json event.json familj.json ursprung.json sallsynta.json _site/ && { cp arkiv.json _site/ 2>/dev/null || true; }
+          mkdir _site && cp index.html app.js shop.js data.json event.json familj.json ursprung.json sallsynta.json manifest.webmanifest ikon-*.png _site/ && { cp arkiv.json _site/ 2>/dev/null || true; }
           # Ny adress för koden vid varje version, så att mobilen aldrig blandar gammalt och nytt.
           V=$(cat index.html app.js shop.js | sha1sum | cut -c1-8)
           sed -i "s/app\.js\"/app.js?v=$V\"/" _site/index.html
