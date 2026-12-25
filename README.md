@@ -26,3 +26,4 @@ Lägg aldrig nyckeln i en fil. Utan nyckel fungerar shop, bilder och priser, men
 - `familj.json`: varianter som inte går att hitta på namnet, till exempel Cobb och P-1000 för Peely.
 - `ursprung.json`: hur skins som aldrig sålts delades ut. Ifylld för hand. Saknas ett skin står det "troligen".
 - `sallsynta.json`: topp 10 genom tiderna, görs av `scripts/ranka.mjs`.
+- `gratis.json`: skins som går att få gratis just nu. Fylls i för hand, ändra `checked` när listan kontrollerats.
