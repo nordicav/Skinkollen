@@ -14,9 +14,10 @@ Lägg aldrig nyckeln i en fil. Utan nyckel fungerar shop, bilder och priser, men
 - `scripts/update.mjs` körs av GitHub Actions efter shopbytet och skriver `data.json`.
 - Är `data.json` gammal hämtar webbsidan dagens shop direkt, utan nyckel.
 - Misslyckas hämtningen behålls den senaste fungerande datan.
-- `shop.js`: ovanlighet = `100 * e^(-dagar per år / 15)`, räknat före det pågående besöket. Frånvaro räknas för sig.
-- Klasserna (ULTRARARE till VANLIG) bygger på dagar i shopen per år. Gränserna finns i `level` i `shop.js`.
-- Ovanligast idag = färst shopdagar per år. Vid lika vinner det som var borta längst.
+- `shop.js`: Rare-poängen (0-100) väger ihop dagar per år (35 %), dagar per år senaste 3 åren (30 %), tid sedan förra besöket (20 %) och återkomster per år senaste 3 åren (15 %). Räknas före det pågående besöket.
+- Dagens comeback är en egen funktion (`comeback` i `shop.js`): 365+ dagar borta = comeback, 730+ = stor, 1 500+ = mega. Har inget skin varit borta så länge visas rutan inte. Den ändrar aldrig klassen.
+- Klasserna (ULTRARARE till VANLIG) bygger på Rare-poängen: 80, 60 och 45. Gränserna finns i `level` i `shop.js`.
+- Dagens raraste = högst Rare-poäng. Vid lika vinner det med färst dagar i shopen.
 - `event.json`: skins från event. Fylls i för hand.
 - `fakta.json`: egna korta fakta, valfria.
 - Test: `npm test`

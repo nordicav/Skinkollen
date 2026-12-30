@@ -1,4 +1,4 @@
-import { API, readShop, merge, level, calcStats } from './shop.js';
+import { API, readShop, merge, level, calcStats, refresh, comeback, topComeback } from './shop.js';
 const $ = i => document.getElementById(i);
 // Egna motiv. Visas bara om den riktiga bilden inte kan laddas.
 const O={
@@ -64,19 +64,20 @@ const tag = s => cls(s) === 'OKÄND' ? '' : `<span class="lv" style="background:
 const prev = s => s.stats ? s.stats.visits - (s.stats.arrived ? 1 : 0) : 0;
 const times = n => n.toLocaleString('sv-SE') + (n === 1 ? ' gång' : ' gånger');
 const before = s => s.event ? 'Fås i event, inte i shopen' : s.ark ? (s.stats ? `JA, ${times(s.stats.visits)}` : 'NEJ, aldrig!') : !s.stats ? 'Historiken är inte hämtad än' : prev(s) ? `JA, ${times(prev(s))} förut` : 'NEJ, första gången!';
-const ten = s => s.stats?.score ? Math.max(1, Math.round(s.stats.score / 10)) : null;
+const pts = s => s.stats?.score || null;
 const short = d => day(d, { day: 'numeric', month: 'short', year: 'numeric' });
 const time = s => s.ark ? '<span class="t">Inte i shopen nu</span>' : `<span class="t${tonight(s) ? ' last' : ''}" data-t="${esc(s.key)}">${left(s)}</span>`;
-const meter = s => ten(s) ? `<div class="m">Hur ovanligt? <b>${ten(s)} av 10</b><i><i style="width:${ten(s) * 10}%"></i></i></div>` : '';
-const place = s => { if (s.ark || s.event) return ''; const n = best().indexOf(s), b = n >= 0 && n < 3 ? `Nr ${n + 1} idag` : s.stats && !prev(s) ? 'Första gången' : fresh(s) && s.stats?.away >= 180 ? 'Comeback' : ''; return b ? `<span class="pl">${b}</span>` : ''; };
+const meter = s => pts(s) ? `<div class="m">Rare-poäng: <b>${pts(s)} av 100</b><i><i style="width:${pts(s)}%"></i></i></div>` : '';
+const cb = s => { const c = s.ark ? null : comeback(s); return c ? `${c.icon} ${c.name}` : ''; };
+const place = s => { if (s.ark || s.event) return ''; const n = best().indexOf(s), b = n >= 0 && n < 3 ? `Nr ${n + 1} idag` : s.stats && !prev(s) ? 'Första gången' : cb(s); return b ? `<span class="pl">${b}</span>` : ''; };
 const ev = s => extra(s)?.when ? `<span>Fanns i event: <b>${esc(extra(s).when)}</b></span>` : '';
 const ago = s => Math.max(0, Math.floor((Date.now() - Date.parse(s.stats.last)) / 864e5));
 const proof = s => { const x = s.stats; if (!x) return s.ark ? `<span class="pf"><span>${s.from ? `Kom via: <b>${esc(s.from)}</b>` : 'Vi vet inte säkert hur det delades ut'}</span>${ev(s)}</span>` : ''; if (s.ark) return `<span class="pf"><span>Första gången: <b>${short(x.first)}</b></span><span>Senast i shopen: <b>${short(x.last)}</b></span><span>Det är <b>${dg(ago(s))}</b> sedan</span><span>Totalt i shopen: <b>${dg(x.days)}</b></span>${ev(s)}</span>`; return prev(s) ? `<span class="pf"><span>Första gången: <b>${short(x.first)}</b></span><span>Förra gången i shopen: <b>${short(x.last)}</b></span><span>Totalt i shopen: <b>${dg(x.days)}</b></span>${ev(s)}</span>` : `<span class="pf"><span>Totalt i shopen: <b>${dg(x.days)}</b></span>${ev(s)}</span>`; };
 const card = s => `<div class="c"><button data-o="${esc(s.key)}"><span class="pic" style="background:${col(s)[0]}">${art(s)}${place(s)}${time(s)}</span><span class="tx"><strong>${esc(s.name)}</strong>${tag(s)}${s.event ? `<b>${where(s)}</b>` : ''}<small>${s.event ? '' : s.ark ? 'Varit i shopen?' : 'Varit i shopen förut?'}</small><b class="${prev(s) ? 'yes' : 'no'}">${before(s)}</b>${proof(s)}${freeNow().some(x => x.key === s.key) ? '<b class="here">Går att få gratis!</b>' : ''}${back(s) ? '<b class="here">❤️ Ditt skin är här!</b>' : ''}</span></button>${heart(s)}</div>`;
 const heart = s => `<button class="fav" data-n="${esc(s.key)}" aria-pressed="${isFav(s)}" aria-label="Mina skins: ${esc(s.name)}"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 35C6 25 3 19 4 13c1-7 11-9 16-1 5-8 15-6 16 1 1 6-2 12-16 22z"/></svg></button>`;
 const FL = { alla: ['Alla', () => true], rar: ['Raraste', s => ['ULTRARARE', 'SUPERRARE'].includes(cls(s))], ny: ['Nya', s => !!s.stats?.isNew], back: ['Tillbaka idag', s => fresh(s) && s.stats?.away != null], natt: ['Sista dagen', tonight], event: ['Event', s => s.event || !!extra(s)], mina: ['Mina skins', isFav] };
-// Ovanligast = färst shopdagar per år. Lika? Då vinner det som var borta längst.
-const best = () => data.skins.filter(s => s.stats?.score).sort((a, b) => a.stats.perYear - b.stats.perYear || b.stats.away - a.stats.away || a.name.localeCompare(b.name, 'sv'));
+// Raraste = högst Rare-poäng. Lika? Då vinner det som varit i shopen färst dagar.
+const best = () => data.skins.filter(s => s.stats?.score).sort((a, b) => b.stats.score - a.stats.score || a.stats.days - b.stats.days || a.name.localeCompare(b.name, 'sv'));
 const rank = s => s.stats?.score ?? (s.stats?.isNew ? 0 : -1);
 const sorted = () => { const b = best(); return [...b, ...data.skins.filter(s => !b.includes(s)).sort((x, y) => rank(y) - rank(x) || x.name.localeCompare(y.name, 'sv'))]; };
 
@@ -91,7 +92,7 @@ function draw() {
   $('date').textContent = data.shopDate ? day(data.shopDate, { weekday: 'long', day: 'numeric', month: 'long' }).replace(/^./, c => c.toUpperCase()) : '';
   $('attr').href = data.attribution || 'https://itemshop.gg/fortnite';
   const top = best(), b = top[0] || sorted()[0], x = b?.stats;
-  $('hero').hidden = !b; if (b) $('hero').innerHTML = `<div><span class="lbl">${top.length ? 'Mest ovanligt i shopen idag' : 'I shopen idag'}</span><h1>${esc(b.name)}</h1></div><div class="hx">${tag(b)}${top.length ? `<span class="num">${x.days}<small>${x.days === 1 ? 'dag' : 'dagar'} i shopen sedan ${x.first.slice(0, 4)}</small></span><b>Förra gången: ${short(x.last)}</b>` : ''}${time(b)}<button data-o="${esc(b.key)}">${top.length ? 'Visa mer' : 'Visa mer'}</button></div><div class="hp">${art(b, true)}</div>`;
+  $('hero').hidden = !b; if (b) $('hero').innerHTML = `<div><span class="lbl">${top.length ? '🏆 Dagens raraste' : 'I shopen idag'}</span><h1>${esc(b.name)}</h1></div><div class="hx">${tag(b)}${top.length ? `<span class="num">${x.days}<small>${x.days === 1 ? 'dag' : 'dagar'} i shopen sedan ${x.first.slice(0, 4)}</small></span><b>Förra gången: ${short(x.last)}</b>${x.recentDays ? '' : '<b>Syntes inte alls på tre år före det här!</b>'}` : ''}${time(b)}<button data-o="${esc(b.key)}">${top.length ? 'Visa mer' : 'Visa mer'}</button></div><div class="hp">${art(b, true)}</div>`;
   $('topp').hidden = top.length < 3; $('t3').innerHTML = top.slice(0, 3).map((s, i) => `<li><button data-o="${esc(s.key)}"><i>${i + 1}</i>${art(s)}<span><strong>${esc(s.name)}</strong><b>${dg(s.stats.days)} i shopen sedan ${s.stats.first.slice(0, 4)}</b><small>Förra gången: ${short(s.stats.last)}</small></span></button></li>`).join('');
   records(); makeFacts(); newQuiz();
   const n = k => data.skins.filter(FL[k][1]).length;
@@ -112,34 +113,35 @@ function drawEver() {
   $('ever').hidden = !ever.length; $('em').hidden = evAll || ever.length <= 3;
   $('el').innerHTML = ever.slice(0, evAll ? 10 : 3).map((s, i) => `<li><button data-o="${esc(s.key)}"><i>${i + 1}</i>${s.img ? `<img class="art" src="${esc(s.img)}" alt="" width="128" height="128" loading="lazy">` : tale(s)}<span><strong>${esc(s.name)}</strong><b>Bara ${dg(s.days)} i shopen</b><small>Senast ${short(s.last)}, ${dg(Math.floor((Date.now() - Date.parse(s.last)) / 864e5))} sedan</small></span></button></li>`).join('');
 }
+const over = d => { const n = Math.floor(d / 365.25), w = ['', 'ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio']; return n ? `över ${w[n] || n} år` : 'ett helt år'; };
 function records() {
   const S = data.skins.filter(s => s.stats), G = S.filter(s => s.stats.away != null), by = (L, g) => [...L].sort((a, b) => g(b) - g(a))[0];
-  const come = by(G.filter(s => fresh(s) && s.stats.away >= 30), s => s.stats.away);
-  $('come').hidden = !come; if (come) $('ci').innerHTML = `<button data-o="${esc(come.key)}">${art(come)}<span><strong>${esc(come.name)}</strong><b>Tillbaka efter ${dg(come.stats.away)}!</b><small>Förra gången: ${short(come.stats.last)}</small></span></button>`;
+  const come = topComeback(data.skins, data.shopDate, best()[0]?.key);
+  $('come').hidden = !come; if (come) $('ci').innerHTML = `<button data-o="${esc(come.key)}">${art(come)}<span><em>${cb(come)}</em><strong>${esc(come.name)}</strong><b>Tillbaka efter ${dg(come.stats.away)}!</b><small>Oj! Det var inte i shopen på ${over(come.stats.away)}.</small><small>${fresh(come) ? 'Kom tillbaka idag' : `Kom tillbaka ${day(come.arrived, { day: 'numeric', month: 'long' })}`}</small></span></button>`;
   const away = by(G, s => s.stats.away), most = by(G, s => s.stats.visits), news = S.filter(s => !prev(s));
-  const R = [away && ['Längst väntan före comeback', away, dg(away.stats.away)], most && ['Oftast i shopen', most, times(most.stats.visits)], news[0] && ['Nyast', by(news, s => Date.parse(s.stats.first)), 'aldrig i shopen förut']].filter(Boolean);
+  const R = [away && ['Längst borta före besöket', away, dg(away.stats.away)], most && ['Oftast i shopen', most, times(most.stats.visits)], news[0] && ['Nyast', by(news, s => Date.parse(s.stats.first)), 'aldrig i shopen förut']].filter(Boolean);
   $('rek').hidden = !R.length; $('rl').innerHTML = R.map(([l, s, v]) => `<button data-o="${esc(s.key)}"><small>${l}</small><strong>${esc(s.name)}</strong><b>${v}</b></button>`).join('');
 }
 const years = d => (d / 365.25).toLocaleString('sv-SE', { maximumFractionDigits: 1 });
 function makeFacts() {
-  facts = data.skins.filter(s => s.stats && prev(s)).flatMap(s => { const x = s.stats, n = esc(s.name); return [
+  facts = data.skins.filter(s => s.stats && !prev(s) && fresh(s)).map(s => [`${esc(s.name)} är i shopen för första gången någonsin!`, s.key]).concat(data.skins.filter(s => s.stats && prev(s)).flatMap(s => { const x = s.stats, n = esc(s.name); return [
     x.away >= 365 && `${n} var borta i ${years(x.away)} år innan det kom tillbaka.`, x.days <= 20 && `${n} har bara varit i shopen ${dg(x.days)} sedan ${x.first.slice(0, 4)}.`,
-    x.visits >= 25 && cls(s) === 'VANLIG' && `${n} har varit i shopen ${times(x.visits)}. Inte så rare!`, x.longest >= 1000 && `${n} har en gång varit borta i ${dg(x.longest)} i rad.`, x.visits >= 10 && `${n} har kommit tillbaka till shopen ${times(x.visits - 1)}.`].filter(Boolean).map(t => [t, s.key]); });
+    x.visits >= 25 && cls(s) === 'VANLIG' && `${n} har varit i shopen ${times(x.visits)}. Inte så rare!`, x.longest >= 1000 && `${n} har en gång varit borta i ${dg(x.longest)} i rad.`, x.visits >= 10 && `${n} har kommit tillbaka till shopen ${times(x.visits - 1)}.`].filter(Boolean).map(t => [t, s.key]); }));
   factNo = data.shopDate ? Math.floor(Date.parse(data.shopDate) / 864e5) : 0; drawFact();
 }
 function drawFact() { $('tip').hidden = !facts.length; if (facts.length) { const [t, k] = facts[factNo * 7 % facts.length]; $('tx').innerHTML = t; $('tk').dataset.o = k; } }
 const pickOne = L => L.splice(Math.random() * L.length | 0, 1)[0];
 function newQuiz() {
-  const mode = Math.random() < .5 ? 'away' : 'visits', pool = data.skins.filter(s => s.stats && prev(s)), L = [];
+  const mode = ['score', 'away', 'visits'][Math.random() * 3 | 0], pool = data.skins.filter(s => s.stats && prev(s) && s.stats[mode] != null), L = [];
   while (pool.length && L.length < 3) { const s = pickOne(pool); if (!L.some(o => o.stats[mode] === s.stats[mode])) L.push(s); }
   $('quiz').hidden = L.length < 3; if (L.length < 3) return;
   quiz = { mode, L, win: [...L].sort((a, b) => b.stats[mode] - a.stats[mode])[0], done: false };
-  $('qq').textContent = mode === 'away' ? 'Vilket var borta längst innan det kom tillbaka?' : 'Vilket har varit i shopen flest gånger?';
+  $('qq').textContent = mode === 'score' ? 'Vilket är rarest?' : mode === 'away' ? 'Vilket var borta längst innan det kom tillbaka?' : 'Vilket har varit i shopen flest gånger?';
   $('qa').innerHTML = L.map((s, i) => `<button data-q="${i}">${art(s)}<strong>${esc(s.name)}</strong><small></small></button>`).join(''); $('qr').textContent = '';
 }
 function answer(i) {
   if (!quiz || quiz.done) return; quiz.done = true; const ok = quiz.L[i] === quiz.win; right = ok ? right + 1 : 0;
-  const v = s => quiz.mode === 'away' ? dg(s.stats.away) : times(s.stats.visits);
+  const v = s => quiz.mode === 'score' ? `${s.stats.score} poäng, ${cls(s)}` : quiz.mode === 'away' ? dg(s.stats.away) : times(s.stats.visits);
   [...$('qa').children].forEach((b, k) => { b.querySelector('small').textContent = v(quiz.L[k]); if (quiz.L[k] === quiz.win) b.className = 'ok'; else if (k === i) b.className = 'nej'; });
   $('qr').textContent = `${ok ? 'Rätt!' : 'Nästan!'} ${quiz.win.name}: ${v(quiz.win)}. Rätt i rad: ${right}`;
 }
@@ -148,14 +150,15 @@ function mine() {
   $('mine').innerHTML = L.length ? `<div class="yay"><h2>❤️ DITT SKIN ÄR HÄR!</h2>${L.map(s => `<p><b>${esc(s.name)}</b> är tillbaka i shopen${s.stats?.away ? ` efter ${dg(s.stats.away)}` : ''}.</p>`).join('')}<button data-ok>Kul!</button></div>` : H.length ? `<p class="note"><b>❤️ ${H.length} av dina skins är i shopen idag:</b> ${H.map(s => esc(s.name)).join(', ')}</p>` : '';
 }
 const fact = s => [s.fact, extra(s)?.how, !s.fact && free.skins.find(x => x.key === s.key && (!x.until || Date.parse(x.until) + 864e5 > Date.now()))?.how].filter(Boolean).join(' ');
-const kinds = s => { const x = s.stats; if (!x) return []; if (!prev(s)) return ['Ny']; return [Date.now() - Date.parse(x.first) > 5 * 365.25 * 864e5 && 'Gammalt', x.score >= 65 && 'Kommer sällan', x.away >= 365 && 'Var länge borta'].filter(Boolean); };
+const kinds = s => { const x = s.stats; if (!x) return []; if (!prev(s)) return ['Ny']; return [Date.now() - Date.parse(x.first) > 5 * 365.25 * 864e5 && 'Gammalt', x.perYear !== null && x.perYear <= 6 && 'Kommer sällan', cb(s)].filter(Boolean); };
 // Väntan mellan besöken, senaste först. Loggens slutdatum är sista hela dagen.
 const waits = x => (x.log || []).slice(1).map((v, i) => Math.round((Date.parse(v[0]) - Date.parse(x.log[i][1])) / 864e5) - 1).filter(n => n > 0).reverse().slice(0, 6).map((n, i) => i === 0 && x.away ? x.away : n);
 function show(key) { if (!ark) loadArk().then(() => { if (ark && $('dlg').open && $('dlg').dataset.k === key) show(key); }); $('dlg').dataset.k = key;
   const s = find(key), x = s?.stats; if (!s) { if (!ark) loadArk().then(() => { if (ark && find(key)) show(key); }); return; }
   const dl = R => `<dl>${R.filter(r => r[1]).map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`;
-  const bevis = x ? `<h3>Historik i shopen</h3><div class="ans ${prev(s) ? 'yes' : 'no'}"><small>${s.ark ? 'Har det varit i shopen?' : 'Har det varit i shopen förut?'}</small><strong>${prev(s) ? 'JA' : 'NEJ'}</strong>${prev(s) ? times(prev(s)) + (s.ark ? ' sedan 2017' : ' före det här besöket') : 'Det här är första gången!'}</div>${dl([['Första gången', short(x.first)], [s.ark ? 'Senast i shopen' : 'Förra gången i shopen', x.last && short(x.last)], ['Sedan dess', s.ark && dg(ago(s))], ['Tid mellan gångerna', x.away != null && dg(x.away)], ['Totalt i shopen', dg(x.days)], ['Längsta väntan', x.longest != null && dg(x.longest)], ['Fanns i event', extra(s)?.when]])}`
-    + (ten(s) ? `<details><summary>Varför ${ten(s)} av 10?</summary><p>Skinnet brukar vara i shopen ungefär ${x.perYear.toLocaleString('sv-SE')} dagar per år. Ju färre dagar, desto högre poäng. Hur länge det var borta sist räknas inte in.</p></details>` : '')
+  const bevis = x ? `<h3>Historik i shopen</h3><div class="ans ${prev(s) ? 'yes' : 'no'}"><small>${s.ark ? 'Har det varit i shopen?' : 'Har det varit i shopen förut?'}</small><strong>${prev(s) ? 'JA' : 'NEJ'}</strong>${prev(s) ? times(prev(s)) + (s.ark ? ' sedan 2017' : ' före det här besöket') : 'Det här är första gången!'}</div>${dl([['Första gången', short(x.first)], [s.ark ? 'Senast i shopen' : 'Förra gången i shopen', x.last && short(x.last)], ['Sedan dess', s.ark && dg(ago(s))], ['Tid mellan gångerna', x.away != null && dg(x.away)], ['Totalt i shopen', dg(x.days)], ['Kommit tillbaka', x.visits > 1 && times(x.visits - 1)], ['Fanns i event', extra(s)?.when]])}`
+    + (x.longest >= 365 && x.longest > (s.ark ? ago(s) : x.away || 0) ? `<p><b>🤯 Visste du?</b> Skinnet var en gång borta i ${dg(x.longest)} innan det kom tillbaka.</p>` : '')
+    + (pts(s) ? `<details><summary>Varför ${pts(s)} poäng?</summary><p>Vi tittar på fyra saker${s.ark ? '' : ', räknat före det här besöket'}:</p><ul><li>Dagar i shopen per år: <b>${x.perYear.toLocaleString('sv-SE')}</b></li><li>Dagar i shopen de senaste tre åren: <b>${x.recentDays}</b></li><li>Dagar sedan förra gången: <b>${(s.ark ? ago(s) : x.away).toLocaleString('sv-SE')}</b></li><li>Återkomster de senaste tre åren: <b>${x.recentBack}</b></li></ul><p>Få dagar, få återkomster och lång tid borta ger fler poäng.${Date.parse(s.ark ? new Date() : s.arrived) - Date.parse(x.first) < 365 * 864e5 ? ' Skinnet är yngre än ett år, så det kan inte bli mer än RARE än.' : ''}</p></details>` : '')
     + (x.log?.length ? `<details><summary>Visa hela historiken</summary><ol class="log" reversed>${[...x.log].reverse().map(([a, b]) => `<li>${short(a)} ${b ? 'till ' + short(b) : 'och är kvar nu'}</li>`).join('')}</ol><p>Listan går så långt tillbaka som itemshop.gg har sparat.</p></details>` : '')
     + `<details><summary>Kommer det tillbaka?</summary><p>Det vet ingen. Epic berättar inte det i förväg.</p>${waits(x).length ? `<p>Ungefär så här länge har det varit borta förut, senaste först:</p><ul>${waits(x).map(n => `<li>${dg(n)}</li>`).join('')}</ul>` : ''}</details>`
     : s.event ? '' : s.ark ? '<h3>Historik i shopen</h3><div class="ans no"><small>Har det varit i shopen?</small><strong>NEJ</strong>Inte enligt itemshop.gg, som har shopen sparad sedan 2017.</div>' : '<p>Historiken är inte hämtad än, så vi kan inte visa när det var i shopen.</p>';
@@ -232,7 +235,7 @@ async function search() {
   const L = lookup(v);
   if (norm(v).length < 2) { $('qs').textContent = 'Skriv minst två bokstäver.'; return; }
   if (!L.length) { const g = guess(v); $('qs').innerHTML = `Hittade inget som heter så.${g ? ` Menade du <button class="lnk" data-s="${esc(g)}">${esc(g)}</button>?` : ''}`; return; }
-  const R = L.slice(0, 300).map(full), top = R.filter(s => s.stats?.score).sort((a, b) => a.stats.perYear - b.stats.perYear)[0];
+  const R = L.slice(0, 300).map(full), top = R.filter(pts).sort((a, b) => pts(b) - pts(a) || a.stats.days - b.stats.days)[0];
   $('qs').textContent = `${L.length} ${L.length === 1 ? 'skin' : 'skins'}.${R.length > 2 && top ? ` Mest ovanligt i shopen: ${top.name}, ${dg(top.stats.days)} totalt.` : ''}`;
   $('res').innerHTML = R.slice(0, hits).map(card).join('') + (R.length > hits ? '<button class="big2 more" data-more>Visa fler</button>' : '');
 }
@@ -251,6 +254,7 @@ async function start() {
   try { const r = await fetch('sallsynta.json', { cache: 'no-cache' }); if (r.ok) { const e = await r.json(); if (Array.isArray(e)) ever = e; } } catch { }
   drawEver();
   if (old()) try { const r = await fetch(API + '/shop/fortnite'); if (r.ok) { const s = readShop(await r.json()); if (s.skins.length && s.shopDate >= (data.shopDate || '')) data = merge(s, data); } } catch { }
+  for (const s of data.skins) s.stats = refresh(s.stats);
   $('note').hidden = !old(); $('note').textContent = data.shopDate ? 'Dagens shop har inte kommit in än. Du ser den senaste vi har.' : 'Det gick inte att hämta shopen. Prova igen om en stund.';
   draw(); busy = false;
 }

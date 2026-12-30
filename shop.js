@@ -24,8 +24,20 @@ export function readShop(body) {
     attribution: https(body.meta?.attribution?.url) || 'https://itemshop.gg/fortnite', skins: [...out.values()] };
 }
 
-// OVANLIGHET = hur sällan skinet brukar vara i shopen (dagar per år, före det här besöket).
-// FRÅNVARO   = hur länge det var borta innan det kom tillbaka. Påverkar aldrig ovanligheten.
+// RARE-POÄNG 0-100. Räknas på historiken fram till det här besöket, så poängen ändras inte medan skinet är inne.
+// Samma historik ger alltid samma poäng. Fyra delar vägs ihop:
+//   35 %  dagar i shopen per år, hela historiken
+//   30 %  dagar i shopen per år, senaste 3 åren
+//   20 %  tid sedan förra besöket, fullt efter 3 år
+//   15 %  återkomster per år, senaste 3 åren
+// Tiden sedan förra besöket räcker aldrig ensam: ett skin med fler än 13 dagar per år kan inte bli ULTRARARE.
+// Yngre än 90 dagar: ingen poäng (NY). Yngre än ett år: högst RARE, för historiken är kort.
+export const RECENT = 3 * 365.25;
+const LIMIT = { ULTRARARE: 80, SUPERRARE: 60, RARE: 45 };
+export function rareScore({ perYear, recentPerYear, away, backPerYear, age }) {
+  const p = 35 * Math.exp(-perYear / 15) + 30 * Math.exp(-recentPerYear / 15) + 20 * Math.min(1, away / RECENT) + 15 * Math.exp(-backPerYear / 3);
+  return Math.max(1, Math.min(age < 365 ? LIMIT.SUPERRARE - 1 : 99, Math.round(p)));
+}
 export function calcStats(stays, now = Date.now()) {
   const v = [];
   for (const s of (stays || []).filter(s => s.state !== 'upcoming')
@@ -42,20 +54,34 @@ export function calcStats(stays, now = Date.now()) {
   const ref = cur ? cur.a : now, age = (ref - v[0].a) / DAY;
   const isNew = !past.length || age < 90;
   const perYear = isNew ? null : pastDays / Math.max(1, age / 365.25);
-  const score = isNew ? null : Math.max(1, Math.min(99, Math.round(100 * Math.exp(-perYear / 15))));
+  const from = ref - RECENT * DAY, span = Math.min(3, Math.max(1, age / 365.25));
+  const recentDays = past.reduce((n, s) => n + (s.b > from ? Math.max(1, Math.round((s.b - Math.max(s.a, from)) / DAY)) : 0), 0);
+  const recentBack = past.slice(1).filter(s => s.a >= from).length;
+  const score = isNew ? null : rareScore({ perYear, recentPerYear: recentDays / span, away: (ref - past.at(-1).b) / DAY, backPerYear: recentBack / span, age });
   return { first: new Date(v[0].a).toISOString().slice(0, 10), visits: v.length, days: pastDays + curDays,
     last: past.length ? new Date(Math.max(past.at(-1).a, past.at(-1).b - 1)).toISOString().slice(0, 10) : null,
     away: cur && past.length ? gaps.at(-1) : null, longest: gaps.length ? Math.max(...gaps) : null,
-    perYear: perYear === null ? null : Math.round(perYear * 10) / 10, score, isNew, log: v.map(s => [new Date(s.a).toISOString().slice(0, 10), s.b > now ? null : new Date(Math.max(s.a, s.b - 1)).toISOString().slice(0, 10)]),
+    perYear: perYear === null ? null : Math.round(perYear * 10) / 10, recentDays, recentBack, score, isNew, log: v.map(s => [new Date(s.a).toISOString().slice(0, 10), s.b > now ? null : new Date(Math.max(s.a, s.b - 1)).toISOString().slice(0, 10)]),
     arrived: cur ? new Date(cur.a).toISOString().slice(0, 10) : null };
 }
-// Klasserna bygger på dagar i shopen per år, avrundat. Texten på sidan ska säga samma sak.
-export const level = s => { if (!s) return 'OKÄND'; if (s.isNew) return 'NY'; const n = Math.round(s.perYear); return n <= 2 ? 'ULTRARARE' : n <= 6 ? 'SUPERRARE' : n <= 9 ? 'RARE' : 'VANLIG'; };
+// Klasserna bygger på Rare-poängen. Texten på sidan ska säga samma sak.
+export const level = s => { if (!s) return 'OKÄND'; if (s.isNew) return 'NY'; return Object.keys(LIMIT).find(k => s.score >= LIMIT[k]) || 'VANLIG'; };
+// Sparad statistik från en äldre version saknar nya fält. Räkna då om den från loggen.
+export const refresh = (s, now) => !s?.log || 'recentBack' in s ? s : calcStats(s.log.map(([a, b]) => ({ start: a, end: b && new Date(Date.parse(b) + DAY).toISOString() })), now);
+
+// COMEBACK är skild från Rare-poängen. Bara hela dagar borta sedan förra besöket räknas, och minst 365 krävs.
+export function comeback(s) {
+  const n = s?.stats?.away;
+  return !(n >= 365) ? null : n >= 1500 ? { icon: '🤯', name: 'Mega-comeback' } : n >= 730 ? { icon: '🔥', name: 'Stor comeback' } : { icon: '😱', name: 'Comeback' };
+}
+// Dagens comeback: de som kom idag går först, sedan längst borta. Lika? Då väljs ett annat skin än dagens raraste.
+export const topComeback = (skins, shopDate, rarest) => skins.filter(comeback).sort((a, b) =>
+  (b.arrived === shopDate) - (a.arrived === shopDate) || b.stats.away - a.stats.away || (a.key === rarest) - (b.key === rarest) || (b.stats.score || 0) - (a.stats.score || 0) || a.name.localeCompare(b.name, 'sv'))[0] || null;
 
 // Lägger ihop dagens shop med det vi redan vet sedan förra hämtningen.
 export function merge(shop, old) {
   const was = new Map((old?.skins || []).map(s => [s.key, s]));
-  for (const s of shop.skins) { const p = was.get(s.key); s.stats ??= p?.stats || null; s.fact ??= p?.fact || null;
+  for (const s of shop.skins) { const p = was.get(s.key); s.stats ??= refresh(p?.stats) || null; s.fact ??= p?.fact || null;
     s.arrived = s.stats?.arrived || p?.arrived || shop.shopDate; }
   return shop;
 }
