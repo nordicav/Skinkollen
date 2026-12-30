@@ -24,7 +24,9 @@
     "away": 98,
     "longest": 111,
     "perYear": 15,
-    "score": 37,
+    "recentDays": 15,
+    "recentBack": 1,
+    "score": 36,
     "isNew": false,
     "log": [
      [
@@ -63,7 +65,9 @@
     "away": 53,
     "longest": 435,
     "perYear": 18.9,
-    "score": 28,
+    "recentDays": 29,
+    "recentBack": 8,
+    "score": 33,
     "isNew": false,
     "log": [
      [
@@ -154,6 +158,8 @@
     "away": 98,
     "longest": 363,
     "perYear": 15.4,
+    "recentDays": 32,
+    "recentBack": 7,
     "score": 36,
     "isNew": false,
     "log": [
@@ -253,7 +259,9 @@
     "away": 98,
     "longest": 154,
     "perYear": 15.7,
-    "score": 35,
+    "recentDays": 16,
+    "recentBack": 2,
+    "score": 32,
     "isNew": false,
     "log": [
      [
@@ -296,7 +304,9 @@
     "away": 98,
     "longest": 105,
     "perYear": 19.6,
-    "score": 27,
+    "recentDays": 20,
+    "recentBack": 3,
+    "score": 25,
     "isNew": false,
     "log": [
      [
@@ -343,6 +353,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -374,6 +386,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -405,6 +419,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -436,7 +452,9 @@
     "away": 228,
     "longest": 334,
     "perYear": 13.8,
-    "score": 40,
+    "recentDays": 25,
+    "recentBack": 6,
+    "score": 43,
     "isNew": false,
     "log": [
      [
@@ -511,7 +529,9 @@
     "away": 131,
     "longest": 131,
     "perYear": 17,
-    "score": 32,
+    "recentDays": 17,
+    "recentBack": 0,
+    "score": 38,
     "isNew": false,
     "log": [
      [
@@ -546,7 +566,9 @@
     "away": 665,
     "longest": 744,
     "perYear": 8.6,
-    "score": 57,
+    "recentDays": 13,
+    "recentBack": 2,
+    "score": 66,
     "isNew": false,
     "log": [
      [
@@ -601,7 +623,9 @@
     "away": 131,
     "longest": 131,
     "perYear": 17,
-    "score": 32,
+    "recentDays": 17,
+    "recentBack": 0,
+    "score": 38,
     "isNew": false,
     "log": [
      [
@@ -636,7 +660,9 @@
     "away": 131,
     "longest": 220,
     "perYear": 20.3,
-    "score": 26,
+    "recentDays": 35,
+    "recentBack": 7,
+    "score": 32,
     "isNew": false,
     "log": [
      [
@@ -723,7 +749,9 @@
     "away": 86,
     "longest": 1250,
     "perYear": 7.7,
-    "score": 60,
+    "recentDays": 8,
+    "recentBack": 1,
+    "score": 61,
     "isNew": false,
     "log": [
      [
@@ -766,7 +794,9 @@
     "away": 86,
     "longest": 1250,
     "perYear": 7.7,
-    "score": 60,
+    "recentDays": 8,
+    "recentBack": 1,
+    "score": 61,
     "isNew": false,
     "log": [
      [
@@ -809,7 +839,9 @@
     "away": 86,
     "longest": 1250,
     "perYear": 6.9,
-    "score": 63,
+    "recentDays": 8,
+    "recentBack": 1,
+    "score": 62,
     "isNew": false,
     "log": [
      [
@@ -860,7 +892,9 @@
     "away": 86,
     "longest": 1250,
     "perYear": 6.9,
-    "score": 63,
+    "recentDays": 8,
+    "recentBack": 1,
+    "score": 62,
     "isNew": false,
     "log": [
      [
@@ -911,7 +945,9 @@
     "away": 14,
     "longest": 201,
     "perYear": 20,
-    "score": 26,
+    "recentDays": 20,
+    "recentBack": 2,
+    "score": 25,
     "isNew": false,
     "log": [
      [
@@ -954,6 +990,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -985,6 +1023,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -1016,6 +1056,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -1047,6 +1089,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -1078,6 +1122,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -1109,6 +1155,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -1140,6 +1188,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -1171,6 +1221,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -1202,7 +1254,9 @@
     "away": 123,
     "longest": 1054,
     "perYear": 9.6,
-    "score": 53,
+    "recentDays": 27,
+    "recentBack": 7,
+    "score": 44,
     "isNew": false,
     "log": [
      [
@@ -1289,7 +1343,9 @@
     "away": 123,
     "longest": 1054,
     "perYear": 9.6,
-    "score": 53,
+    "recentDays": 27,
+    "recentBack": 7,
+    "score": 44,
     "isNew": false,
     "log": [
      [
@@ -1376,7 +1432,9 @@
     "away": 123,
     "longest": 1054,
     "perYear": 10.1,
-    "score": 51,
+    "recentDays": 27,
+    "recentBack": 7,
+    "score": 43,
     "isNew": false,
     "log": [
      [
@@ -1447,7 +1505,9 @@
     "away": 123,
     "longest": 1054,
     "perYear": 10.1,
-    "score": 51,
+    "recentDays": 27,
+    "recentBack": 7,
+    "score": 43,
     "isNew": false,
     "log": [
      [
@@ -1518,7 +1578,9 @@
     "away": 123,
     "longest": 1054,
     "perYear": 9.5,
-    "score": 53,
+    "recentDays": 27,
+    "recentBack": 7,
+    "score": 44,
     "isNew": false,
     "log": [
      [
@@ -1597,7 +1659,9 @@
     "away": 123,
     "longest": 1054,
     "perYear": 9.5,
-    "score": 53,
+    "recentDays": 27,
+    "recentBack": 7,
+    "score": 44,
     "isNew": false,
     "log": [
      [
@@ -1676,7 +1740,9 @@
     "away": 50,
     "longest": 78,
     "perYear": 23,
-    "score": 22,
+    "recentDays": 23,
+    "recentBack": 3,
+    "score": 20,
     "isNew": false,
     "log": [
      [
@@ -1723,7 +1789,9 @@
     "away": 50,
     "longest": 78,
     "perYear": 23,
-    "score": 22,
+    "recentDays": 23,
+    "recentBack": 3,
+    "score": 20,
     "isNew": false,
     "log": [
      [
@@ -1770,6 +1838,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -1801,6 +1871,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -1832,6 +1904,8 @@
     "away": 148,
     "longest": 148,
     "perYear": 15,
+    "recentDays": 15,
+    "recentBack": 1,
     "score": 37,
     "isNew": false,
     "log": [
@@ -1871,6 +1945,8 @@
     "away": 355,
     "longest": 390,
     "perYear": 5.9,
+    "recentDays": 8,
+    "recentBack": 2,
     "score": 67,
     "isNew": false,
     "log": [
@@ -1922,7 +1998,9 @@
     "away": 376,
     "longest": 376,
     "perYear": 7.3,
-    "score": 61,
+    "recentDays": 8,
+    "recentBack": 3,
+    "score": 64,
     "isNew": false,
     "log": [
      [
@@ -1993,7 +2071,9 @@
     "away": 378,
     "longest": 378,
     "perYear": 6,
-    "score": 67,
+    "recentDays": 8,
+    "recentBack": 3,
+    "score": 66,
     "isNew": false,
     "log": [
      [
@@ -2084,6 +2164,8 @@
     "away": 378,
     "longest": 378,
     "perYear": 6.6,
+    "recentDays": 8,
+    "recentBack": 3,
     "score": 65,
     "isNew": false,
     "log": [
@@ -2167,7 +2249,9 @@
     "away": 35,
     "longest": 43,
     "perYear": 15,
-    "score": 37,
+    "recentDays": 15,
+    "recentBack": 1,
+    "score": 35,
     "isNew": false,
     "log": [
      [
@@ -2206,7 +2290,9 @@
     "away": 35,
     "longest": 43,
     "perYear": 15,
-    "score": 37,
+    "recentDays": 15,
+    "recentBack": 1,
+    "score": 35,
     "isNew": false,
     "log": [
      [
@@ -2245,6 +2331,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -2276,7 +2364,9 @@
     "away": 28,
     "longest": 55,
     "perYear": 61.5,
-    "score": 2,
+    "recentDays": 63,
+    "recentBack": 7,
+    "score": 3,
     "isNew": false,
     "log": [
      [
@@ -2339,7 +2429,9 @@
     "away": 28,
     "longest": 55,
     "perYear": 61.5,
-    "score": 2,
+    "recentDays": 63,
+    "recentBack": 7,
+    "score": 3,
     "isNew": false,
     "log": [
      [
@@ -2402,7 +2494,9 @@
     "away": 1340,
     "longest": 1340,
     "perYear": 3.8,
-    "score": 78,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": 92,
     "isNew": false,
     "log": [
      [
@@ -2437,7 +2531,9 @@
     "away": 1340,
     "longest": 1340,
     "perYear": 3.8,
-    "score": 78,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": 92,
     "isNew": false,
     "log": [
      [
@@ -2472,7 +2568,9 @@
     "away": 86,
     "longest": 86,
     "perYear": 14,
-    "score": 39,
+    "recentDays": 14,
+    "recentBack": 0,
+    "score": 42,
     "isNew": false,
     "log": [
      [
@@ -2507,7 +2605,9 @@
     "away": 86,
     "longest": 86,
     "perYear": 14,
-    "score": 39,
+    "recentDays": 14,
+    "recentBack": 0,
+    "score": 42,
     "isNew": false,
     "log": [
      [
@@ -2542,7 +2642,9 @@
     "away": 86,
     "longest": 86,
     "perYear": 14,
-    "score": 39,
+    "recentDays": 14,
+    "recentBack": 0,
+    "score": 42,
     "isNew": false,
     "log": [
      [
@@ -2577,7 +2679,9 @@
     "away": 86,
     "longest": 86,
     "perYear": 14,
-    "score": 39,
+    "recentDays": 14,
+    "recentBack": 0,
+    "score": 42,
     "isNew": false,
     "log": [
      [
@@ -2612,7 +2716,9 @@
     "away": 29,
     "longest": 140,
     "perYear": 11.7,
-    "score": 46,
+    "recentDays": 36,
+    "recentBack": 14,
+    "score": 33,
     "isNew": false,
     "log": [
      [
@@ -2743,7 +2849,9 @@
     "away": 55,
     "longest": 233,
     "perYear": 12.5,
-    "score": 44,
+    "recentDays": 55,
+    "recentBack": 23,
+    "score": 26,
     "isNew": false,
     "log": [
      [
@@ -3046,7 +3154,9 @@
     "away": 77,
     "longest": 270,
     "perYear": 14.4,
-    "score": 38,
+    "recentDays": 57,
+    "recentBack": 16,
+    "score": 26,
     "isNew": false,
     "log": [
      [
@@ -3237,7 +3347,9 @@
     "away": 49,
     "longest": 135,
     "perYear": 23.3,
-    "score": 21,
+    "recentDays": 126,
+    "recentBack": 26,
+    "score": 11,
     "isNew": false,
     "log": [
      [
@@ -3588,7 +3700,9 @@
     "away": 119,
     "longest": 1144,
     "perYear": 9.9,
-    "score": 52,
+    "recentDays": 61,
+    "recentBack": 14,
+    "score": 31,
     "isNew": false,
     "log": [
      [
@@ -3787,7 +3901,9 @@
     "away": 112,
     "longest": 335,
     "perYear": 12.6,
-    "score": 43,
+    "recentDays": 68,
+    "recentBack": 15,
+    "score": 27,
     "isNew": false,
     "log": [
      [
@@ -4030,7 +4146,9 @@
     "away": 97,
     "longest": 299,
     "perYear": 17,
-    "score": 32,
+    "recentDays": 76,
+    "recentBack": 20,
+    "score": 20,
     "isNew": false,
     "log": [
      [
@@ -4285,7 +4403,9 @@
     "away": 30,
     "longest": 247,
     "perYear": 13.2,
-    "score": 42,
+    "recentDays": 48,
+    "recentBack": 15,
+    "score": 28,
     "isNew": false,
     "log": [
      [
@@ -4508,7 +4628,9 @@
     "away": 57,
     "longest": 136,
     "perYear": 19.8,
-    "score": 27,
+    "recentDays": 98,
+    "recentBack": 20,
+    "score": 15,
     "isNew": false,
     "log": [
      [
@@ -4815,7 +4937,9 @@
     "away": 35,
     "longest": 733,
     "perYear": 4.7,
-    "score": 73,
+    "recentDays": 14,
+    "recentBack": 9,
+    "score": 54,
     "isNew": false,
     "log": [
      [
@@ -4934,7 +5058,9 @@
     "away": 43,
     "longest": 273,
     "perYear": 5.8,
-    "score": 68,
+    "recentDays": 12,
+    "recentBack": 10,
+    "score": 52,
     "isNew": false,
     "log": [
      [
@@ -5061,7 +5187,9 @@
     "away": 219,
     "longest": 231,
     "perYear": 5.7,
-    "score": 69,
+    "recentDays": 15,
+    "recentBack": 7,
+    "score": 55,
     "isNew": false,
     "log": [
      [
@@ -5124,7 +5252,9 @@
     "away": 89,
     "longest": 463,
     "perYear": 7.3,
-    "score": 61,
+    "recentDays": 19,
+    "recentBack": 8,
+    "score": 49,
     "isNew": false,
     "log": [
      [
@@ -5207,7 +5337,9 @@
     "away": 61,
     "longest": 445,
     "perYear": 4.4,
-    "score": 74,
+    "recentDays": 18,
+    "recentBack": 9,
+    "score": 53,
     "isNew": false,
     "log": [
      [
@@ -5342,7 +5474,9 @@
     "away": 61,
     "longest": 590,
     "perYear": 3.7,
-    "score": 78,
+    "recentDays": 13,
+    "recentBack": 12,
+    "score": 55,
     "isNew": false,
     "log": [
      [
@@ -5485,6 +5619,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -5516,6 +5652,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -5547,6 +5685,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -5578,6 +5718,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -5609,6 +5751,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -5640,6 +5784,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
@@ -5671,7 +5817,9 @@
     "away": 100,
     "longest": 186,
     "perYear": 38,
-    "score": 8,
+    "recentDays": 92,
+    "recentBack": 9,
+    "score": 11,
     "isNew": false,
     "log": [
      [
@@ -5742,7 +5890,9 @@
     "away": 100,
     "longest": 186,
     "perYear": 40.9,
-    "score": 7,
+    "recentDays": 99,
+    "recentBack": 11,
+    "score": 9,
     "isNew": false,
     "log": [
      [
@@ -5821,6 +5971,8 @@
     "away": null,
     "longest": null,
     "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
     "score": null,
     "isNew": true,
     "log": [
