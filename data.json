@@ -1078,12 +1078,12 @@
   {
    "key": "fn:item:Character_PsychicAioli",
    "name": "Gandalf the Grey",
-   "rarity": null,
+   "rarity": "Epic",
    "theme": "Lord of the Rings",
    "price": 1800,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/TG_hiX10W3-F7hEt6qn9i7uJDfHqgqRJdmInT5W8LGU-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/TG_hiX10W3-F7hEt6qn9i7uJDfHqgqRJdmInT5W8LGU-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-psychicaioli-l-19d1bc-256.webp",
    "until": "2027-01-10T23:59:59.999Z",
    "fact": null,
    "stats": {
@@ -1111,12 +1111,12 @@
   {
    "key": "fn:item:Character_RazorCurate",
    "name": "Sauron",
-   "rarity": null,
+   "rarity": "Epic",
    "theme": "Lord of the Rings",
    "price": 1500,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/pH3pKS7UAJVpuLN9WCMwks_rznNxLXIZJpN0z20sVqg-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/pH3pKS7UAJVpuLN9WCMwks_rznNxLXIZJpN0z20sVqg-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-razorcurate-l-7fd487-256.webp",
    "until": "2027-01-10T23:59:59.999Z",
    "fact": null,
    "stats": {
@@ -1144,12 +1144,12 @@
   {
    "key": "fn:item:Character_OuchBonus",
    "name": "Aragorn",
-   "rarity": null,
+   "rarity": "Epic",
    "theme": "Lord of the Rings",
    "price": 1500,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/YTnoE9q7tkuK08SzO3KxouDcx8AxIOomgaIbWcnDl6c-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/YTnoE9q7tkuK08SzO3KxouDcx8AxIOomgaIbWcnDl6c-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-ouchbonus-l-6ed12c-256.webp",
    "until": "2027-01-10T23:59:59.999Z",
    "fact": null,
    "stats": {
@@ -1177,12 +1177,12 @@
   {
    "key": "fn:item:Character_ZoneOlive",
    "name": "Legolas",
-   "rarity": null,
+   "rarity": "Epic",
    "theme": "Lord of the Rings",
    "price": 1500,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/lE90qR1YLAQ1yPD5MTDE8zgDwlFkpw6nCEX916bXUcA-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/lE90qR1YLAQ1yPD5MTDE8zgDwlFkpw6nCEX916bXUcA-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-zoneolive-l-1dfa94-256.webp",
    "until": "2027-01-10T23:59:59.999Z",
    "fact": null,
    "stats": {
@@ -1210,12 +1210,12 @@
   {
    "key": "fn:item:Character_BlinksOuter",
    "name": "Cabin Cozy Starfire",
-   "rarity": null,
+   "rarity": "DC SERIES",
    "theme": "DC Titans",
    "price": 1500,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/qyryyDtPU5XdY6WQrPjxxo3rTIJORwhG3_uJTYtIHEE-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/qyryyDtPU5XdY6WQrPjxxo3rTIJORwhG3_uJTYtIHEE-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-blinksouter-vine-l-478280-256.webp",
    "until": "2027-01-07T23:59:59.999Z",
    "fact": null,
    "stats": {
@@ -1243,12 +1243,12 @@
   {
    "key": "fn:item:Character_TrapsOven",
    "name": "Boarder Robin",
-   "rarity": null,
+   "rarity": "DC SERIES",
    "theme": "DC Titans",
    "price": 1500,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/wPKZ2NEjMyXz4HITV7T49VydEktjwk994rnZyYUxPvw-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/wPKZ2NEjMyXz4HITV7T49VydEktjwk994rnZyYUxPvw-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-trapsoven-cake-l-38cee1-256.webp",
    "until": "2027-01-07T23:59:59.999Z",
    "fact": null,
    "stats": {
@@ -1276,12 +1276,12 @@
   {
    "key": "fn:item:Character_BleachPolo",
    "name": "Chill Cyborg",
-   "rarity": null,
+   "rarity": "DC SERIES",
    "theme": "DC Titans",
    "price": 1500,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/gQ2G-Or5gFCt9_MIYiGyq9rrE88bfiMsiP2INMQOrHU-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/gQ2G-Or5gFCt9_MIYiGyq9rrE88bfiMsiP2INMQOrHU-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-bleachpolo-l-cc93b6-256.webp",
    "until": "2027-01-07T23:59:59.999Z",
    "fact": null,
    "stats": {
@@ -1309,12 +1309,12 @@
   {
    "key": "fn:item:Character_UnmixedMocha",
    "name": "Winter Chic Raven",
-   "rarity": null,
+   "rarity": "DC SERIES",
    "theme": "DC Titans",
    "price": 1500,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/5o5O3lUfocz9IQM-RBPNY9cGQu4tqy3Qt65bE_auMjI-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/5o5O3lUfocz9IQM-RBPNY9cGQu4tqy3Qt65bE_auMjI-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-unmixedmocha-sip-l-42eb80-256.webp",
    "until": "2027-01-07T23:59:59.999Z",
    "fact": null,
    "stats": {
@@ -6173,12 +6173,12 @@
   {
    "key": "fn:item:Character_SandedFerry",
    "name": "Serial Designation N",
-   "rarity": null,
+   "rarity": "Epic",
    "theme": "Murder Drones",
    "price": 1600,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/M6cADi0tRgUJkBwabV-QZMswZMLKrv93I5b-jQ0v2R4-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/M6cADi0tRgUJkBwabV-QZMswZMLKrv93I5b-jQ0v2R4-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-sandedferry-l-430a60-256.webp",
    "until": "2027-01-02T23:59:59.999Z",
    "fact": null,
    "stats": {
@@ -6206,12 +6206,12 @@
   {
    "key": "fn:item:Character_ShorterShrubs",
    "name": "Uzi",
-   "rarity": null,
+   "rarity": "Epic",
    "theme": "Murder Drones",
    "price": 1500,
    "pack": null,
    "img": "https://cdn.source.gs/fortnite/img/shop/N7l8_tq46vZ-Go3MrzCA7ycSG928FH4lh6WoLPXuYX0-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/shop/N7l8_tq46vZ-Go3MrzCA7ycSG928FH4lh6WoLPXuYX0-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-shortershrubs-l-8f9efc-256.webp",
    "until": "2027-01-02T23:59:59.999Z",
    "fact": null,
    "stats": {
@@ -6395,12 +6395,12 @@
   {
    "key": "fn:item:Character_AptlyGoose",
    "name": "Rugged Beast Boy",
-   "rarity": null,
+   "rarity": "DC SERIES",
    "theme": "DC Titans",
    "price": null,
    "pack": "Rugged Beast Boy Winter Warmth Raven Bundle",
-   "img": null,
-   "big": null,
+   "img": "https://cdn.source.gs/fortnite/img/t-soldier-aptlygoose-l-3ebc33-256.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-aptlygoose-l-3ebc33-256.webp",
    "until": "2027-01-07T23:59:59.999Z",
    "fact": null,
    "stats": {
