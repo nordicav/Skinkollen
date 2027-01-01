@@ -1,10 +1,158 @@
 {
- "shopDate": "2026-12-31",
- "updatedAt": "2026-12-31T00:00:11.649Z",
- "expiresAt": "2027-01-01T00:00:00.000Z",
+ "shopDate": "2027-01-01",
+ "updatedAt": "2027-01-01T00:00:05.436Z",
+ "expiresAt": "2027-01-02T00:00:00.000Z",
  "stale": false,
  "attribution": "https://itemshop.gg/fortnite",
  "skins": [
+  {
+   "key": "fn:item:Character_GuardHence",
+   "name": "Freddy Fazbear",
+   "rarity": "Gaming Legends Series",
+   "theme": "Five Nights at Freddy's",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/yuHKsCY0ZVi8w_v-pihF1s-B3w907NDYWQFbydeb2EU-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-guardhence-reactiveoff-l-6b45a3-256.webp",
+   "until": "2027-01-07T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-10-01",
+    "visits": 2,
+    "days": 31,
+    "last": "2026-11-01",
+    "away": 61,
+    "longest": 61,
+    "perYear": 30,
+    "recentDays": 30,
+    "recentBack": 0,
+    "score": 25,
+    "isNew": false,
+    "log": [
+     [
+      "2026-10-01",
+      "2026-11-01"
+     ],
+     [
+      "2027-01-01",
+      null
+     ]
+    ],
+    "arrived": "2027-01-01"
+   },
+   "arrived": "2027-01-01"
+  },
+  {
+   "key": "fn:item:Character_JigsawWaste",
+   "name": "Foxy The Pirate",
+   "rarity": "Gaming Legends Series",
+   "theme": "Five Nights at Freddy's",
+   "price": 1600,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/_j1k0nd-WEBJDDXeNm-aXUjZatU-d5A4t0bdnAWIwSc-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-jigsawwaste-reactiveoff-l-c665b7-256.webp",
+   "until": "2027-01-07T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-10-01",
+    "visits": 2,
+    "days": 31,
+    "last": "2026-11-01",
+    "away": 61,
+    "longest": 61,
+    "perYear": 30,
+    "recentDays": 30,
+    "recentBack": 0,
+    "score": 25,
+    "isNew": false,
+    "log": [
+     [
+      "2026-10-01",
+      "2026-11-01"
+     ],
+     [
+      "2027-01-01",
+      null
+     ]
+    ],
+    "arrived": "2027-01-01"
+   },
+   "arrived": "2027-01-01"
+  },
+  {
+   "key": "fn:item:Character_SushiAware",
+   "name": "Chica the Chicken",
+   "rarity": "Gaming Legends Series",
+   "theme": "Five Nights at Freddy's",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/58_t6lfOmeoKW9PYH4IXyFQlp9-BExXmaS4Cg5h7Xlg-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-sushiaware-reactiveoff-l-da7f0a-256.webp",
+   "until": "2027-01-07T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-10-01",
+    "visits": 2,
+    "days": 31,
+    "last": "2026-11-01",
+    "away": 61,
+    "longest": 61,
+    "perYear": 30,
+    "recentDays": 30,
+    "recentBack": 0,
+    "score": 25,
+    "isNew": false,
+    "log": [
+     [
+      "2026-10-01",
+      "2026-11-01"
+     ],
+     [
+      "2027-01-01",
+      null
+     ]
+    ],
+    "arrived": "2027-01-01"
+   },
+   "arrived": "2027-01-01"
+  },
+  {
+   "key": "fn:item:Character_TearErrand",
+   "name": "Bonnie the Rabbit",
+   "rarity": "Gaming Legends Series",
+   "theme": "Five Nights at Freddy's",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/2X5RKMnzk-q85CCmNxKqu_vumn-rDssW0FSjN7UlOvs-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-tearerrand-reactiveoff-l-3046e0-256.webp",
+   "until": "2027-01-07T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-10-01",
+    "visits": 2,
+    "days": 31,
+    "last": "2026-11-01",
+    "away": 61,
+    "longest": 61,
+    "perYear": 30,
+    "recentDays": 30,
+    "recentBack": 0,
+    "score": 25,
+    "isNew": false,
+    "log": [
+     [
+      "2026-10-01",
+      "2026-11-01"
+     ],
+     [
+      "2027-01-01",
+      null
+     ]
+    ],
+    "arrived": "2027-01-01"
+   },
+   "arrived": "2027-01-01"
+  },
   {
    "key": "fn:item:Character_EmberGown",
    "name": "Masquerade Valeria",
@@ -19,7 +167,7 @@
    "stats": {
     "first": "2026-12-31",
     "visits": 1,
-    "days": 1,
+    "days": 2,
     "last": null,
     "away": null,
     "longest": null,
@@ -52,7 +200,7 @@
    "stats": {
     "first": "2026-12-31",
     "visits": 1,
-    "days": 1,
+    "days": 2,
     "last": null,
     "away": null,
     "longest": null,
@@ -85,7 +233,7 @@
    "stats": {
     "first": "2026-12-31",
     "visits": 1,
-    "days": 1,
+    "days": 2,
     "last": null,
     "away": null,
     "longest": null,
@@ -118,7 +266,7 @@
    "stats": {
     "first": "2025-01-27",
     "visits": 6,
-    "days": 10,
+    "days": 11,
     "last": "2026-05-30",
     "away": 214,
     "longest": 214,
@@ -171,7 +319,7 @@
    "stats": {
     "first": "2017-12-31",
     "visits": 38,
-    "days": 59,
+    "days": 60,
     "last": "2026-07-26",
     "away": 157,
     "longest": 540,
@@ -352,7 +500,7 @@
    "stats": {
     "first": "2018-12-31",
     "visits": 21,
-    "days": 35,
+    "days": 36,
     "last": "2026-10-12",
     "away": 80,
     "longest": 540,
@@ -465,7 +613,7 @@
    "stats": {
     "first": "2019-01-01",
     "visits": 32,
-    "days": 93,
+    "days": 94,
     "last": "2026-09-11",
     "away": 110,
     "longest": 364,
@@ -622,7 +770,7 @@
    "stats": {
     "first": "2021-08-06",
     "visits": 11,
-    "days": 22,
+    "days": 23,
     "last": "2026-10-11",
     "away": 81,
     "longest": 785,
@@ -682,308 +830,268 @@
    "arrived": "2026-12-31"
   },
   {
-   "key": "fn:item:Character_Photographer_Holiday",
-   "name": "Winter Wonder Skye",
-   "rarity": "Rare",
-   "theme": "Winterfest",
-   "price": 1200,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/KjendEjp3wCvqSt6im1__qrp-2ZBQwXkp7qyzkjvz_E-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hero-photographerholiday-l-d794db-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2022-12-12",
-    "visits": 6,
-    "days": 28,
-    "last": "2026-01-06",
-    "away": 355,
-    "longest": 390,
-    "perYear": 5.9,
-    "recentDays": 8,
-    "recentBack": 2,
-    "score": 67,
-    "isNew": false,
-    "log": [
-     [
-      "2022-12-12",
-      "2022-12-20"
-     ],
-     [
-      "2023-01-06",
-      "2023-01-08"
-     ],
-     [
-      "2023-12-03",
-      "2023-12-06"
-     ],
-     [
-      "2024-12-31",
-      "2025-01-03"
-     ],
-     [
-      "2026-01-03",
-      "2026-01-06"
-     ],
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:CID_974_Athena_Commando_F_StreetFashionHoliday",
-   "name": "Holly Striker",
-   "rarity": "Rare",
-   "theme": "Winterfest",
-   "price": 1200,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/axKGYiiovvZxyU44BJMn6i_Z13RZZvydTFuEeTKqDyE-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-974-athena-commando-f-streetfashionholiday-l-215749-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2020-12-23",
-    "visits": 11,
-    "days": 48,
-    "last": "2025-12-16",
-    "away": 376,
-    "longest": 376,
-    "perYear": 7.3,
-    "recentDays": 8,
-    "recentBack": 3,
-    "score": 64,
-    "isNew": false,
-    "log": [
-     [
-      "2020-12-23",
-      "2020-12-27"
-     ],
-     [
-      "2021-01-02",
-      "2021-01-03"
-     ],
-     [
-      "2021-12-16",
-      "2021-12-27"
-     ],
-     [
-      "2022-01-03",
-      "2022-01-04"
-     ],
-     [
-      "2022-12-17",
-      "2022-12-25"
-     ],
-     [
-      "2023-12-14",
-      "2023-12-18"
-     ],
-     [
-      "2023-12-27",
-      "2023-12-27"
-     ],
-     [
-      "2023-12-31",
-      "2023-12-31"
-     ],
-     [
-      "2025-01-02",
-      "2025-01-05"
-     ],
-     [
-      "2025-12-14",
-      "2025-12-16"
-     ],
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:CID_303_Athena_Commando_F_SnowFairy",
-   "name": "Sugarplum",
+   "key": "fn:item:Character_PsychicAioli",
+   "name": "Gandalf the Grey",
    "rarity": "Epic",
-   "theme": "Winterfest",
+   "theme": "Lord of the Rings",
+   "price": 1800,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/TG_hiX10W3-F7hEt6qn9i7uJDfHqgqRJdmInT5W8LGU-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-psychicaioli-l-19d1bc-256.webp",
+   "until": "2027-01-10T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-12-28",
+    "visits": 1,
+    "days": 5,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-28",
+      null
+     ]
+    ],
+    "arrived": "2026-12-28"
+   },
+   "arrived": "2026-12-28"
+  },
+  {
+   "key": "fn:item:Character_RazorCurate",
+   "name": "Sauron",
+   "rarity": "Epic",
+   "theme": "Lord of the Rings",
    "price": 1500,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/oO-FX-Nkr1bFG4SDFApNASQIea6m1hp0NRQhKitQong-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-303-athena-commando-f-snowfairy-l-b53947-256.webp",
-   "until": "2026-12-31T23:59:59.999Z",
+   "img": "https://cdn.source.gs/fortnite/img/shop/pH3pKS7UAJVpuLN9WCMwks_rznNxLXIZJpN0z20sVqg-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-razorcurate-l-7fd487-256.webp",
+   "until": "2027-01-10T23:59:59.999Z",
    "fact": null,
    "stats": {
-    "first": "2018-12-30",
-    "visits": 16,
-    "days": 51,
-    "last": "2025-12-15",
-    "away": 378,
-    "longest": 378,
-    "perYear": 6,
-    "recentDays": 8,
-    "recentBack": 3,
-    "score": 66,
-    "isNew": false,
+    "first": "2026-12-28",
+    "visits": 1,
+    "days": 5,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": null,
+    "isNew": true,
     "log": [
      [
-      "2018-12-30",
-      "2018-12-31"
-     ],
-     [
-      "2019-12-11",
-      "2019-12-11"
-     ],
-     [
-      "2019-12-26",
-      "2019-12-26"
-     ],
-     [
-      "2020-12-05",
-      "2020-12-08"
-     ],
-     [
-      "2020-12-23",
-      "2020-12-27"
-     ],
-     [
-      "2021-01-02",
-      "2021-01-03"
-     ],
-     [
-      "2021-12-08",
-      "2021-12-12"
-     ],
-     [
-      "2021-12-24",
-      "2021-12-27"
-     ],
-     [
-      "2022-12-14",
-      "2022-12-21"
-     ],
-     [
-      "2022-12-23",
-      "2022-12-25"
-     ],
-     [
-      "2023-12-10",
-      "2023-12-13"
-     ],
-     [
-      "2023-12-26",
-      "2023-12-26"
-     ],
-     [
-      "2023-12-30",
-      "2023-12-30"
-     ],
-     [
-      "2024-12-19",
-      "2024-12-22"
-     ],
-     [
-      "2025-12-13",
-      "2025-12-15"
-     ],
-     [
-      "2026-12-29",
+      "2026-12-28",
       null
      ]
     ],
-    "arrived": "2026-12-29"
+    "arrived": "2026-12-28"
    },
-   "arrived": "2026-12-29"
+   "arrived": "2026-12-28"
   },
   {
-   "key": "fn:item:CID_654_Athena_Commando_F_GiftWrap",
-   "name": "Frosted Flurry",
-   "rarity": "Rare",
-   "theme": "Winterfest",
-   "price": 1200,
+   "key": "fn:item:Character_OuchBonus",
+   "name": "Aragorn",
+   "rarity": "Epic",
+   "theme": "Lord of the Rings",
+   "price": 1500,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/II5eZAj05jI9aJDFzrrhFjGmIUnyxMXjqmrjku3yeE0-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-654-athena-commando-f-giftwrap-l-bdd6ea-256.webp",
-   "until": "2026-12-31T23:59:59.999Z",
+   "img": "https://cdn.source.gs/fortnite/img/shop/YTnoE9q7tkuK08SzO3KxouDcx8AxIOomgaIbWcnDl6c-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-ouchbonus-l-6ed12c-256.webp",
+   "until": "2027-01-10T23:59:59.999Z",
    "fact": null,
    "stats": {
-    "first": "2019-12-22",
-    "visits": 14,
-    "days": 49,
-    "last": "2025-12-15",
-    "away": 378,
-    "longest": 378,
-    "perYear": 6.6,
-    "recentDays": 8,
-    "recentBack": 3,
-    "score": 65,
-    "isNew": false,
+    "first": "2026-12-28",
+    "visits": 1,
+    "days": 5,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": null,
+    "isNew": true,
     "log": [
      [
-      "2019-12-22",
-      "2019-12-23"
-     ],
-     [
-      "2019-12-26",
-      "2019-12-26"
-     ],
-     [
-      "2020-12-20",
-      "2020-12-27"
-     ],
-     [
-      "2021-01-02",
-      "2021-01-03"
-     ],
-     [
-      "2021-12-08",
-      "2021-12-12"
-     ],
-     [
-      "2021-12-24",
-      "2021-12-27"
-     ],
-     [
-      "2022-12-14",
-      "2022-12-21"
-     ],
-     [
-      "2022-12-23",
-      "2022-12-25"
-     ],
-     [
-      "2023-12-10",
-      "2023-12-13"
-     ],
-     [
-      "2023-12-26",
-      "2023-12-26"
-     ],
-     [
-      "2023-12-30",
-      "2023-12-30"
-     ],
-     [
-      "2024-12-19",
-      "2024-12-22"
-     ],
-     [
-      "2025-12-13",
-      "2025-12-15"
-     ],
-     [
-      "2026-12-29",
+      "2026-12-28",
       null
      ]
     ],
-    "arrived": "2026-12-29"
+    "arrived": "2026-12-28"
    },
-   "arrived": "2026-12-29"
+   "arrived": "2026-12-28"
+  },
+  {
+   "key": "fn:item:Character_ZoneOlive",
+   "name": "Legolas",
+   "rarity": "Epic",
+   "theme": "Lord of the Rings",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/lE90qR1YLAQ1yPD5MTDE8zgDwlFkpw6nCEX916bXUcA-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-zoneolive-l-1dfa94-256.webp",
+   "until": "2027-01-10T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-12-28",
+    "visits": 1,
+    "days": 5,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-28",
+      null
+     ]
+    ],
+    "arrived": "2026-12-28"
+   },
+   "arrived": "2026-12-28"
+  },
+  {
+   "key": "fn:item:Character_BlinksOuter",
+   "name": "Cabin Cozy Starfire",
+   "rarity": "DC SERIES",
+   "theme": "DC Titans",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/qyryyDtPU5XdY6WQrPjxxo3rTIJORwhG3_uJTYtIHEE-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-blinksouter-vine-l-478280-256.webp",
+   "until": "2027-01-07T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-12-25",
+    "visits": 1,
+    "days": 8,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-25",
+      null
+     ]
+    ],
+    "arrived": "2026-12-25"
+   },
+   "arrived": "2026-12-25"
+  },
+  {
+   "key": "fn:item:Character_TrapsOven",
+   "name": "Boarder Robin",
+   "rarity": "DC SERIES",
+   "theme": "DC Titans",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/wPKZ2NEjMyXz4HITV7T49VydEktjwk994rnZyYUxPvw-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-trapsoven-cake-l-38cee1-256.webp",
+   "until": "2027-01-07T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-12-25",
+    "visits": 1,
+    "days": 8,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-25",
+      null
+     ]
+    ],
+    "arrived": "2026-12-25"
+   },
+   "arrived": "2026-12-25"
+  },
+  {
+   "key": "fn:item:Character_BleachPolo",
+   "name": "Chill Cyborg",
+   "rarity": "DC SERIES",
+   "theme": "DC Titans",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/gQ2G-Or5gFCt9_MIYiGyq9rrE88bfiMsiP2INMQOrHU-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-bleachpolo-l-cc93b6-256.webp",
+   "until": "2027-01-07T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-12-25",
+    "visits": 1,
+    "days": 8,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-25",
+      null
+     ]
+    ],
+    "arrived": "2026-12-25"
+   },
+   "arrived": "2026-12-25"
+  },
+  {
+   "key": "fn:item:Character_UnmixedMocha",
+   "name": "Winter Chic Raven",
+   "rarity": "DC SERIES",
+   "theme": "DC Titans",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/5o5O3lUfocz9IQM-RBPNY9cGQu4tqy3Qt65bE_auMjI-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-unmixedmocha-sip-l-42eb80-256.webp",
+   "until": "2027-01-07T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-12-25",
+    "visits": 1,
+    "days": 8,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-25",
+      null
+     ]
+    ],
+    "arrived": "2026-12-25"
+   },
+   "arrived": "2026-12-25"
   },
   {
    "key": "fn:item:Character_TaperSlink",
@@ -999,7 +1107,7 @@
    "stats": {
     "first": "2026-04-11",
     "visits": 4,
-    "days": 26,
+    "days": 27,
     "last": "2026-09-28",
     "away": 94,
     "longest": 94,
@@ -1044,7 +1152,7 @@
    "stats": {
     "first": "2026-04-11",
     "visits": 4,
-    "days": 23,
+    "days": 24,
     "last": "2026-09-25",
     "away": 97,
     "longest": 97,
@@ -1076,270 +1184,6 @@
    "arrived": "2026-12-31"
   },
   {
-   "key": "fn:item:Character_PsychicAioli",
-   "name": "Gandalf the Grey",
-   "rarity": "Epic",
-   "theme": "Lord of the Rings",
-   "price": 1800,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/TG_hiX10W3-F7hEt6qn9i7uJDfHqgqRJdmInT5W8LGU-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-psychicaioli-l-19d1bc-256.webp",
-   "until": "2027-01-10T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-12-28",
-    "visits": 1,
-    "days": 4,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:Character_RazorCurate",
-   "name": "Sauron",
-   "rarity": "Epic",
-   "theme": "Lord of the Rings",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/pH3pKS7UAJVpuLN9WCMwks_rznNxLXIZJpN0z20sVqg-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-razorcurate-l-7fd487-256.webp",
-   "until": "2027-01-10T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-12-28",
-    "visits": 1,
-    "days": 4,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:Character_OuchBonus",
-   "name": "Aragorn",
-   "rarity": "Epic",
-   "theme": "Lord of the Rings",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/YTnoE9q7tkuK08SzO3KxouDcx8AxIOomgaIbWcnDl6c-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-ouchbonus-l-6ed12c-256.webp",
-   "until": "2027-01-10T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-12-28",
-    "visits": 1,
-    "days": 4,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:Character_ZoneOlive",
-   "name": "Legolas",
-   "rarity": "Epic",
-   "theme": "Lord of the Rings",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/lE90qR1YLAQ1yPD5MTDE8zgDwlFkpw6nCEX916bXUcA-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-zoneolive-l-1dfa94-256.webp",
-   "until": "2027-01-10T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-12-28",
-    "visits": 1,
-    "days": 4,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:Character_BlinksOuter",
-   "name": "Cabin Cozy Starfire",
-   "rarity": "DC SERIES",
-   "theme": "DC Titans",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/qyryyDtPU5XdY6WQrPjxxo3rTIJORwhG3_uJTYtIHEE-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-blinksouter-vine-l-478280-256.webp",
-   "until": "2027-01-07T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-12-25",
-    "visits": 1,
-    "days": 7,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-25",
-      null
-     ]
-    ],
-    "arrived": "2026-12-25"
-   },
-   "arrived": "2026-12-25"
-  },
-  {
-   "key": "fn:item:Character_TrapsOven",
-   "name": "Boarder Robin",
-   "rarity": "DC SERIES",
-   "theme": "DC Titans",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/wPKZ2NEjMyXz4HITV7T49VydEktjwk994rnZyYUxPvw-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-trapsoven-cake-l-38cee1-256.webp",
-   "until": "2027-01-07T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-12-25",
-    "visits": 1,
-    "days": 7,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-25",
-      null
-     ]
-    ],
-    "arrived": "2026-12-25"
-   },
-   "arrived": "2026-12-25"
-  },
-  {
-   "key": "fn:item:Character_BleachPolo",
-   "name": "Chill Cyborg",
-   "rarity": "DC SERIES",
-   "theme": "DC Titans",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/gQ2G-Or5gFCt9_MIYiGyq9rrE88bfiMsiP2INMQOrHU-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-bleachpolo-l-cc93b6-256.webp",
-   "until": "2027-01-07T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-12-25",
-    "visits": 1,
-    "days": 7,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-25",
-      null
-     ]
-    ],
-    "arrived": "2026-12-25"
-   },
-   "arrived": "2026-12-25"
-  },
-  {
-   "key": "fn:item:Character_UnmixedMocha",
-   "name": "Winter Chic Raven",
-   "rarity": "DC SERIES",
-   "theme": "DC Titans",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/5o5O3lUfocz9IQM-RBPNY9cGQu4tqy3Qt65bE_auMjI-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-unmixedmocha-sip-l-42eb80-256.webp",
-   "until": "2027-01-07T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-12-25",
-    "visits": 1,
-    "days": 7,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-25",
-      null
-     ]
-    ],
-    "arrived": "2026-12-25"
-   },
-   "arrived": "2026-12-25"
-  },
-  {
    "key": "fn:item:Character_DriftFable",
    "name": "Batman (Pen & Ink)",
    "rarity": "DC SERIES",
@@ -1353,7 +1197,7 @@
    "stats": {
     "first": "2026-05-20",
     "visits": 3,
-    "days": 17,
+    "days": 18,
     "last": "2026-09-22",
     "away": 98,
     "longest": 111,
@@ -1394,7 +1238,7 @@
    "stats": {
     "first": "2021-05-19",
     "visits": 16,
-    "days": 108,
+    "days": 109,
     "last": "2026-11-07",
     "away": 53,
     "longest": 435,
@@ -1487,7 +1331,7 @@
    "stats": {
     "first": "2019-09-21",
     "visits": 18,
-    "days": 114,
+    "days": 115,
     "last": "2026-09-22",
     "away": 98,
     "longest": 363,
@@ -1588,7 +1432,7 @@
    "stats": {
     "first": "2025-12-22",
     "visits": 4,
-    "days": 18,
+    "days": 19,
     "last": "2026-09-22",
     "away": 98,
     "longest": 154,
@@ -1633,7 +1477,7 @@
    "stats": {
     "first": "2025-12-22",
     "visits": 5,
-    "days": 22,
+    "days": 23,
     "last": "2026-09-22",
     "away": 98,
     "longest": 105,
@@ -1669,6 +1513,169 @@
    "arrived": "2026-12-30"
   },
   {
+   "key": "fn:item:Character_HaikuHeron",
+   "name": "Holiday Kim K",
+   "rarity": "Icon Series",
+   "theme": "Kim Kardashian",
+   "price": 1800,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/-rb9b7rl0-Wzz_6joQ4SYIL_B4cQJg08R1FsqfJ4zZg-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-haikuheron-l-0ff17e-256.webp",
+   "until": "2027-01-04T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-12-22",
+    "visits": 1,
+    "days": 11,
+    "last": null,
+    "away": null,
+    "longest": null,
+    "perYear": null,
+    "recentDays": 0,
+    "recentBack": 0,
+    "score": null,
+    "isNew": true,
+    "log": [
+     [
+      "2026-12-22",
+      null
+     ]
+    ],
+    "arrived": "2026-12-22"
+   },
+   "arrived": "2026-12-22"
+  },
+  {
+   "key": "fn:item:Character_QuicheLorraineLime",
+   "name": "Iconic Kim Kardashian",
+   "rarity": "Icon Series",
+   "theme": "Kim Kardashian",
+   "price": 1800,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/gFrl2lElFUjB8Ag4WxNjejX9plMaO7VebN9kjeqnl0Q-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-quichelorrainelime-l-925fdb-256.webp",
+   "until": "2027-01-04T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2025-12-14",
+    "visits": 9,
+    "days": 73,
+    "last": "2026-11-25",
+    "away": 28,
+    "longest": 55,
+    "perYear": 61.5,
+    "recentDays": 63,
+    "recentBack": 7,
+    "score": 3,
+    "isNew": false,
+    "log": [
+     [
+      "2025-12-14",
+      "2025-12-28"
+     ],
+     [
+      "2026-02-16",
+      "2026-03-01"
+     ],
+     [
+      "2026-04-26",
+      "2026-04-30"
+     ],
+     [
+      "2026-05-21",
+      "2026-05-30"
+     ],
+     [
+      "2026-07-06",
+      "2026-07-10"
+     ],
+     [
+      "2026-08-20",
+      "2026-08-23"
+     ],
+     [
+      "2026-10-08",
+      "2026-10-13"
+     ],
+     [
+      "2026-11-20",
+      "2026-11-25"
+     ],
+     [
+      "2026-12-23",
+      null
+     ]
+    ],
+    "arrived": "2026-12-23"
+   },
+   "arrived": "2026-12-23"
+  },
+  {
+   "key": "fn:item:Character_QuicheLorraineCrisp",
+   "name": "Kim Kardashian",
+   "rarity": "Icon Series",
+   "theme": "Kim Kardashian",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/0wz5d_1y48ne8KdAkd-hN7zX9UNEx7e16vX6hQfxND0-1024.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-quichelorrainecrisp-l-d34446-256.webp",
+   "until": "2027-01-04T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2025-12-14",
+    "visits": 9,
+    "days": 73,
+    "last": "2026-11-25",
+    "away": 28,
+    "longest": 55,
+    "perYear": 61.5,
+    "recentDays": 63,
+    "recentBack": 7,
+    "score": 3,
+    "isNew": false,
+    "log": [
+     [
+      "2025-12-14",
+      "2025-12-28"
+     ],
+     [
+      "2026-02-16",
+      "2026-03-01"
+     ],
+     [
+      "2026-04-26",
+      "2026-04-30"
+     ],
+     [
+      "2026-05-21",
+      "2026-05-30"
+     ],
+     [
+      "2026-07-06",
+      "2026-07-10"
+     ],
+     [
+      "2026-08-20",
+      "2026-08-23"
+     ],
+     [
+      "2026-10-08",
+      "2026-10-13"
+     ],
+     [
+      "2026-11-20",
+      "2026-11-25"
+     ],
+     [
+      "2026-12-23",
+      null
+     ]
+    ],
+    "arrived": "2026-12-23"
+   },
+   "arrived": "2026-12-23"
+  },
+  {
    "key": "fn:item:Character_DashCrumpled",
    "name": "Doctor Doom (Avengers: Doomsday)",
    "rarity": "MARVEL SERIES",
@@ -1682,7 +1689,7 @@
    "stats": {
     "first": "2026-12-18",
     "visits": 1,
-    "days": 14,
+    "days": 15,
     "last": null,
     "away": null,
     "longest": null,
@@ -1715,7 +1722,7 @@
    "stats": {
     "first": "2026-12-18",
     "visits": 1,
-    "days": 14,
+    "days": 15,
     "last": null,
     "away": null,
     "longest": null,
@@ -1748,7 +1755,7 @@
    "stats": {
     "first": "2026-12-29",
     "visits": 1,
-    "days": 3,
+    "days": 4,
     "last": null,
     "away": null,
     "longest": null,
@@ -1781,7 +1788,7 @@
    "stats": {
     "first": "2022-05-06",
     "visits": 12,
-    "days": 67,
+    "days": 68,
     "last": "2026-05-14",
     "away": 228,
     "longest": 334,
@@ -1858,7 +1865,7 @@
    "stats": {
     "first": "2026-07-31",
     "visits": 2,
-    "days": 23,
+    "days": 24,
     "last": "2026-08-16",
     "away": 131,
     "longest": 131,
@@ -1895,7 +1902,7 @@
    "stats": {
     "first": "2021-12-17",
     "visits": 7,
-    "days": 49,
+    "days": 50,
     "last": "2025-02-28",
     "away": 665,
     "longest": 744,
@@ -1952,7 +1959,7 @@
    "stats": {
     "first": "2026-07-31",
     "visits": 2,
-    "days": 23,
+    "days": 24,
     "last": "2026-08-16",
     "away": 131,
     "longest": 131,
@@ -1989,7 +1996,7 @@
    "stats": {
     "first": "2022-12-09",
     "visits": 15,
-    "days": 88,
+    "days": 89,
     "last": "2026-08-16",
     "away": 131,
     "longest": 220,
@@ -2078,7 +2085,7 @@
    "stats": {
     "first": "2023-03-17",
     "visits": 4,
-    "days": 32,
+    "days": 33,
     "last": "2026-10-04",
     "away": 86,
     "longest": 1250,
@@ -2123,7 +2130,7 @@
    "stats": {
     "first": "2023-03-17",
     "visits": 4,
-    "days": 32,
+    "days": 33,
     "last": "2026-10-04",
     "away": 86,
     "longest": 1250,
@@ -2168,7 +2175,7 @@
    "stats": {
     "first": "2021-10-24",
     "visits": 6,
-    "days": 39,
+    "days": 40,
     "last": "2026-10-04",
     "away": 86,
     "longest": 1250,
@@ -2221,7 +2228,7 @@
    "stats": {
     "first": "2021-10-24",
     "visits": 6,
-    "days": 39,
+    "days": 40,
     "last": "2026-10-04",
     "away": 86,
     "longest": 1250,
@@ -2274,7 +2281,7 @@
    "stats": {
     "first": "2026-03-02",
     "visits": 4,
-    "days": 23,
+    "days": 24,
     "last": "2026-12-15",
     "away": 14,
     "longest": 201,
@@ -2306,909 +2313,6 @@
    "arrived": "2026-12-29"
   },
   {
-   "key": "fn:item:Character_MistTycoonLife",
-   "name": "Satin Angel Madison",
-   "rarity": "Icon Series",
-   "theme": "Madison Beer",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/QfbX5mb8wPpmC4dIBox0eJYbaUoC1Ee_mxnEtY_7v9g-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-misttycoonlife-l-fa40ba-256.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-09-25",
-    "visits": 3,
-    "days": 20,
-    "last": "2026-11-22",
-    "away": 35,
-    "longest": 43,
-    "perYear": 15,
-    "recentDays": 15,
-    "recentBack": 1,
-    "score": 35,
-    "isNew": false,
-    "log": [
-     [
-      "2026-09-25",
-      "2026-10-05"
-     ],
-     [
-      "2026-11-17",
-      "2026-11-22"
-     ],
-     [
-      "2026-12-27",
-      null
-     ]
-    ],
-    "arrived": "2026-12-27"
-   },
-   "arrived": "2026-12-27"
-  },
-  {
-   "key": "fn:item:Character_MistTycoonHike",
-   "name": "Make You Mine Madison",
-   "rarity": "Icon Series",
-   "theme": "Madison Beer",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/NEqFTuU5qcC4F9PMM_8QUwI5zNhRW9zPgTnFTI5vQkQ-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-misttycoonhike-l-8a0015-256.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-09-25",
-    "visits": 3,
-    "days": 20,
-    "last": "2026-11-22",
-    "away": 35,
-    "longest": 43,
-    "perYear": 15,
-    "recentDays": 15,
-    "recentBack": 1,
-    "score": 35,
-    "isNew": false,
-    "log": [
-     [
-      "2026-09-25",
-      "2026-10-05"
-     ],
-     [
-      "2026-11-17",
-      "2026-11-22"
-     ],
-     [
-      "2026-12-27",
-      null
-     ]
-    ],
-    "arrived": "2026-12-27"
-   },
-   "arrived": "2026-12-27"
-  },
-  {
-   "key": "fn:item:Character_HaikuHeron",
-   "name": "Holiday Kim K",
-   "rarity": "Icon Series",
-   "theme": "Kim Kardashian",
-   "price": 1800,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/-rb9b7rl0-Wzz_6joQ4SYIL_B4cQJg08R1FsqfJ4zZg-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-haikuheron-l-0ff17e-256.webp",
-   "until": "2027-01-04T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-12-22",
-    "visits": 1,
-    "days": 10,
-    "last": null,
-    "away": null,
-    "longest": null,
-    "perYear": null,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": null,
-    "isNew": true,
-    "log": [
-     [
-      "2026-12-22",
-      null
-     ]
-    ],
-    "arrived": "2026-12-22"
-   },
-   "arrived": "2026-12-22"
-  },
-  {
-   "key": "fn:item:Character_QuicheLorraineLime",
-   "name": "Iconic Kim Kardashian",
-   "rarity": "Icon Series",
-   "theme": "Kim Kardashian",
-   "price": 1800,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/gFrl2lElFUjB8Ag4WxNjejX9plMaO7VebN9kjeqnl0Q-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-quichelorrainelime-l-925fdb-256.webp",
-   "until": "2027-01-04T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2025-12-14",
-    "visits": 9,
-    "days": 72,
-    "last": "2026-11-25",
-    "away": 28,
-    "longest": 55,
-    "perYear": 61.5,
-    "recentDays": 63,
-    "recentBack": 7,
-    "score": 3,
-    "isNew": false,
-    "log": [
-     [
-      "2025-12-14",
-      "2025-12-28"
-     ],
-     [
-      "2026-02-16",
-      "2026-03-01"
-     ],
-     [
-      "2026-04-26",
-      "2026-04-30"
-     ],
-     [
-      "2026-05-21",
-      "2026-05-30"
-     ],
-     [
-      "2026-07-06",
-      "2026-07-10"
-     ],
-     [
-      "2026-08-20",
-      "2026-08-23"
-     ],
-     [
-      "2026-10-08",
-      "2026-10-13"
-     ],
-     [
-      "2026-11-20",
-      "2026-11-25"
-     ],
-     [
-      "2026-12-23",
-      null
-     ]
-    ],
-    "arrived": "2026-12-23"
-   },
-   "arrived": "2026-12-23"
-  },
-  {
-   "key": "fn:item:Character_QuicheLorraineCrisp",
-   "name": "Kim Kardashian",
-   "rarity": "Icon Series",
-   "theme": "Kim Kardashian",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/0wz5d_1y48ne8KdAkd-hN7zX9UNEx7e16vX6hQfxND0-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-quichelorrainecrisp-l-d34446-256.webp",
-   "until": "2027-01-04T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2025-12-14",
-    "visits": 9,
-    "days": 72,
-    "last": "2026-11-25",
-    "away": 28,
-    "longest": 55,
-    "perYear": 61.5,
-    "recentDays": 63,
-    "recentBack": 7,
-    "score": 3,
-    "isNew": false,
-    "log": [
-     [
-      "2025-12-14",
-      "2025-12-28"
-     ],
-     [
-      "2026-02-16",
-      "2026-03-01"
-     ],
-     [
-      "2026-04-26",
-      "2026-04-30"
-     ],
-     [
-      "2026-05-21",
-      "2026-05-30"
-     ],
-     [
-      "2026-07-06",
-      "2026-07-10"
-     ],
-     [
-      "2026-08-20",
-      "2026-08-23"
-     ],
-     [
-      "2026-10-08",
-      "2026-10-13"
-     ],
-     [
-      "2026-11-20",
-      "2026-11-25"
-     ],
-     [
-      "2026-12-23",
-      null
-     ]
-    ],
-    "arrived": "2026-12-23"
-   },
-   "arrived": "2026-12-23"
-  },
-  {
-   "key": "fn:item:Character_SplitDiamond",
-   "name": "Mikasa Ackermann",
-   "rarity": "Epic",
-   "theme": "Attack on Titan",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/bWxwdUyKzFeO-YFn9LB3Iy66pewaHnjMgTTnbZ0K1TY-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hero-splitdiamond-capeon-l-f39362-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2023-04-11",
-    "visits": 2,
-    "days": 21,
-    "last": "2023-04-24",
-    "away": 1340,
-    "longest": 1340,
-    "perYear": 3.8,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": 92,
-    "isNew": false,
-    "log": [
-     [
-      "2023-04-11",
-      "2023-04-24"
-     ],
-     [
-      "2026-12-25",
-      null
-     ]
-    ],
-    "arrived": "2026-12-25"
-   },
-   "arrived": "2026-12-25"
-  },
-  {
-   "key": "fn:item:Character_NightHawk",
-   "name": "Captain Levi",
-   "rarity": "Epic",
-   "theme": "Attack on Titan",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/R4eiPdKvCiVfx5azmZAXR2nqbx564-ic8K8GZ3-qdZ0-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hero-nighthawk-capeon-l-b10681-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2023-04-11",
-    "visits": 2,
-    "days": 21,
-    "last": "2023-04-24",
-    "away": 1340,
-    "longest": 1340,
-    "perYear": 3.8,
-    "recentDays": 0,
-    "recentBack": 0,
-    "score": 92,
-    "isNew": false,
-    "log": [
-     [
-      "2023-04-11",
-      "2023-04-24"
-     ],
-     [
-      "2026-12-25",
-      null
-     ]
-    ],
-    "arrived": "2026-12-25"
-   },
-   "arrived": "2026-12-25"
-  },
-  {
-   "key": "fn:item:CID_A_024_Athena_Commando_F_Skirmish_QW2BQ",
-   "name": "Chun-Li",
-   "rarity": "Gaming Legends Series",
-   "theme": "Street Fighter",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/Ftf5hr56ZrVRLf4gwx05h1Vy7xZAU1_DGEnUX766AjY-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-a-024-athena-commando-f-skirmish-l-9c2c7f-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2021-02-21",
-    "visits": 15,
-    "days": 60,
-    "last": "2026-08-26",
-    "away": 123,
-    "longest": 1054,
-    "perYear": 9.6,
-    "recentDays": 27,
-    "recentBack": 7,
-    "score": 44,
-    "isNew": false,
-    "log": [
-     [
-      "2021-02-21",
-      "2021-02-28"
-     ],
-     [
-      "2021-03-14",
-      "2021-03-20"
-     ],
-     [
-      "2021-08-14",
-      "2021-08-15"
-     ],
-     [
-      "2021-09-27",
-      "2021-09-28"
-     ],
-     [
-      "2022-05-03",
-      "2022-05-06"
-     ],
-     [
-      "2022-06-28",
-      "2022-06-30"
-     ],
-     [
-      "2022-07-30",
-      "2022-08-01"
-     ],
-     [
-      "2025-06-21",
-      "2025-06-28"
-     ],
-     [
-      "2025-11-09",
-      "2025-11-11"
-     ],
-     [
-      "2025-12-27",
-      "2025-12-29"
-     ],
-     [
-      "2026-03-28",
-      "2026-03-28"
-     ],
-     [
-      "2026-05-01",
-      "2026-05-04"
-     ],
-     [
-      "2026-06-28",
-      "2026-07-01"
-     ],
-     [
-      "2026-08-23",
-      "2026-08-26"
-     ],
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:CID_A_023_Athena_Commando_M_Skirmish_W1N7H",
-   "name": "Ryu",
-   "rarity": "Gaming Legends Series",
-   "theme": "Street Fighter",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/ItgS_QOowrP19Zkj_s5qkF7joDK2udShDYoYpF_ZJv0-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-a-023-athena-commando-m-skirmish-l-07b164-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2021-02-21",
-    "visits": 15,
-    "days": 60,
-    "last": "2026-08-26",
-    "away": 123,
-    "longest": 1054,
-    "perYear": 9.6,
-    "recentDays": 27,
-    "recentBack": 7,
-    "score": 44,
-    "isNew": false,
-    "log": [
-     [
-      "2021-02-21",
-      "2021-02-28"
-     ],
-     [
-      "2021-03-14",
-      "2021-03-20"
-     ],
-     [
-      "2021-08-14",
-      "2021-08-15"
-     ],
-     [
-      "2021-09-27",
-      "2021-09-28"
-     ],
-     [
-      "2022-05-03",
-      "2022-05-06"
-     ],
-     [
-      "2022-06-28",
-      "2022-06-30"
-     ],
-     [
-      "2022-07-30",
-      "2022-08-01"
-     ],
-     [
-      "2025-06-21",
-      "2025-06-28"
-     ],
-     [
-      "2025-11-09",
-      "2025-11-11"
-     ],
-     [
-      "2025-12-27",
-      "2025-12-29"
-     ],
-     [
-      "2026-03-28",
-      "2026-03-28"
-     ],
-     [
-      "2026-05-01",
-      "2026-05-04"
-     ],
-     [
-      "2026-06-28",
-      "2026-07-01"
-     ],
-     [
-      "2026-08-23",
-      "2026-08-26"
-     ],
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:CID_A_384_Athena_Commando_M_Rumble",
-   "name": "Blanka",
-   "rarity": "Gaming Legends Series",
-   "theme": "Street Fighter",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/0LrVy8hjnnqfwEAiUKzRwTa3IejIVjMM-0CoOpigkl0-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-a-384-athena-commando-m-rumble-l-189c2b-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2022-04-29",
-    "visits": 11,
-    "days": 51,
-    "last": "2026-08-26",
-    "away": 123,
-    "longest": 1054,
-    "perYear": 10.1,
-    "recentDays": 27,
-    "recentBack": 7,
-    "score": 43,
-    "isNew": false,
-    "log": [
-     [
-      "2022-04-29",
-      "2022-05-06"
-     ],
-     [
-      "2022-06-25",
-      "2022-06-30"
-     ],
-     [
-      "2022-07-27",
-      "2022-08-01"
-     ],
-     [
-      "2025-06-21",
-      "2025-06-28"
-     ],
-     [
-      "2025-11-09",
-      "2025-11-11"
-     ],
-     [
-      "2025-12-27",
-      "2025-12-29"
-     ],
-     [
-      "2026-03-28",
-      "2026-03-28"
-     ],
-     [
-      "2026-05-01",
-      "2026-05-04"
-     ],
-     [
-      "2026-06-28",
-      "2026-07-01"
-     ],
-     [
-      "2026-08-23",
-      "2026-08-26"
-     ],
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:CID_A_385_Athena_Commando_F_Rumble",
-   "name": "Sakura",
-   "rarity": "Gaming Legends Series",
-   "theme": "Street Fighter",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/Of0PYSrusNgA6ChA4NW5-NRKoKtzcdcYs9pk0ExCXAA-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-a-385-athena-commando-f-rumble-l-36672c-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2022-04-29",
-    "visits": 11,
-    "days": 51,
-    "last": "2026-08-26",
-    "away": 123,
-    "longest": 1054,
-    "perYear": 10.1,
-    "recentDays": 27,
-    "recentBack": 7,
-    "score": 43,
-    "isNew": false,
-    "log": [
-     [
-      "2022-04-29",
-      "2022-05-06"
-     ],
-     [
-      "2022-06-25",
-      "2022-06-30"
-     ],
-     [
-      "2022-07-27",
-      "2022-08-01"
-     ],
-     [
-      "2025-06-21",
-      "2025-06-28"
-     ],
-     [
-      "2025-11-09",
-      "2025-11-11"
-     ],
-     [
-      "2025-12-27",
-      "2025-12-29"
-     ],
-     [
-      "2026-03-28",
-      "2026-03-28"
-     ],
-     [
-      "2026-05-01",
-      "2026-05-04"
-     ],
-     [
-      "2026-06-28",
-      "2026-07-01"
-     ],
-     [
-      "2026-08-23",
-      "2026-08-26"
-     ],
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:CID_A_161_Athena_Commando_M_Quarrel_SLXQG",
-   "name": "Guile",
-   "rarity": "Gaming Legends Series",
-   "theme": "Street Fighter",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/FTuSrZG-p-5DoInMiVbBfpo7iXYWRZHYav3HylbxTS8-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-a-161-athena-commando-m-quarrel-l-6ac949-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2021-08-08",
-    "visits": 13,
-    "days": 55,
-    "last": "2026-08-26",
-    "away": 123,
-    "longest": 1054,
-    "perYear": 9.5,
-    "recentDays": 27,
-    "recentBack": 7,
-    "score": 44,
-    "isNew": false,
-    "log": [
-     [
-      "2021-08-08",
-      "2021-08-15"
-     ],
-     [
-      "2021-09-23",
-      "2021-09-28"
-     ],
-     [
-      "2022-05-03",
-      "2022-05-06"
-     ],
-     [
-      "2022-06-28",
-      "2022-06-30"
-     ],
-     [
-      "2022-07-30",
-      "2022-08-01"
-     ],
-     [
-      "2025-06-21",
-      "2025-06-28"
-     ],
-     [
-      "2025-11-09",
-      "2025-11-11"
-     ],
-     [
-      "2025-12-27",
-      "2025-12-29"
-     ],
-     [
-      "2026-03-28",
-      "2026-03-28"
-     ],
-     [
-      "2026-05-01",
-      "2026-05-04"
-     ],
-     [
-      "2026-06-28",
-      "2026-07-01"
-     ],
-     [
-      "2026-08-23",
-      "2026-08-26"
-     ],
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:CID_A_162_Athena_Commando_F_Quarrel_E5D63",
-   "name": "Cammy",
-   "rarity": "Gaming Legends Series",
-   "theme": "Street Fighter",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/2L0e8-J6Y3GxXgu4insNhyuxbEyjVgWrivbXbV9xPHQ-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-a-162-athena-commando-f-quarrel-l-3aa47e-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2021-08-08",
-    "visits": 13,
-    "days": 55,
-    "last": "2026-08-26",
-    "away": 123,
-    "longest": 1054,
-    "perYear": 9.5,
-    "recentDays": 27,
-    "recentBack": 7,
-    "score": 44,
-    "isNew": false,
-    "log": [
-     [
-      "2021-08-08",
-      "2021-08-15"
-     ],
-     [
-      "2021-09-23",
-      "2021-09-28"
-     ],
-     [
-      "2022-05-03",
-      "2022-05-06"
-     ],
-     [
-      "2022-06-28",
-      "2022-06-30"
-     ],
-     [
-      "2022-07-30",
-      "2022-08-01"
-     ],
-     [
-      "2025-06-21",
-      "2025-06-28"
-     ],
-     [
-      "2025-11-09",
-      "2025-11-11"
-     ],
-     [
-      "2025-12-27",
-      "2025-12-29"
-     ],
-     [
-      "2026-03-28",
-      "2026-03-28"
-     ],
-     [
-      "2026-05-01",
-      "2026-05-04"
-     ],
-     [
-      "2026-06-28",
-      "2026-07-01"
-     ],
-     [
-      "2026-08-23",
-      "2026-08-26"
-     ],
-     [
-      "2026-12-28",
-      null
-     ]
-    ],
-    "arrived": "2026-12-28"
-   },
-   "arrived": "2026-12-28"
-  },
-  {
-   "key": "fn:item:Character_NotchGnarl",
-   "name": "Daffy Duck",
-   "rarity": "Epic",
-   "theme": "Space Jam",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/1Tqi9EdnmXtrC9quP8yUvHE3zk3DAbzQYDpdy_PJO-c-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-notchgarl-l-c7125b-256.webp",
-   "until": "2027-01-05T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-03-28",
-    "visits": 5,
-    "days": 25,
-    "last": "2026-11-10",
-    "away": 50,
-    "longest": 78,
-    "perYear": 23,
-    "recentDays": 23,
-    "recentBack": 3,
-    "score": 20,
-    "isNew": false,
-    "log": [
-     [
-      "2026-03-28",
-      "2026-04-06"
-     ],
-     [
-      "2026-06-24",
-      "2026-06-28"
-     ],
-     [
-      "2026-08-28",
-      "2026-08-31"
-     ],
-     [
-      "2026-11-06",
-      "2026-11-10"
-     ],
-     [
-      "2026-12-30",
-      null
-     ]
-    ],
-    "arrived": "2026-12-30"
-   },
-   "arrived": "2026-12-30"
-  },
-  {
-   "key": "fn:item:Character_BrineGleam",
-   "name": "Lola Bunny",
-   "rarity": "Epic",
-   "theme": "Space Jam",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/-JKikePhnI2MOAs3gBG5kGNYUkPwfuyQ_aNohyCLogI-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-brinegleam-l-e344ad-256.webp",
-   "until": "2027-01-05T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-03-28",
-    "visits": 5,
-    "days": 25,
-    "last": "2026-11-10",
-    "away": 50,
-    "longest": 78,
-    "perYear": 23,
-    "recentDays": 23,
-    "recentBack": 3,
-    "score": 20,
-    "isNew": false,
-    "log": [
-     [
-      "2026-03-28",
-      "2026-04-06"
-     ],
-     [
-      "2026-06-24",
-      "2026-06-28"
-     ],
-     [
-      "2026-08-28",
-      "2026-08-31"
-     ],
-     [
-      "2026-11-06",
-      "2026-11-10"
-     ],
-     [
-      "2026-12-30",
-      null
-     ]
-    ],
-    "arrived": "2026-12-30"
-   },
-   "arrived": "2026-12-30"
-  },
-  {
    "key": "fn:item:Character_IslandDepth",
    "name": "Classic Peter Griffin",
    "rarity": "Epic",
@@ -3222,7 +2326,7 @@
    "stats": {
     "first": "2026-12-21",
     "visits": 1,
-    "days": 11,
+    "days": 12,
     "last": null,
     "away": null,
     "longest": null,
@@ -3255,7 +2359,7 @@
    "stats": {
     "first": "2026-12-21",
     "visits": 1,
-    "days": 11,
+    "days": 12,
     "last": null,
     "away": null,
     "longest": null,
@@ -3288,7 +2392,7 @@
    "stats": {
     "first": "2026-05-09",
     "visits": 3,
-    "days": 26,
+    "days": 27,
     "last": "2026-07-25",
     "away": 148,
     "longest": 148,
@@ -3316,592 +2420,6 @@
    "arrived": "2026-12-21"
   },
   {
-   "key": "fn:item:Character_SpireTend",
-   "name": "Sora",
-   "rarity": "Gaming Legends Series",
-   "theme": "Kingdom Hearts",
-   "price": 1800,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/qSldjQ6HGPxRFVOZkX54l9r4NAWvU6O-fD5vCS3fmQg-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-spiretend-read-l-49b079-256.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-09-18",
-    "visits": 2,
-    "days": 19,
-    "last": "2026-10-02",
-    "away": 86,
-    "longest": 86,
-    "perYear": 14,
-    "recentDays": 14,
-    "recentBack": 0,
-    "score": 42,
-    "isNew": false,
-    "log": [
-     [
-      "2026-09-18",
-      "2026-10-02"
-     ],
-     [
-      "2026-12-27",
-      null
-     ]
-    ],
-    "arrived": "2026-12-27"
-   },
-   "arrived": "2026-12-27"
-  },
-  {
-   "key": "fn:item:Character_VealCadet",
-   "name": "Riku",
-   "rarity": "Gaming Legends Series",
-   "theme": "Kingdom Hearts",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/rJATb5AB9WZ8wLZVxDtlqk7uaZsN-QBMIbvVlJNLwiU-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-vealcadet-l-c2c539-256.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-09-18",
-    "visits": 2,
-    "days": 19,
-    "last": "2026-10-02",
-    "away": 86,
-    "longest": 86,
-    "perYear": 14,
-    "recentDays": 14,
-    "recentBack": 0,
-    "score": 42,
-    "isNew": false,
-    "log": [
-     [
-      "2026-09-18",
-      "2026-10-02"
-     ],
-     [
-      "2026-12-27",
-      null
-     ]
-    ],
-    "arrived": "2026-12-27"
-   },
-   "arrived": "2026-12-27"
-  },
-  {
-   "key": "fn:item:Character_WaningCacti",
-   "name": "Kairi",
-   "rarity": "Gaming Legends Series",
-   "theme": "Kingdom Hearts",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/EPy7dTMt5HlapCT67oR8Y6mBtTRM15aDtvX1amvTpM4-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-waningcacti-l-b0b44d-256.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-09-18",
-    "visits": 2,
-    "days": 19,
-    "last": "2026-10-02",
-    "away": 86,
-    "longest": 86,
-    "perYear": 14,
-    "recentDays": 14,
-    "recentBack": 0,
-    "score": 42,
-    "isNew": false,
-    "log": [
-     [
-      "2026-09-18",
-      "2026-10-02"
-     ],
-     [
-      "2026-12-27",
-      null
-     ]
-    ],
-    "arrived": "2026-12-27"
-   },
-   "arrived": "2026-12-27"
-  },
-  {
-   "key": "fn:item:Character_FaunaPike",
-   "name": "Roxas",
-   "rarity": "Gaming Legends Series",
-   "theme": "Kingdom Hearts",
-   "price": 1600,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/FkTSFaG7HilthEHaMlvMUGud7mf-tUJR-DC1JiBpVuM-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-faunapike-l-ed5f60-256.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2026-09-18",
-    "visits": 2,
-    "days": 19,
-    "last": "2026-10-02",
-    "away": 86,
-    "longest": 86,
-    "perYear": 14,
-    "recentDays": 14,
-    "recentBack": 0,
-    "score": 42,
-    "isNew": false,
-    "log": [
-     [
-      "2026-09-18",
-      "2026-10-02"
-     ],
-     [
-      "2026-12-27",
-      null
-     ]
-    ],
-    "arrived": "2026-12-27"
-   },
-   "arrived": "2026-12-27"
-  },
-  {
-   "key": "fn:item:Character_Mouse",
-   "name": "Camille",
-   "rarity": "Epic",
-   "theme": "Jumanji Locker Bundles",
-   "price": 1500,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/_8NOze8p1YBMGfEzuG6PLsycpUT7yY7PxsaN906kM-M-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hero-mouse-l-754ef4-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2022-11-18",
-    "visits": 26,
-    "days": 53,
-    "last": "2026-11-28",
-    "away": 29,
-    "longest": 140,
-    "perYear": 11.7,
-    "recentDays": 36,
-    "recentBack": 14,
-    "score": 33,
-    "isNew": false,
-    "log": [
-     [
-      "2022-11-18",
-      "2022-11-19"
-     ],
-     [
-      "2022-12-19",
-      "2022-12-19"
-     ],
-     [
-      "2023-01-21",
-      "2023-01-21"
-     ],
-     [
-      "2023-02-21",
-      "2023-02-21"
-     ],
-     [
-      "2023-03-25",
-      "2023-03-25"
-     ],
-     [
-      "2023-05-01",
-      "2023-05-01"
-     ],
-     [
-      "2023-06-06",
-      "2023-06-06"
-     ],
-     [
-      "2023-07-09",
-      "2023-07-09"
-     ],
-     [
-      "2023-08-14",
-      "2023-08-14"
-     ],
-     [
-      "2023-09-27",
-      "2023-09-27"
-     ],
-     [
-      "2023-11-15",
-      "2023-11-15"
-     ],
-     [
-      "2024-03-09",
-      "2024-03-11"
-     ],
-     [
-      "2024-03-17",
-      "2024-03-18"
-     ],
-     [
-      "2024-05-04",
-      "2024-05-05"
-     ],
-     [
-      "2024-09-23",
-      "2024-09-23"
-     ],
-     [
-      "2024-10-09",
-      "2024-10-09"
-     ],
-     [
-      "2024-12-23",
-      "2024-12-23"
-     ],
-     [
-      "2025-04-25",
-      "2025-05-01"
-     ],
-     [
-      "2025-08-11",
-      "2025-08-11"
-     ],
-     [
-      "2025-11-02",
-      "2025-11-08"
-     ],
-     [
-      "2026-02-17",
-      "2026-02-17"
-     ],
-     [
-      "2026-03-25",
-      "2026-03-25"
-     ],
-     [
-      "2026-07-08",
-      "2026-07-10"
-     ],
-     [
-      "2026-08-10",
-      "2026-08-13"
-     ],
-     [
-      "2026-11-26",
-      "2026-11-28"
-     ],
-     [
-      "2026-12-27",
-      null
-     ]
-    ],
-    "arrived": "2026-12-27"
-   },
-   "arrived": "2026-12-27"
-  },
-  {
-   "key": "fn:item:CID_093_Athena_Commando_M_Dinosaur",
-   "name": "Rex",
-   "rarity": "Legendary",
-   "theme": "Jumanji Locker Bundles",
-   "price": 2000,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/t_PivMa74spLpQAj-ZsBcMmt34nIUxsNkH5zPqyyCpk-1024.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-093-athena-commando-m-dinosaur-l-2d1cbd-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2018-03-04",
-    "visits": 69,
-    "days": 115,
-    "last": "2026-11-02",
-    "away": 55,
-    "longest": 233,
-    "perYear": 12.5,
-    "recentDays": 55,
-    "recentBack": 23,
-    "score": 26,
-    "isNew": false,
-    "log": [
-     [
-      "2018-03-04",
-      "2018-03-06"
-     ],
-     [
-      "2018-03-28",
-      "2018-03-29"
-     ],
-     [
-      "2018-05-02",
-      "2018-05-02"
-     ],
-     [
-      "2018-06-07",
-      "2018-06-07"
-     ],
-     [
-      "2018-06-21",
-      "2018-06-21"
-     ],
-     [
-      "2018-07-24",
-      "2018-07-24"
-     ],
-     [
-      "2018-08-23",
-      "2018-08-23"
-     ],
-     [
-      "2018-09-27",
-      "2018-09-27"
-     ],
-     [
-      "2019-01-23",
-      "2019-01-23"
-     ],
-     [
-      "2019-03-21",
-      "2019-03-21"
-     ],
-     [
-      "2019-04-23",
-      "2019-04-23"
-     ],
-     [
-      "2019-05-21",
-      "2019-05-21"
-     ],
-     [
-      "2019-06-23",
-      "2019-06-23"
-     ],
-     [
-      "2019-08-05",
-      "2019-08-05"
-     ],
-     [
-      "2019-08-08",
-      "2019-08-08"
-     ],
-     [
-      "2019-09-24",
-      "2019-09-24"
-     ],
-     [
-      "2020-05-15",
-      "2020-05-15"
-     ],
-     [
-      "2020-06-17",
-      "2020-06-17"
-     ],
-     [
-      "2020-07-17",
-      "2020-07-17"
-     ],
-     [
-      "2020-08-26",
-      "2020-08-26"
-     ],
-     [
-      "2020-09-29",
-      "2020-09-29"
-     ],
-     [
-      "2020-11-13",
-      "2020-11-13"
-     ],
-     [
-      "2021-01-06",
-      "2021-01-06"
-     ],
-     [
-      "2021-03-19",
-      "2021-03-19"
-     ],
-     [
-      "2021-04-21",
-      "2021-04-21"
-     ],
-     [
-      "2021-05-31",
-      "2021-05-31"
-     ],
-     [
-      "2021-07-02",
-      "2021-07-02"
-     ],
-     [
-      "2021-09-19",
-      "2021-09-19"
-     ],
-     [
-      "2021-10-15",
-      "2021-10-16"
-     ],
-     [
-      "2022-01-28",
-      "2022-01-28"
-     ],
-     [
-      "2022-04-08",
-      "2022-04-08"
-     ],
-     [
-      "2022-05-22",
-      "2022-05-22"
-     ],
-     [
-      "2022-07-03",
-      "2022-07-03"
-     ],
-     [
-      "2022-08-05",
-      "2022-08-05"
-     ],
-     [
-      "2022-09-27",
-      "2022-09-27"
-     ],
-     [
-      "2022-11-09",
-      "2022-11-09"
-     ],
-     [
-      "2022-12-18",
-      "2022-12-18"
-     ],
-     [
-      "2023-02-03",
-      "2023-02-03"
-     ],
-     [
-      "2023-03-19",
-      "2023-03-19"
-     ],
-     [
-      "2023-04-20",
-      "2023-04-20"
-     ],
-     [
-      "2023-05-23",
-      "2023-05-23"
-     ],
-     [
-      "2023-06-13",
-      "2023-06-19"
-     ],
-     [
-      "2023-11-24",
-      "2023-11-24"
-     ],
-     [
-      "2023-12-08",
-      "2023-12-08"
-     ],
-     [
-      "2023-12-26",
-      "2023-12-26"
-     ],
-     [
-      "2024-01-14",
-      "2024-01-15"
-     ],
-     [
-      "2024-02-09",
-      "2024-02-09"
-     ],
-     [
-      "2024-02-11",
-      "2024-02-11"
-     ],
-     [
-      "2024-02-14",
-      "2024-02-17"
-     ],
-     [
-      "2024-03-10",
-      "2024-03-10"
-     ],
-     [
-      "2024-03-24",
-      "2024-03-24"
-     ],
-     [
-      "2024-04-04",
-      "2024-04-04"
-     ],
-     [
-      "2024-04-19",
-      "2024-04-19"
-     ],
-     [
-      "2024-07-04",
-      "2024-07-04"
-     ],
-     [
-      "2024-11-26",
-      "2024-11-26"
-     ],
-     [
-      "2025-03-21",
-      "2025-03-21"
-     ],
-     [
-      "2025-06-15",
-      "2025-06-15"
-     ],
-     [
-      "2025-08-23",
-      "2025-08-23"
-     ],
-     [
-      "2025-11-09",
-      "2025-11-11"
-     ],
-     [
-      "2025-12-15",
-      "2025-12-17"
-     ],
-     [
-      "2025-12-27",
-      "2025-12-27"
-     ],
-     [
-      "2026-01-10",
-      "2026-01-17"
-     ],
-     [
-      "2026-02-20",
-      "2026-02-23"
-     ],
-     [
-      "2026-04-12",
-      "2026-04-15"
-     ],
-     [
-      "2026-05-05",
-      "2026-05-05"
-     ],
-     [
-      "2026-05-12",
-      "2026-05-15"
-     ],
-     [
-      "2026-08-25",
-      "2026-08-31"
-     ],
-     [
-      "2026-10-30",
-      "2026-11-02"
-     ],
-     [
-      "2026-12-27",
-      null
-     ]
-    ],
-    "arrived": "2026-12-27"
-   },
-   "arrived": "2026-12-27"
-  },
-  {
    "key": "fn:item:CID_A_091_Athena_Commando_F_DarkElf",
    "name": "Etheria",
    "rarity": "Rare",
@@ -3915,7 +2433,7 @@
    "stats": {
     "first": "2021-05-16",
     "visits": 41,
-    "days": 84,
+    "days": 85,
     "last": "2026-10-13",
     "away": 77,
     "longest": 270,
@@ -4108,7 +2626,7 @@
    "stats": {
     "first": "2019-02-10",
     "visits": 81,
-    "days": 187,
+    "days": 188,
     "last": "2026-11-10",
     "away": 49,
     "longest": 135,
@@ -4461,7 +2979,7 @@
    "stats": {
     "first": "2017-12-26",
     "visits": 43,
-    "days": 92,
+    "days": 93,
     "last": "2026-08-31",
     "away": 119,
     "longest": 1144,
@@ -4662,7 +3180,7 @@
    "stats": {
     "first": "2018-03-25",
     "visits": 54,
-    "days": 113,
+    "days": 114,
     "last": "2026-09-07",
     "away": 112,
     "longest": 335,
@@ -4907,7 +3425,7 @@
    "stats": {
     "first": "2020-03-07",
     "visits": 57,
-    "days": 119,
+    "days": 120,
     "last": "2026-09-22",
     "away": 97,
     "longest": 299,
@@ -5164,7 +3682,7 @@
    "stats": {
     "first": "2020-07-14",
     "visits": 49,
-    "days": 88,
+    "days": 89,
     "last": "2026-11-29",
     "away": 30,
     "longest": 247,
@@ -5389,7 +3907,7 @@
    "stats": {
     "first": "2019-07-12",
     "visits": 70,
-    "days": 151,
+    "days": 152,
     "last": "2026-11-02",
     "away": 57,
     "longest": 136,
@@ -5698,7 +4216,7 @@
    "stats": {
     "first": "2024-05-27",
     "visits": 6,
-    "days": 14,
+    "days": 15,
     "last": "2024-08-06",
     "away": 876,
     "longest": 876,
@@ -5738,371 +4256,235 @@
    "arrived": "2026-12-31"
   },
   {
-   "key": "fn:item:CID_338_Athena_Commando_M_DumplingMan",
-   "name": "Bao Bros",
+   "key": "fn:item:Character_SteelyKendama",
+   "name": "Kozaru",
    "rarity": "Epic",
    "theme": "Fit Check",
-   "price": 1500,
+   "price": 1200,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/W2bC1gSd9RQkkqpZUSQfHdd4iZseSm6xePIWGvVQp9E-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-338-athena-commando-m-dumplingman-l-95d54a-256.webp",
-   "until": "2026-12-31T23:59:59.999Z",
+   "img": "https://cdn.source.gs/fortnite/img/shop/OC05m6J4ooZ-hg5cnqSJsWnOhS4cEA4BzeQNZsAN6iM-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-steelykendama-l-952866-256.webp",
+   "until": "2027-01-02T23:59:59.999Z",
    "fact": null,
    "stats": {
-    "first": "2019-12-30",
-    "visits": 23,
-    "days": 35,
-    "last": "2026-11-25",
-    "away": 35,
-    "longest": 733,
-    "perYear": 4.7,
-    "recentDays": 14,
-    "recentBack": 9,
-    "score": 54,
+    "first": "2025-02-06",
+    "visits": 9,
+    "days": 12,
+    "last": "2026-10-03",
+    "away": 90,
+    "longest": 184,
+    "perYear": 5.8,
+    "recentDays": 11,
+    "recentBack": 7,
+    "score": 50,
     "isNew": false,
     "log": [
      [
-      "2019-12-30",
-      "2019-12-30"
+      "2025-02-06",
+      "2025-02-08"
      ],
      [
-      "2020-01-24",
-      "2020-01-24"
+      "2025-04-30",
+      "2025-04-30"
      ],
      [
-      "2020-03-11",
-      "2020-03-11"
+      "2025-08-15",
+      "2025-08-15"
      ],
      [
-      "2020-04-25",
-      "2020-04-25"
+      "2026-02-16",
+      "2026-02-16"
      ],
      [
-      "2020-06-04",
-      "2020-06-04"
+      "2026-08-08",
+      "2026-08-08"
      ],
      [
-      "2020-07-09",
-      "2020-07-09"
+      "2026-08-20",
+      "2026-08-20"
      ],
      [
-      "2020-11-24",
-      "2020-11-24"
+      "2026-09-13",
+      "2026-09-14"
      ],
      [
-      "2021-02-11",
-      "2021-02-13"
+      "2026-10-02",
+      "2026-10-03"
      ],
      [
-      "2021-08-15",
-      "2021-08-15"
-     ],
-     [
-      "2021-09-22",
-      "2021-09-22"
-     ],
-     [
-      "2021-10-22",
-      "2021-10-22"
-     ],
-     [
-      "2022-01-31",
-      "2022-02-02"
-     ],
-     [
-      "2023-01-22",
-      "2023-01-24"
-     ],
-     [
-      "2025-01-27",
-      "2025-01-28"
-     ],
-     [
-      "2025-06-09",
-      "2025-06-09"
-     ],
-     [
-      "2025-10-14",
-      "2025-10-14"
-     ],
-     [
-      "2025-11-05",
-      "2025-11-07"
-     ],
-     [
-      "2025-12-21",
-      "2025-12-21"
-     ],
-     [
-      "2026-01-30",
-      "2026-01-30"
-     ],
-     [
-      "2026-02-17",
-      "2026-02-19"
-     ],
-     [
-      "2026-04-29",
-      "2026-04-29"
-     ],
-     [
-      "2026-11-24",
-      "2026-11-25"
-     ],
-     [
-      "2026-12-30",
+      "2027-01-01",
       null
      ]
     ],
-    "arrived": "2026-12-30"
+    "arrived": "2027-01-01"
    },
-   "arrived": "2026-12-30"
+   "arrived": "2027-01-01"
   },
   {
-   "key": "fn:item:CID_A_047_Athena_Commando_F_Windwalker",
-   "name": "Windwalker Echo",
-   "rarity": "Uncommon",
+   "key": "fn:item:CID_920_Athena_Commando_M_PartyTrooper",
+   "name": "Party Trooper",
+   "rarity": "Rare",
    "theme": "Fit Check",
-   "price": 800,
+   "price": 1200,
    "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/guPTDwmImY96LTY00YQehaOj3kFam7iDCUB898IjmEM-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-a-047-athena-commando-f-windwalker-l-f011cc-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
+   "img": "https://cdn.source.gs/fortnite/img/shop/_MClGQgLJ0ShiRwa4Ipmo08OTpwVKaLDRj9RSsFGZuY-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-920-athena-commando-m-partytrooper-l-c578da-512.webp",
+   "until": "2027-01-01T23:59:59.999Z",
    "fact": null,
    "stats": {
-    "first": "2021-09-08",
-    "visits": 33,
-    "days": 43,
-    "last": "2026-09-22",
-    "away": 99,
-    "longest": 150,
-    "perYear": 7.9,
-    "recentDays": 25,
-    "recentBack": 17,
-    "score": 42,
+    "first": "2020-10-21",
+    "visits": 13,
+    "days": 44,
+    "last": "2026-02-16",
+    "away": 318,
+    "longest": 722,
+    "perYear": 6.9,
+    "recentDays": 24,
+    "recentBack": 9,
+    "score": 51,
     "isNew": false,
     "log": [
      [
-      "2021-09-08",
-      "2021-09-09"
+      "2020-10-21",
+      "2020-11-01"
      ],
      [
-      "2021-10-11",
-      "2021-10-11"
-     ],
-     [
-      "2021-12-01",
-      "2021-12-01"
-     ],
-     [
-      "2022-01-31",
-      "2022-01-31"
-     ],
-     [
-      "2022-04-05",
-      "2022-04-06"
-     ],
-     [
-      "2022-09-04",
-      "2022-09-04"
-     ],
-     [
-      "2022-10-05",
-      "2022-10-05"
-     ],
-     [
-      "2023-02-13",
-      "2023-02-13"
-     ],
-     [
-      "2023-04-02",
-      "2023-04-02"
-     ],
-     [
-      "2023-05-15",
-      "2023-05-15"
-     ],
-     [
-      "2023-06-22",
-      "2023-06-22"
+      "2021-08-06",
+      "2021-08-09"
      ],
      [
       "2023-08-02",
-      "2023-08-02"
+      "2023-08-04"
      ],
      [
-      "2023-09-12",
-      "2023-09-12"
+      "2024-08-14",
+      "2024-08-14"
      ],
      [
-      "2023-10-15",
-      "2023-10-15"
+      "2024-10-16",
+      "2024-10-18"
      ],
      [
-      "2023-11-15",
-      "2023-11-15"
+      "2025-03-30",
+      "2025-04-01"
      ],
      [
-      "2024-01-15",
-      "2024-01-15"
+      "2025-05-28",
+      "2025-05-28"
      ],
      [
-      "2024-01-26",
-      "2024-01-26"
+      "2025-07-22",
+      "2025-07-24"
      ],
      [
-      "2024-02-12",
-      "2024-02-12"
+      "2025-10-10",
+      "2025-10-12"
      ],
      [
-      "2024-02-25",
-      "2024-02-25"
+      "2025-10-29",
+      "2025-10-31"
      ],
      [
-      "2024-03-21",
-      "2024-03-21"
+      "2025-11-12",
+      "2025-11-14"
      ],
      [
-      "2024-04-25",
-      "2024-04-25"
+      "2026-02-13",
+      "2026-02-16"
      ],
      [
-      "2024-06-03",
-      "2024-06-03"
+      "2027-01-01",
+      null
+     ]
+    ],
+    "arrived": "2027-01-01"
+   },
+   "arrived": "2027-01-01"
+  },
+  {
+   "key": "fn:item:Character_BrightDisk",
+   "name": "Heroic Hope",
+   "rarity": "Epic",
+   "theme": "Fit Check",
+   "price": 1200,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/Peyj-eoZKokggwK7YUOA80JoZnpl0ca7yajWc2a0zaQ-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/tsoldierbrightdiskl-18ca07-256.webp",
+   "until": "2027-01-01T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2024-08-18",
+    "visits": 14,
+    "days": 41,
+    "last": "2026-09-13",
+    "away": 109,
+    "longest": 184,
+    "perYear": 16.9,
+    "recentDays": 40,
+    "recentBack": 12,
+    "score": 26,
+    "isNew": false,
+    "log": [
+     [
+      "2024-08-18",
+      "2024-08-24"
      ],
      [
-      "2024-11-01",
-      "2024-11-01"
+      "2024-10-06",
+      "2024-10-06"
      ],
      [
-      "2024-11-08",
-      "2024-11-08"
-     ],
-     [
-      "2025-01-06",
-      "2025-01-06"
+      "2025-04-09",
+      "2025-04-12"
      ],
      [
       "2025-05-17",
       "2025-05-17"
      ],
      [
-      "2025-08-29",
-      "2025-08-29"
+      "2025-06-19",
+      "2025-06-23"
      ],
      [
-      "2026-01-15",
-      "2026-01-18"
+      "2025-07-19",
+      "2025-07-25"
      ],
      [
-      "2026-04-05",
-      "2026-04-07"
+      "2025-10-12",
+      "2025-10-12"
      ],
      [
-      "2026-05-23",
-      "2026-05-23"
+      "2025-11-09",
+      "2025-11-11"
      ],
      [
-      "2026-07-02",
-      "2026-07-03"
+      "2025-11-27",
+      "2025-11-29"
      ],
      [
-      "2026-09-20",
-      "2026-09-22"
+      "2025-12-08",
+      "2025-12-08"
      ],
      [
-      "2026-12-31",
+      "2026-01-23",
+      "2026-01-23"
+     ],
+     [
+      "2026-04-27",
+      "2026-04-27"
+     ],
+     [
+      "2026-09-09",
+      "2026-09-13"
+     ],
+     [
+      "2027-01-01",
       null
      ]
     ],
-    "arrived": "2026-12-31"
+    "arrived": "2027-01-01"
    },
-   "arrived": "2026-12-31"
-  },
-  {
-   "key": "fn:item:CID_A_254_Athena_Commando_M_ButterJack",
-   "name": "Kernel Poppy",
-   "rarity": "Rare",
-   "theme": "Fit Check",
-   "price": 1200,
-   "pack": null,
-   "img": "https://cdn.source.gs/fortnite/img/shop/I0tfmd_SU3ojDHkrFId49EtYpVyWmK5Oq9TfIGYDzdI-512.webp",
-   "big": "https://cdn.source.gs/fortnite/img/t-soldier-hid-a-254-athena-commando-m-butterjack-l-6d4df6-512.webp",
-   "until": "2026-12-31T23:59:59.999Z",
-   "fact": null,
-   "stats": {
-    "first": "2021-10-28",
-    "visits": 14,
-    "days": 40,
-    "last": "2026-10-02",
-    "away": 89,
-    "longest": 463,
-    "perYear": 7.3,
-    "recentDays": 19,
-    "recentBack": 8,
-    "score": 49,
-    "isNew": false,
-    "log": [
-     [
-      "2021-10-28",
-      "2021-11-01"
-     ],
-     [
-      "2022-10-27",
-      "2022-11-01"
-     ],
-     [
-      "2023-10-07",
-      "2023-10-07"
-     ],
-     [
-      "2023-10-09",
-      "2023-10-10"
-     ],
-     [
-      "2023-10-29",
-      "2023-11-02"
-     ],
-     [
-      "2024-04-10",
-      "2024-04-10"
-     ],
-     [
-      "2024-05-26",
-      "2024-05-26"
-     ],
-     [
-      "2024-06-06",
-      "2024-06-06"
-     ],
-     [
-      "2025-09-13",
-      "2025-09-15"
-     ],
-     [
-      "2026-02-23",
-      "2026-02-25"
-     ],
-     [
-      "2026-07-23",
-      "2026-07-25"
-     ],
-     [
-      "2026-08-07",
-      "2026-08-10"
-     ],
-     [
-      "2026-09-29",
-      "2026-10-02"
-     ],
-     [
-      "2026-12-30",
-      null
-     ]
-    ],
-    "arrived": "2026-12-30"
-   },
-   "arrived": "2026-12-30"
+   "arrived": "2027-01-01"
   },
   {
    "key": "fn:item:Character_StokeCrepe",
@@ -6118,7 +4500,7 @@
    "stats": {
     "first": "2026-12-19",
     "visits": 1,
-    "days": 13,
+    "days": 14,
     "last": null,
     "away": null,
     "longest": null,
@@ -6151,7 +4533,7 @@
    "stats": {
     "first": "2026-12-19",
     "visits": 1,
-    "days": 13,
+    "days": 14,
     "last": null,
     "away": null,
     "longest": null,
@@ -6184,7 +4566,7 @@
    "stats": {
     "first": "2026-12-24",
     "visits": 1,
-    "days": 8,
+    "days": 9,
     "last": null,
     "away": null,
     "longest": null,
@@ -6217,7 +4599,7 @@
    "stats": {
     "first": "2026-12-24",
     "visits": 1,
-    "days": 8,
+    "days": 9,
     "last": null,
     "away": null,
     "longest": null,
@@ -6250,7 +4632,7 @@
    "stats": {
     "first": "2026-12-23",
     "visits": 1,
-    "days": 9,
+    "days": 10,
     "last": null,
     "away": null,
     "longest": null,
@@ -6283,7 +4665,7 @@
    "stats": {
     "first": "2026-12-23",
     "visits": 1,
-    "days": 9,
+    "days": 10,
     "last": null,
     "away": null,
     "longest": null,
@@ -6303,6 +4685,104 @@
    "arrived": "2026-12-23"
   },
   {
+   "key": "fn:item:Character_NotchGnarl",
+   "name": "Daffy Duck",
+   "rarity": "Epic",
+   "theme": "Space Jam",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/1Tqi9EdnmXtrC9quP8yUvHE3zk3DAbzQYDpdy_PJO-c-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-notchgarl-l-c7125b-256.webp",
+   "until": "2027-01-05T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-03-28",
+    "visits": 5,
+    "days": 26,
+    "last": "2026-11-10",
+    "away": 50,
+    "longest": 78,
+    "perYear": 23,
+    "recentDays": 23,
+    "recentBack": 3,
+    "score": 20,
+    "isNew": false,
+    "log": [
+     [
+      "2026-03-28",
+      "2026-04-06"
+     ],
+     [
+      "2026-06-24",
+      "2026-06-28"
+     ],
+     [
+      "2026-08-28",
+      "2026-08-31"
+     ],
+     [
+      "2026-11-06",
+      "2026-11-10"
+     ],
+     [
+      "2026-12-30",
+      null
+     ]
+    ],
+    "arrived": "2026-12-30"
+   },
+   "arrived": "2026-12-30"
+  },
+  {
+   "key": "fn:item:Character_BrineGleam",
+   "name": "Lola Bunny",
+   "rarity": "Epic",
+   "theme": "Space Jam",
+   "price": 1500,
+   "pack": null,
+   "img": "https://cdn.source.gs/fortnite/img/shop/-JKikePhnI2MOAs3gBG5kGNYUkPwfuyQ_aNohyCLogI-512.webp",
+   "big": "https://cdn.source.gs/fortnite/img/t-soldier-brinegleam-l-e344ad-256.webp",
+   "until": "2027-01-05T23:59:59.999Z",
+   "fact": null,
+   "stats": {
+    "first": "2026-03-28",
+    "visits": 5,
+    "days": 26,
+    "last": "2026-11-10",
+    "away": 50,
+    "longest": 78,
+    "perYear": 23,
+    "recentDays": 23,
+    "recentBack": 3,
+    "score": 20,
+    "isNew": false,
+    "log": [
+     [
+      "2026-03-28",
+      "2026-04-06"
+     ],
+     [
+      "2026-06-24",
+      "2026-06-28"
+     ],
+     [
+      "2026-08-28",
+      "2026-08-31"
+     ],
+     [
+      "2026-11-06",
+      "2026-11-10"
+     ],
+     [
+      "2026-12-30",
+      null
+     ]
+    ],
+    "arrived": "2026-12-30"
+   },
+   "arrived": "2026-12-30"
+  },
+  {
    "key": "fn:item:Character_SummitReedGrit",
    "name": "Playboi Carti",
    "rarity": "Icon Series",
@@ -6316,7 +4796,7 @@
    "stats": {
     "first": "2025-12-12",
     "visits": 4,
-    "days": 29,
+    "days": 30,
     "last": "2026-07-12",
     "away": 171,
     "longest": 171,
@@ -6361,7 +4841,7 @@
    "stats": {
     "first": "2025-12-12",
     "visits": 4,
-    "days": 29,
+    "days": 30,
     "last": "2026-07-12",
     "away": 171,
     "longest": 171,
@@ -6406,7 +4886,7 @@
    "stats": {
     "first": "2026-12-25",
     "visits": 1,
-    "days": 7,
+    "days": 8,
     "last": null,
     "away": null,
     "longest": null,
@@ -6439,7 +4919,7 @@
    "stats": {
     "first": "2024-07-27",
     "visits": 11,
-    "days": 95,
+    "days": 96,
     "last": "2026-09-19",
     "away": 100,
     "longest": 186,
@@ -6512,7 +4992,7 @@
    "stats": {
     "first": "2024-07-27",
     "visits": 13,
-    "days": 102,
+    "days": 103,
     "last": "2026-09-19",
     "away": 100,
     "longest": 186,
