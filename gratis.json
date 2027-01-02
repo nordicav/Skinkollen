@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-26",
+ "checked": "2027-01-02",
  "skins": [
   {
    "key": "fn:item:Character_PatientBengal",
    "name": "Snaffle",
    "img": "https://fortnite-api.com/images/cosmetics/br/character_patientbengal/smallicon.png",
-   "how": "Öppna fyra julklappar i stugan i spelet. Du får öppna en om dagen.",
+   "how": "Öppna fyra julklappar i stugan i spelet, en om dagen. Börja senast 3 januari för att hinna.",
    "until": "2027-01-08",
    "need": ""
   },
@@ -13,7 +13,7 @@
    "key": "fn:item:Character_FoggySnug",
    "name": "Tanker",
    "img": "https://fortnite-api.com/images/cosmetics/br/character_foggysnug/smallicon.png",
-   "how": "Öppna åtta julklappar i stugan i spelet. Du får öppna en om dagen.",
+   "how": "Öppna åtta julklappar i stugan i spelet, en om dagen. Har du inte börjat än hinner du inte.",
    "until": "2027-01-08",
    "need": ""
   },
